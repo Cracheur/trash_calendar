@@ -1,0 +1,226 @@
+[
+ {
+  "label": "Altrier · Am Reimergaard",
+  "id": "59edf9deb3c1a7f1"
+ },
+ {
+  "label": "Altrier · Becherwee",
+  "id": "04c418ec1f80efd8"
+ },
+ {
+  "label": "Altrier · Beim Tumulus",
+  "id": "ce2e52cb68f3ca18"
+ },
+ {
+  "label": "Altrier · Heeschbregerwee",
+  "id": "56a0f862f8a87652"
+ },
+ {
+  "label": "Altrier · Hemstelerwee",
+  "id": "a5239b04e83ab6e7"
+ },
+ {
+  "label": "Altrier · Kreizenheicht",
+  "id": "d22996ef87f7aa3d"
+ },
+ {
+  "label": "Altrier · Maison",
+  "id": "bcb708a9243c36be"
+ },
+ {
+  "label": "Altrier · Op der Rausch",
+  "id": "e4f2cf9269bde6ed"
+ },
+ {
+  "label": "Altrier · Op der Schanz",
+  "id": "14aae514c56d839f"
+ },
+ {
+  "label": "Altrier · Wameschbur",
+  "id": "e883feb085f32988"
+ },
+ {
+  "label": "Bech · Am Biirk",
+  "id": "e4dbc15a9bc072d8"
+ },
+ {
+  "label": "Bech · Am Bongert",
+  "id": "59b9f18fb154f206"
+ },
+ {
+  "label": "Bech · Becher Gare",
+  "id": "d60532bc8eb93d68"
+ },
+ {
+  "label": "Bech · Becher Millen",
+  "id": "080a66128ff730d1"
+ },
+ {
+  "label": "Bech · Beiwerwiss",
+  "id": "a0f69ebb9f846cbc"
+ },
+ {
+  "label": "Bech · Ennerem Besch",
+  "id": "503b513e3a838903"
+ },
+ {
+  "label": "Bech · Enneschtgaass",
+  "id": "6ac0c0c80aa520ab"
+ },
+ {
+  "label": "Bech · Grassebierg",
+  "id": "56cd14993c6ee1e6"
+ },
+ {
+  "label": "Bech · Hammeknupp",
+  "id": "4f2fc3b497a5a359"
+ },
+ {
+  "label": "Bech · Hanner Bra",
+  "id": "12d316837b8383a3"
+ },
+ {
+  "label": "Bech · Ieweschtgaass",
+  "id": "a2e78dba75e249ff"
+ },
+ {
+  "label": "Bech · Jockesbierg",
+  "id": "e2e18218939062e5"
+ },
+ {
+  "label": "Bech · Konsdreferstrooss",
+  "id": "1c7a98c4d3c62d3a"
+ },
+ {
+  "label": "Bech · Kuelegruecht",
+  "id": "aa40c32ba7ebd56e"
+ },
+ {
+  "label": "Bech · Leckebierg",
+  "id": "8d1da1a8145b2e6c"
+ },
+ {
+  "label": "Bech · Neidiirfchen",
+  "id": "cb41da053e08f37b"
+ },
+ {
+  "label": "Bech · Op den Aessen",
+  "id": "521e2f472ba2eb2e"
+ },
+ {
+  "label": "Bech · Schneckelsbierg",
+  "id": "800882be9347b68a"
+ },
+ {
+  "label": "Bech · Uewend dem Besch",
+  "id": "f7c160a1a3e44a43"
+ },
+ {
+  "label": "Bech · Um Faubourg",
+  "id": "eca68524b65eb408"
+ },
+ {
+  "label": "Blumenthal · Dikkrecherstrooss",
+  "id": "82f9cb0fd3537875"
+ },
+ {
+  "label": "Blumenthal · Haupeschbierg",
+  "id": "571a38fc6d94acc8"
+ },
+ {
+  "label": "Geyershof · Maison",
+  "id": "7642cacb67b61ad4"
+ },
+ {
+  "label": "Graulinster · Groeknapp",
+  "id": "4db6a233a35b46e5"
+ },
+ {
+  "label": "Graulinster · Rue Marscherwald",
+  "id": "2991ffe6fba0250b"
+ },
+ {
+  "label": "Hemstal · Am Duerf",
+  "id": "1e9e69dc6358443f"
+ },
+ {
+  "label": "Hemstal · Hemsteler Gare",
+  "id": "644f67e139bd25a3"
+ },
+ {
+  "label": "Hemstal · Maison",
+  "id": "ea656dc3b76c594b"
+ },
+ {
+  "label": "Hemstal · Op Huestert",
+  "id": "8d822da544120a18"
+ },
+ {
+  "label": "Hemstal · Op der Jaich",
+  "id": "a73fa602a36f29d7"
+ },
+ {
+  "label": "Hemstal · Op der Letsch",
+  "id": "363726f36c342e86"
+ },
+ {
+  "label": "Hersberg · Maison",
+  "id": "e809f0e47f260961"
+ },
+ {
+  "label": "Kobenbour · Ditzebierg",
+  "id": "98121b7808f047ca"
+ },
+ {
+  "label": "Kobenbour · Walerwee",
+  "id": "e43534b644a55433"
+ },
+ {
+  "label": "Rippig · Am Brill",
+  "id": "14fcfcbd9f839701"
+ },
+ {
+  "label": "Rippig · Am Greckert",
+  "id": "f12c25da3faa29d4"
+ },
+ {
+  "label": "Rippig · Am Pesch",
+  "id": "cc9cc7d3634fe0d1"
+ },
+ {
+  "label": "Rippig · An der Gruecht",
+  "id": "7a69c9afcd8ddacb"
+ },
+ {
+  "label": "Rippig · Grentebierg",
+  "id": "b438523c1120d3c2"
+ },
+ {
+  "label": "Rippig · Kenseckerhaff",
+  "id": "2415a03bbd48893c"
+ },
+ {
+  "label": "Rippig · Maison",
+  "id": "dcd12deb058a8c0c"
+ },
+ {
+  "label": "Zittig · An Huemes",
+  "id": "3b4cd16ab5682c41"
+ },
+ {
+  "label": "Zittig · Duerfstrooss",
+  "id": "97a3ac43678702e8"
+ },
+ {
+  "label": "Zittig · Op der Drenk",
+  "id": "1f67c8c2e21ff526"
+ },
+ {
+  "label": "Zittig · Zëtteger Gare",
+  "id": "2b8dca418b1279c7"
+ },
+ {
+  "label": "Zittig · Zëtteger Millen",
+  "id": "16c47ab6fce3549d"
+ }
+]

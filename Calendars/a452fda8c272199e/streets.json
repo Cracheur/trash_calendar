@@ -1,0 +1,602 @@
+[
+ {
+  "label": "Lamadelaine · Am Aker",
+  "id": "c59d11fb7d732800"
+ },
+ {
+  "label": "Lamadelaine · An den Atzéngen",
+  "id": "ff9f451dc114e998"
+ },
+ {
+  "label": "Lamadelaine · Avenue de l'Europe",
+  "id": "8b379e1a8e957ac1"
+ },
+ {
+  "label": "Lamadelaine · Avenue de la Gare",
+  "id": "699514780e720138"
+ },
+ {
+  "label": "Lamadelaine · Echelsbaach",
+  "id": "c639b170973d8731"
+ },
+ {
+  "label": "Lamadelaine · Grand-Rue",
+  "id": "6dd28366fc4bfc0a"
+ },
+ {
+  "label": "Lamadelaine · Grousswiss",
+  "id": "398b9ee2201935d8"
+ },
+ {
+  "label": "Lamadelaine · Millebaach",
+  "id": "23f18d480fbe0a22"
+ },
+ {
+  "label": "Lamadelaine · Route de Luxembourg",
+  "id": "c659a1ecfe25d235"
+ },
+ {
+  "label": "Lamadelaine · Rue Jean Thill",
+  "id": "0f74c7ea84e67686"
+ },
+ {
+  "label": "Lamadelaine · Rue Jean-Pierre Kirchen",
+  "id": "fdc517fda48249c1"
+ },
+ {
+  "label": "Lamadelaine · Rue Marcel Ernzer",
+  "id": "c276c21cea1fd9b4"
+ },
+ {
+  "label": "Lamadelaine · Rue Marcel Schintgen",
+  "id": "062aa4106600b207"
+ },
+ {
+  "label": "Lamadelaine · Rue Mathias Heinen",
+  "id": "432e4cff925cacc5"
+ },
+ {
+  "label": "Lamadelaine · Rue Neuve",
+  "id": "ebd29cfe5f40cf63"
+ },
+ {
+  "label": "Lamadelaine · Rue Nicolas Thill",
+  "id": "ca2c2db8bba78121"
+ },
+ {
+  "label": "Lamadelaine · Rue René Putzeys",
+  "id": "60d873a5a1fb1ccf"
+ },
+ {
+  "label": "Lamadelaine · Rue Sainte-Barbe",
+  "id": "8a45d2dd5f880632"
+ },
+ {
+  "label": "Lamadelaine · Rue de l'Eglise",
+  "id": "76e37eb29dff9ede"
+ },
+ {
+  "label": "Lamadelaine · Rue de la Fontaine",
+  "id": "ea8059f8b36d3e85"
+ },
+ {
+  "label": "Lamadelaine · Rue de la Maragole",
+  "id": "f6b6412baaedb687"
+ },
+ {
+  "label": "Lamadelaine · Rue de la Montagne",
+  "id": "eab43dd7f0f5ee38"
+ },
+ {
+  "label": "Lamadelaine · Rue de la Providence",
+  "id": "32c7cb68a10ae264"
+ },
+ {
+  "label": "Lamadelaine · Rue des Prés",
+  "id": "eb2c0ce661b1a746"
+ },
+ {
+  "label": "Lamadelaine · Rue du Moulin",
+  "id": "16e00941696e436e"
+ },
+ {
+  "label": "Lamadelaine · Rue du Titelberg",
+  "id": "b0ecca326f5ae525"
+ },
+ {
+  "label": "Lamadelaine · Rue du Vieux Moulin",
+  "id": "9cfd3f3f38bf2dbd"
+ },
+ {
+  "label": "Lamadelaine · Rue op den Gehren",
+  "id": "89e3fd0ef9b0a077"
+ },
+ {
+  "label": "Lamadelaine · Um Wäschbuer",
+  "id": "c1760ba3e240300a"
+ },
+ {
+  "label": "Pétange · Am Grond",
+  "id": "3ff0af465524db59"
+ },
+ {
+  "label": "Pétange · An den Jenken",
+  "id": "1a651768cb4b20a2"
+ },
+ {
+  "label": "Pétange · An der Prenzewiss",
+  "id": "420c71026e791e0e"
+ },
+ {
+  "label": "Pétange · Avenue de la Gare",
+  "id": "36a4ccec62f6d462"
+ },
+ {
+  "label": "Pétange · Cité Cfl",
+  "id": "4c452396be1c2ed7"
+ },
+ {
+  "label": "Pétange · Cour de la Gare",
+  "id": "e068d1daa8f2b645"
+ },
+ {
+  "label": "Pétange · Op Raechels",
+  "id": "9bd06777ab31e866"
+ },
+ {
+  "label": "Pétange · Place de la Libération",
+  "id": "a59ed294214e1249"
+ },
+ {
+  "label": "Pétange · Place du Marché",
+  "id": "a4f355e895456a06"
+ },
+ {
+  "label": "Pétange · Porte Lamadelaine",
+  "id": "6d87c6572a9feebd"
+ },
+ {
+  "label": "Pétange · Route de Longwy",
+  "id": "40d89672753ff0e5"
+ },
+ {
+  "label": "Pétange · Route de Luxembourg",
+  "id": "55de79a73a59da35"
+ },
+ {
+  "label": "Pétange · Route de Niederkorn",
+  "id": "6d384c9f295f4052"
+ },
+ {
+  "label": "Pétange · Rue Adolphe",
+  "id": "f7bfdc17432e6897"
+ },
+ {
+  "label": "Pétange · Rue Aloyse Kayser",
+  "id": "c7b3eb29e85aff1d"
+ },
+ {
+  "label": "Pétange · Rue Antoine Nangeroni",
+  "id": "7bfc1a1f66e35b67"
+ },
+ {
+  "label": "Pétange · Rue Armand Kaiser",
+  "id": "359b53478aa19a56"
+ },
+ {
+  "label": "Pétange · Rue Batty Weber",
+  "id": "73a695703e4532e0"
+ },
+ {
+  "label": "Pétange · Rue Belair",
+  "id": "e184cc42f3374f5d"
+ },
+ {
+  "label": "Pétange · Rue Belle-Vue",
+  "id": "62a759129ec75a73"
+ },
+ {
+  "label": "Pétange · Rue Bommert",
+  "id": "f9f590006fd5223a"
+ },
+ {
+  "label": "Pétange · Rue C-M Spoo",
+  "id": "955a547c0f4256c7"
+ },
+ {
+  "label": "Pétange · Rue Charlotte",
+  "id": "f7585772a0705496"
+ },
+ {
+  "label": "Pétange · Rue Dicks",
+  "id": "d2236a24f36bf649"
+ },
+ {
+  "label": "Pétange · Rue Dr Germaine Simon",
+  "id": "8413fd9728212613"
+ },
+ {
+  "label": "Pétange · Rue Edward Steichen",
+  "id": "650231b933496063"
+ },
+ {
+  "label": "Pétange · Rue Eucosider",
+  "id": "d2ab71687c971a25"
+ },
+ {
+  "label": "Pétange · Rue Gessel",
+  "id": "b070866912a3b2cd"
+ },
+ {
+  "label": "Pétange · Rue Guillaume",
+  "id": "ac8ffd09893d9283"
+ },
+ {
+  "label": "Pétange · Rue Jacques Chauvin",
+  "id": "6f968ae44b0ef1d7"
+ },
+ {
+  "label": "Pétange · Rue Jean Waxweiler",
+  "id": "4873850911a84091"
+ },
+ {
+  "label": "Pétange · Rue Jean-Baptiste Gillardin",
+  "id": "352bb66aa89726c1"
+ },
+ {
+  "label": "Pétange · Rue Lentz",
+  "id": "9759479535ba2cc9"
+ },
+ {
+  "label": "Pétange · Rue Léonard Schroeder",
+  "id": "872442e653665419"
+ },
+ {
+  "label": "Pétange · Rue Marie-Adelaide",
+  "id": "62fbf75fef9fdbce"
+ },
+ {
+  "label": "Pétange · Rue Mathias Adam",
+  "id": "c870d1d929b1e788"
+ },
+ {
+  "label": "Pétange · Rue Michel Rodange",
+  "id": "ae0f1c5035d0396d"
+ },
+ {
+  "label": "Pétange · Rue Neuve",
+  "id": "7fc4f01bd33663cc"
+ },
+ {
+  "label": "Pétange · Rue Oberst Daessent",
+  "id": "4a77b6980ea3b72c"
+ },
+ {
+  "label": "Pétange · Rue Pierre Grégoire",
+  "id": "61d72e1c19ccda22"
+ },
+ {
+  "label": "Pétange · Rue Pierre Hamer",
+  "id": "576cde5a5f918398"
+ },
+ {
+  "label": "Pétange · Rue Prince Henri",
+  "id": "3e70b7ac273b9a56"
+ },
+ {
+  "label": "Pétange · Rue Prince Jean",
+  "id": "457cbaf9f075c3be"
+ },
+ {
+  "label": "Pétange · Rue Prinzenberg",
+  "id": "5583ea291542721d"
+ },
+ {
+  "label": "Pétange · Rue Robert Krieps",
+  "id": "0db44c74438c0f65"
+ },
+ {
+  "label": "Pétange · Rue Robert Schuman",
+  "id": "4fa2efcb2f0284f7"
+ },
+ {
+  "label": "Pétange · Rue Weissenbrill",
+  "id": "e937a6a132c67c81"
+ },
+ {
+  "label": "Pétange · Rue d'Athus",
+  "id": "22f121dd31354026"
+ },
+ {
+  "label": "Pétange · Rue de Linger",
+  "id": "c44aa4f5a5e83f10"
+ },
+ {
+  "label": "Pétange · Rue de l'Eglise",
+  "id": "e97640d9ccf5cf79"
+ },
+ {
+  "label": "Pétange · Rue de l'Hôtel de Ville",
+  "id": "b0d872518aa48d2c"
+ },
+ {
+  "label": "Pétange · Rue de l'Indépendance",
+  "id": "1dff4b8239082204"
+ },
+ {
+  "label": "Pétange · Rue de la Chiers",
+  "id": "9bbb2080fcab47cb"
+ },
+ {
+  "label": "Pétange · Rue de la Liberté",
+  "id": "28d3547c4831eb05"
+ },
+ {
+  "label": "Pétange · Rue de la Paix",
+  "id": "578a976ddde9d868"
+ },
+ {
+  "label": "Pétange · Rue de la Piscine",
+  "id": "a758bb5e18d45418"
+ },
+ {
+  "label": "Pétange · Rue de la Résistance",
+  "id": "3e1c0a061cbce51a"
+ },
+ {
+  "label": "Pétange · Rue des Acacias",
+  "id": "5d50c8c0cd616ba0"
+ },
+ {
+  "label": "Pétange · Rue des Alliés",
+  "id": "9e0d7dcd43d7f420"
+ },
+ {
+  "label": "Pétange · Rue des Ateliers",
+  "id": "90e237941a677f91"
+ },
+ {
+  "label": "Pétange · Rue des Champs",
+  "id": "fe1daedfa785e286"
+ },
+ {
+  "label": "Pétange · Rue des Ecoles",
+  "id": "8ba7af2c20760d71"
+ },
+ {
+  "label": "Pétange · Rue des Jardins",
+  "id": "e4d07b3267c14394"
+ },
+ {
+  "label": "Pétange · Rue des Promenades",
+  "id": "15ff1f3f9abedfb0"
+ },
+ {
+  "label": "Pétange · Rue des Romains",
+  "id": "5349d9f00e0c1522"
+ },
+ {
+  "label": "Pétange · Rue du 9 Septembre 1944",
+  "id": "73c9ec9bda33bf3a"
+ },
+ {
+  "label": "Pétange · Rue du Bois",
+  "id": "add59cc251aace0c"
+ },
+ {
+  "label": "Pétange · Rue du Centenaire",
+  "id": "c8fd9524677de228"
+ },
+ {
+  "label": "Pétange · Rue du Chemin de Fer",
+  "id": "188507cbd96d36a0"
+ },
+ {
+  "label": "Pétange · Rue du Parc",
+  "id": "99cc8dc995537769"
+ },
+ {
+  "label": "Pétange · Rue du Stade",
+  "id": "8198d4b96bca0be8"
+ },
+ {
+  "label": "Rodange · A Stacken",
+  "id": "3e0b9d3885afb720"
+ },
+ {
+  "label": "Rodange · A la Croix Saint Pierre",
+  "id": "9fb1d4f4afb18ea1"
+ },
+ {
+  "label": "Rodange · A la Siole",
+  "id": "121f3d33751790a4"
+ },
+ {
+  "label": "Rodange · Avenue Dr Gaasch",
+  "id": "1abcbbceb0026d5f"
+ },
+ {
+  "label": "Rodange · Chemin de Brouck",
+  "id": "b62ec8d3c96fa613"
+ },
+ {
+  "label": "Rodange · Ferme Rouge",
+  "id": "78a420a0ca4baef1"
+ },
+ {
+  "label": "Rodange · Route de Longwy",
+  "id": "1f2a1288d604db3a"
+ },
+ {
+  "label": "Rodange · Route de Luxembourg",
+  "id": "ba961e06ed70f65d"
+ },
+ {
+  "label": "Rodange · Rue Adolphe",
+  "id": "4439ff754dab9f4f"
+ },
+ {
+  "label": "Rodange · Rue Albert Schweitzer",
+  "id": "548e8bc9cbfa84c8"
+ },
+ {
+  "label": "Rodange · Rue Amalberge",
+  "id": "fbf0e116bfc949f5"
+ },
+ {
+  "label": "Rodange · Rue Charlotte",
+  "id": "5cc3b8f4a3f7019d"
+ },
+ {
+  "label": "Rodange · Rue Eugene Huberty",
+  "id": "01d64855228f3bd0"
+ },
+ {
+  "label": "Rodange · Rue Fontaine d'Olière",
+  "id": "a0810fc22d6f08aa"
+ },
+ {
+  "label": "Rodange · Rue Guillaume",
+  "id": "92be94b87ffa1dd1"
+ },
+ {
+  "label": "Rodange · Rue Henri Dunant",
+  "id": "805cd1d8ce8b0382"
+ },
+ {
+  "label": "Rodange · Rue Jos. Moscardo",
+  "id": "ee87c66a30bbd24c"
+ },
+ {
+  "label": "Rodange · Rue Joseph Philippart",
+  "id": "968905dd02e62357"
+ },
+ {
+  "label": "Rodange · Rue Josy Meyers",
+  "id": "57d4e73d2f99f788"
+ },
+ {
+  "label": "Rodange · Rue Jules Prussen",
+  "id": "9b80d67846b6a1cf"
+ },
+ {
+  "label": "Rodange · Rue Julien Gaspar",
+  "id": "225b24fd61d8f5d7"
+ },
+ {
+  "label": "Rodange · Rue Marcel Knauf",
+  "id": "abc62d58a1c0967c"
+ },
+ {
+  "label": "Rodange · Rue Marie-Adelaide",
+  "id": "fd00389afa30a6fd"
+ },
+ {
+  "label": "Rodange · Rue Michel Rodange",
+  "id": "9284285c6d3e18c2"
+ },
+ {
+  "label": "Rodange · Rue Neiwiss",
+  "id": "135ebb853dd60da8"
+ },
+ {
+  "label": "Rodange · Rue Nelson Mandela",
+  "id": "df69a70bda1d19f5"
+ },
+ {
+  "label": "Rodange · Rue Nicolas Biever",
+  "id": "e2ec4cd5df704e91"
+ },
+ {
+  "label": "Rodange · Rue Prince Jean",
+  "id": "742b9e23d127ae26"
+ },
+ {
+  "label": "Rodange · Rue Ronnwies",
+  "id": "bdc91858129f1474"
+ },
+ {
+  "label": "Rodange · Rue Vullesang",
+  "id": "fc88730227ac5631"
+ },
+ {
+  "label": "Rodange · Rue Willy Huberty",
+  "id": "241fc592cf199227"
+ },
+ {
+  "label": "Rodange · Rue de Lasauvage",
+  "id": "782fd7df85917b6e"
+ },
+ {
+  "label": "Rodange · Rue de Maribor",
+  "id": "dbb324eeeb38d9a6"
+ },
+ {
+  "label": "Rodange · Rue de Schiffweiler",
+  "id": "89b426c90f2951c1"
+ },
+ {
+  "label": "Rodange · Rue de Schio",
+  "id": "bd771ce79d1e8efe"
+ },
+ {
+  "label": "Rodange · Rue de l'Ecole",
+  "id": "f50f9e69dadc57fe"
+ },
+ {
+  "label": "Rodange · Rue de l'Industrie",
+  "id": "b6abcad0b6bbc0a7"
+ },
+ {
+  "label": "Rodange · Rue de la Fonderie",
+  "id": "4ca0554b4abb8bfb"
+ },
+ {
+  "label": "Rodange · Rue de la Fontaine",
+  "id": "8acf8280156c0602"
+ },
+ {
+  "label": "Rodange · Rue de la Gendarmerie",
+  "id": "87eb4cebb2a44de4"
+ },
+ {
+  "label": "Rodange · Rue de la Minière",
+  "id": "75aa5a62774d0164"
+ },
+ {
+  "label": "Rodange · Rue de la Piscine",
+  "id": "034332a54cd41bd6"
+ },
+ {
+  "label": "Rodange · Rue de la Terre Noire",
+  "id": "8df3c474772def03"
+ },
+ {
+  "label": "Rodange · Rue des Jardins",
+  "id": "53eb4840c5437403"
+ },
+ {
+  "label": "Rodange · Rue des Romains",
+  "id": "0ef5eff640fe16e2"
+ },
+ {
+  "label": "Rodange · Rue des Vieilles Parts",
+  "id": "69cbf54535d93442"
+ },
+ {
+  "label": "Rodange · Rue du Clopp",
+  "id": "a1c578fd46f6812b"
+ },
+ {
+  "label": "Rodange · Rue du Commerce",
+  "id": "6f36e28183899129"
+ },
+ {
+  "label": "Rodange · Rue du Lavoir",
+  "id": "e58d7d074829dae0"
+ },
+ {
+  "label": "Rodange · Rue du Stade",
+  "id": "cf7f588662c8b8f9"
+ }
+]

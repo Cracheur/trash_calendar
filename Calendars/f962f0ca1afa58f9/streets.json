@@ -1,0 +1,518 @@
+[
+ {
+  "label": "Capellen · Avenue Grand-Duc Jean",
+  "id": "fd9312815e9e04ee"
+ },
+ {
+  "label": "Capellen · Capellen gare",
+  "id": "a63182a8894a266d"
+ },
+ {
+  "label": "Capellen · Domaine Beaulieu",
+  "id": "f7801b71e6dbeef0"
+ },
+ {
+  "label": "Capellen · Parc d'Activités Capellen",
+  "id": "c5f592f9bd8a2ab3"
+ },
+ {
+  "label": "Capellen · Rannerwee",
+  "id": "06cf8e596191a06a"
+ },
+ {
+  "label": "Capellen · Route d'Arlon",
+  "id": "732a6c77b7bc7cec"
+ },
+ {
+  "label": "Capellen · Route d'Olm",
+  "id": "f8e8871c44a52f63"
+ },
+ {
+  "label": "Capellen · Route de Koerich",
+  "id": "8067f561b1ad787f"
+ },
+ {
+  "label": "Capellen · Rue Aloyse Simon",
+  "id": "845af6118d473db0"
+ },
+ {
+  "label": "Capellen · Rue Armand Even",
+  "id": "3f077938954388ec"
+ },
+ {
+  "label": "Capellen · Rue Basse",
+  "id": "d2e3e6b7427b31d2"
+ },
+ {
+  "label": "Capellen · Rue Carlo Gausché",
+  "id": "d2b9e0172e5a95d3"
+ },
+ {
+  "label": "Capellen · Rue Charles Risch",
+  "id": "40f2e68ba8e0d6a4"
+ },
+ {
+  "label": "Capellen · Rue Dr Ferdinand Frieden",
+  "id": "51c9f1496f0dc5ba"
+ },
+ {
+  "label": "Capellen · Rue François Bernard",
+  "id": "b9605907467709a4"
+ },
+ {
+  "label": "Capellen · Rue François Nockels",
+  "id": "dcb74f5f7cafb535"
+ },
+ {
+  "label": "Capellen · Rue Georges Weber",
+  "id": "a5b7c4ed29b29568"
+ },
+ {
+  "label": "Capellen · Rue Henri Funck",
+  "id": "18424b73b34aac34"
+ },
+ {
+  "label": "Capellen · Rue Hireknapp",
+  "id": "dda6a5fdf0c79740"
+ },
+ {
+  "label": "Capellen · Rue Jean Morth",
+  "id": "f354b368cc954e1f"
+ },
+ {
+  "label": "Capellen · Rue Joseph et Marcel Becker",
+  "id": "31a01a8da75abdb6"
+ },
+ {
+  "label": "Capellen · Rue Michel Rodange",
+  "id": "59689ec6bba59a2f"
+ },
+ {
+  "label": "Capellen · Rue Paul Glück",
+  "id": "1cdbac04e11f19c9"
+ },
+ {
+  "label": "Capellen · Rue René Moes",
+  "id": "0cdab24c700276b1"
+ },
+ {
+  "label": "Capellen · Rue de la Forêt",
+  "id": "35a94c1f2cc1f468"
+ },
+ {
+  "label": "Capellen · Rue de la Gare",
+  "id": "9217b8adced24c0c"
+ },
+ {
+  "label": "Capellen · Rue de la Montée",
+  "id": "054d08b816e8d5e9"
+ },
+ {
+  "label": "Capellen · Rue du Kiem",
+  "id": "6722ee8cf00112e2"
+ },
+ {
+  "label": "Holzem · Aire de Capellen",
+  "id": "60db7c7f9da5e2a5"
+ },
+ {
+  "label": "Holzem · Birel",
+  "id": "0c1f2b6e3ce9d32d"
+ },
+ {
+  "label": "Holzem · Holzem moulin",
+  "id": "30769180eac6117e"
+ },
+ {
+  "label": "Holzem · Neiewee",
+  "id": "95a770b035d762a5"
+ },
+ {
+  "label": "Holzem · Place Emile Thein",
+  "id": "cf816818e045b61e"
+ },
+ {
+  "label": "Holzem · Route de Capellen",
+  "id": "2f7afe4baf6397e2"
+ },
+ {
+  "label": "Holzem · Route de Dippach",
+  "id": "1204082a25645256"
+ },
+ {
+  "label": "Holzem · Route de Garnich",
+  "id": "fd7a1aa91f1b2adb"
+ },
+ {
+  "label": "Holzem · Route de Mamer",
+  "id": "3f2d649873bfd01d"
+ },
+ {
+  "label": "Holzem · Rue Hélène Fournelle",
+  "id": "6dc744c4f3d90a4b"
+ },
+ {
+  "label": "Holzem · Rue de l'Ecole",
+  "id": "9b70afe4b472d801"
+ },
+ {
+  "label": "Holzem · Rue de l'Eglise",
+  "id": "387073ac04a26442"
+ },
+ {
+  "label": "Holzem · Rue des Champs",
+  "id": "83d079d730c48e59"
+ },
+ {
+  "label": "Holzem · Rue du Cimetière",
+  "id": "d3616ee154ee040a"
+ },
+ {
+  "label": "Holzem · Rue du Moulin",
+  "id": "0f420718e7b40d22"
+ },
+ {
+  "label": "Mamer · Berenthal",
+  "id": "a7658efceee75770"
+ },
+ {
+  "label": "Mamer · Gaaschtgrund",
+  "id": "e6d3286dbfd7efe8"
+ },
+ {
+  "label": "Mamer · Gaaschtmühle",
+  "id": "203aca55d13bfb3e"
+ },
+ {
+  "label": "Mamer · Kitschenerwee",
+  "id": "10b2330d255dcacd"
+ },
+ {
+  "label": "Mamer · Neimillen",
+  "id": "58e7d62648da12b6"
+ },
+ {
+  "label": "Mamer · Neumaxmühle",
+  "id": "770bb4c55d0744ec"
+ },
+ {
+  "label": "Mamer · Op Paasseleck",
+  "id": "7c115d3ea6df9b09"
+ },
+ {
+  "label": "Mamer · Pfaffenbrouch",
+  "id": "98583a634a43050b"
+ },
+ {
+  "label": "Mamer · Place de l'Indépendance",
+  "id": "3d58a3aaabe29556"
+ },
+ {
+  "label": "Mamer · Roudewee",
+  "id": "3f179313672774af"
+ },
+ {
+  "label": "Mamer · Route d'Arlon",
+  "id": "2b82c7462e65f95e"
+ },
+ {
+  "label": "Mamer · Route de Dippach",
+  "id": "0aa8f57c79586d5a"
+ },
+ {
+  "label": "Mamer · Route de Holzem",
+  "id": "7f01a626efc17120"
+ },
+ {
+  "label": "Mamer · Route de Kehlen",
+  "id": "f31731558e093f3e"
+ },
+ {
+  "label": "Mamer · Route de Mersch",
+  "id": "d5e84f9a8a23d5d4"
+ },
+ {
+  "label": "Mamer · Rue Anna Lindh",
+  "id": "f05d75eab377a07c"
+ },
+ {
+  "label": "Mamer · Rue Belair",
+  "id": "5d3186546c724035"
+ },
+ {
+  "label": "Mamer · Rue Bellevue",
+  "id": "bf12b343f473de6b"
+ },
+ {
+  "label": "Mamer · Rue Cunégonde",
+  "id": "1af567f7261a7c65"
+ },
+ {
+  "label": "Mamer · Rue Den Haag",
+  "id": "4a2a8246e7cbe0a4"
+ },
+ {
+  "label": "Mamer · Rue Ermesinde",
+  "id": "19b569e1cf59410b"
+ },
+ {
+  "label": "Mamer · Rue François Trausch",
+  "id": "6cc66a2a96a1e31d"
+ },
+ {
+  "label": "Mamer · Rue Gaaschtbierg",
+  "id": "41bfea5ba748c473"
+ },
+ {
+  "label": "Mamer · Rue Gaston Thorn",
+  "id": "40d38a9aa4874da6"
+ },
+ {
+  "label": "Mamer · Rue Golda Meir",
+  "id": "9644f89beb2c7a44"
+ },
+ {
+  "label": "Mamer · Rue Henri Kirpach",
+  "id": "fd88a04d4450d720"
+ },
+ {
+  "label": "Mamer · Rue Indira Gandhi",
+  "id": "f91eb9ccc9639656"
+ },
+ {
+  "label": "Mamer · Rue Jean Marx",
+  "id": "26e5fae654d5d838"
+ },
+ {
+  "label": "Mamer · Rue Jean Schneider",
+  "id": "425131ea0c73e993"
+ },
+ {
+  "label": "Mamer · Rue Jean Wester",
+  "id": "a30276d9b730136e"
+ },
+ {
+  "label": "Mamer · Rue Jean-Pierre Wilhelm",
+  "id": "a68052d52787fb1e"
+ },
+ {
+  "label": "Mamer · Rue Josy Barthel",
+  "id": "125c891ebb0446fb"
+ },
+ {
+  "label": "Mamer · Rue Josy Braun",
+  "id": "565550691b88a202"
+ },
+ {
+  "label": "Mamer · Rue Klengliller",
+  "id": "ac02a8d48c054f14"
+ },
+ {
+  "label": "Mamer · Rue Kneppchen",
+  "id": "b242d51c4d8525fb"
+ },
+ {
+  "label": "Mamer · Rue Luitgardis",
+  "id": "13a92793995b63d1"
+ },
+ {
+  "label": "Mamer · Rue Lydie Schmit",
+  "id": "c7d6995e650f99bd"
+ },
+ {
+  "label": "Mamer · Rue Mambra",
+  "id": "465c4634736cf6c5"
+ },
+ {
+  "label": "Mamer · Rue Mameranus",
+  "id": "bc03c39d4466c113"
+ },
+ {
+  "label": "Mamer · Rue Margaret Thatcher",
+  "id": "eee82895b6359529"
+ },
+ {
+  "label": "Mamer · Rue Marie Curie",
+  "id": "f31d5b956061ef32"
+ },
+ {
+  "label": "Mamer · Rue Marie-Jeanne Birckel",
+  "id": "778c5dd44e75c191"
+ },
+ {
+  "label": "Mamer · Rue Marie-Paule Molitor-Peffer",
+  "id": "edcb8c6dcb656365"
+ },
+ {
+  "label": "Mamer · Rue Mont-Royal",
+  "id": "af17a7be568d0cbe"
+ },
+ {
+  "label": "Mamer · Rue Nicolas Flener",
+  "id": "7eb003ddaf478921"
+ },
+ {
+  "label": "Mamer · Rue Op Bierg",
+  "id": "f6b130a75d235ddc"
+ },
+ {
+  "label": "Mamer · Rue Pierre Krier-Becker",
+  "id": "5cdf751633a14778"
+ },
+ {
+  "label": "Mamer · Rue Raoul Follereau",
+  "id": "124a903f18040c07"
+ },
+ {
+  "label": "Mamer · Rue Sigefroi",
+  "id": "9bd9ca0143478776"
+ },
+ {
+  "label": "Mamer · Rue Wieseck",
+  "id": "adebf047c27a1eea"
+ },
+ {
+  "label": "Mamer · Rue Yolande",
+  "id": "0320d0b571890ae1"
+ },
+ {
+  "label": "Mamer · Rue d'Athènes",
+  "id": "cb2b0c2395da7a9a"
+ },
+ {
+  "label": "Mamer · Rue de Berlin",
+  "id": "3af9b3c4ffe0986e"
+ },
+ {
+  "label": "Mamer · Rue de Bertrange",
+  "id": "170e4264ada30104"
+ },
+ {
+  "label": "Mamer · Rue de Bruxelles",
+  "id": "8dca349b217752ae"
+ },
+ {
+  "label": "Mamer · Rue de Copenhague",
+  "id": "22e7254684691bc6"
+ },
+ {
+  "label": "Mamer · Rue de Dangé St Romain",
+  "id": "66e775261738dd29"
+ },
+ {
+  "label": "Mamer · Rue de Dublin",
+  "id": "b7936c4ffe8fb7bb"
+ },
+ {
+  "label": "Mamer · Rue de Lisbonne",
+  "id": "c6317bebac5e793a"
+ },
+ {
+  "label": "Mamer · Rue de Londres",
+  "id": "d55fe167c78796ea"
+ },
+ {
+  "label": "Mamer · Rue de Madrid",
+  "id": "7aa7ab9f26327d1f"
+ },
+ {
+  "label": "Mamer · Rue de Paris",
+  "id": "c9c8cf9c441dbf3c"
+ },
+ {
+  "label": "Mamer · Rue de Rome",
+  "id": "01e88761c24607d6"
+ },
+ {
+  "label": "Mamer · Rue de l'Ecole",
+  "id": "8ce1abc46db87e98"
+ },
+ {
+  "label": "Mamer · Rue de la Gare",
+  "id": "005fba5b2d98facc"
+ },
+ {
+  "label": "Mamer · Rue de la Libération",
+  "id": "f80b6abb31988750"
+ },
+ {
+  "label": "Mamer · Rue de la Montée",
+  "id": "79288a223a5ccc82"
+ },
+ {
+  "label": "Mamer · Rue de la Résistance",
+  "id": "547ba0dd3763eaeb"
+ },
+ {
+  "label": "Mamer · Rue des Champs",
+  "id": "b249073351d02945"
+ },
+ {
+  "label": "Mamer · Rue des Eglantiers",
+  "id": "38588ef1f9d429cb"
+ },
+ {
+  "label": "Mamer · Rue des Jardins",
+  "id": "c29bf4c8ea74e2e5"
+ },
+ {
+  "label": "Mamer · Rue des Maximins",
+  "id": "0ed35ff74a7519db"
+ },
+ {
+  "label": "Mamer · Rue des Merisiers",
+  "id": "aed05b03cbe78a0a"
+ },
+ {
+  "label": "Mamer · Rue des Noyers",
+  "id": "3c78337cf933ee51"
+ },
+ {
+  "label": "Mamer · Rue des Prés",
+  "id": "5d56aae77ad83080"
+ },
+ {
+  "label": "Mamer · Rue des Roses",
+  "id": "4929637e033bc067"
+ },
+ {
+  "label": "Mamer · Rue des Thermes Romains",
+  "id": "baf75384500f2e92"
+ },
+ {
+  "label": "Mamer · Rue du Baerendall",
+  "id": "028d771642f90e4f"
+ },
+ {
+  "label": "Mamer · Rue du Baumbusch",
+  "id": "68282fbfbf78adf3"
+ },
+ {
+  "label": "Mamer · Rue du Centre",
+  "id": "44415d958846b5b5"
+ },
+ {
+  "label": "Mamer · Rue du Commerce",
+  "id": "cc7b221664b7ef56"
+ },
+ {
+  "label": "Mamer · Rue du Marché",
+  "id": "8f70c7bb721a9ead"
+ },
+ {
+  "label": "Mamer · Rue du Millénaire",
+  "id": "7b3754e8b110519a"
+ },
+ {
+  "label": "Mamer · Thillsmillen",
+  "id": "a262c3595376c506"
+ },
+ {
+  "label": "Mamer · Wieweschgaass",
+  "id": "57e5232906c3a4cd"
+ },
+ {
+  "label": "Mamer · Wiltzermühle",
+  "id": "81df73618f7ff134"
+ }
+]

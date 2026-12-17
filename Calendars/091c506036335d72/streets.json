@@ -1,0 +1,530 @@
+[
+ {
+  "label": "Bascharage · Am Leem",
+  "id": "b667ba5b46ca86f5"
+ },
+ {
+  "label": "Bascharage · Am Schack",
+  "id": "4c2e87e2488cc3a2"
+ },
+ {
+  "label": "Bascharage · An der Hiehl",
+  "id": "407d83cd89176d8b"
+ },
+ {
+  "label": "Bascharage · Avenue de Luxembourg",
+  "id": "26fbbfdd97317628"
+ },
+ {
+  "label": "Bascharage · Avenue de l'Europe",
+  "id": "bf597f6268bdaa4a"
+ },
+ {
+  "label": "Bascharage · Boulevard J-F Kennedy",
+  "id": "b253e698dcdeeb87"
+ },
+ {
+  "label": "Bascharage · Cité Charles de Gaulle",
+  "id": "c9ae7d673cb09cf7"
+ },
+ {
+  "label": "Bascharage · Cité Kauligwies",
+  "id": "74062a0e83b99048"
+ },
+ {
+  "label": "Bascharage · Cité des Sacrifiés 1940-1945",
+  "id": "6b5f3b66800eb249"
+ },
+ {
+  "label": "Bascharage · Maison de Retraite",
+  "id": "f07aa376588aff75"
+ },
+ {
+  "label": "Bascharage · Op Zaemer",
+  "id": "c614bb7d43727188"
+ },
+ {
+  "label": "Bascharage · Op der Lou",
+  "id": "a62e6f5822a51cab"
+ },
+ {
+  "label": "Bascharage · Rue Belair",
+  "id": "3068a6a8973fe0f4"
+ },
+ {
+  "label": "Bascharage · Rue Belle-Vue",
+  "id": "22d461ff0f9166db"
+ },
+ {
+  "label": "Bascharage · Rue Boeltgen",
+  "id": "6c92d8c2cd1741aa"
+ },
+ {
+  "label": "Bascharage · Rue Dicks-Lentz",
+  "id": "c23bf1481e3d1c3f"
+ },
+ {
+  "label": "Bascharage · Rue Emile Bofferding",
+  "id": "91ad9924a0cb722e"
+ },
+ {
+  "label": "Bascharage · Rue Guillaume Serrig",
+  "id": "d3623feeadc5568d"
+ },
+ {
+  "label": "Bascharage · Rue Hornick",
+  "id": "acdac2168d8a2002"
+ },
+ {
+  "label": "Bascharage · Rue Jean Nicolas Schumacher",
+  "id": "66467b26fa672ba8"
+ },
+ {
+  "label": "Bascharage · Rue Jean Peschong",
+  "id": "2944ccaf2267863f"
+ },
+ {
+  "label": "Bascharage · Rue Jules Hemmer",
+  "id": "6b383f39022bbdd9"
+ },
+ {
+  "label": "Bascharage · Rue Michel Klein",
+  "id": "cb9b4d65c82e0989"
+ },
+ {
+  "label": "Bascharage · Rue Nicolas Meyers",
+  "id": "0673d1679efd02b9"
+ },
+ {
+  "label": "Bascharage · Rue Pierre Clement",
+  "id": "0e1bb4f4816f8011"
+ },
+ {
+  "label": "Bascharage · Rue Pierre Schuetz",
+  "id": "1ac007d727f34fd8"
+ },
+ {
+  "label": "Bascharage · Rue Théophile Aubart",
+  "id": "92a9a33d90ef93fc"
+ },
+ {
+  "label": "Bascharage · Rue Um Bechel",
+  "id": "796ab2f22bb3cd92"
+ },
+ {
+  "label": "Bascharage · Rue de Hautcharage",
+  "id": "ba34ddd346308303"
+ },
+ {
+  "label": "Bascharage · Rue de Schouweiler",
+  "id": "13958c6ee1913ee0"
+ },
+ {
+  "label": "Bascharage · Rue de l'Eau",
+  "id": "99413cec4d271c04"
+ },
+ {
+  "label": "Bascharage · Rue de l'Ecole",
+  "id": "4181e82e73743c94"
+ },
+ {
+  "label": "Bascharage · Rue de l'Eglise",
+  "id": "95428280bd7de211"
+ },
+ {
+  "label": "Bascharage · Rue de la Continentale",
+  "id": "74b8bb415786f4c1"
+ },
+ {
+  "label": "Bascharage · Rue de la Paix",
+  "id": "9e4d2ba885722c46"
+ },
+ {
+  "label": "Bascharage · Rue de la Poste",
+  "id": "4ba637be66da58c3"
+ },
+ {
+  "label": "Bascharage · Rue de la Reconnaissance Nationale",
+  "id": "e1d2687014e4f6ab"
+ },
+ {
+  "label": "Bascharage · Rue de la Résistance",
+  "id": "42c517db611b0753"
+ },
+ {
+  "label": "Bascharage · Rue des Ateliers",
+  "id": "dcf2fd3c90dc7a7e"
+ },
+ {
+  "label": "Bascharage · Rue des Bleuets",
+  "id": "a3a6871a24b375ca"
+ },
+ {
+  "label": "Bascharage · Rue des Champs",
+  "id": "52d8a676609bd6b5"
+ },
+ {
+  "label": "Bascharage · Rue des Coquelicots",
+  "id": "02cefe143377aafe"
+ },
+ {
+  "label": "Bascharage · Rue des Genêts",
+  "id": "afc36a722a72bf22"
+ },
+ {
+  "label": "Bascharage · Rue des Lilas",
+  "id": "a827e7ee04820aec"
+ },
+ {
+  "label": "Bascharage · Rue des Marguerites",
+  "id": "587f72afd3db4ad7"
+ },
+ {
+  "label": "Bascharage · Rue des Muguets",
+  "id": "e8344182cdb56d11"
+ },
+ {
+  "label": "Bascharage · Rue des Primevères",
+  "id": "cf44435fc75180b6"
+ },
+ {
+  "label": "Bascharage · Rue des Prés",
+  "id": "7e6d8a9a64c48552"
+ },
+ {
+  "label": "Bascharage · Rue des Roses",
+  "id": "1023829da4932820"
+ },
+ {
+  "label": "Bascharage · Rue des Tulipes",
+  "id": "0c61174c65ebb507"
+ },
+ {
+  "label": "Bascharage · Rue des Violettes",
+  "id": "32b0affce8205652"
+ },
+ {
+  "label": "Bascharage · Rue du 9 août 2019",
+  "id": "d67fbb4eb19deccd"
+ },
+ {
+  "label": "Bascharage · Rue du Bois",
+  "id": "0f11c8235a7c1fa1"
+ },
+ {
+  "label": "Bascharage · Rue du Dix Septembre",
+  "id": "f19d9e7b622b18de"
+ },
+ {
+  "label": "Bascharage · Rue du Moulin",
+  "id": "5aea9f65609aee52"
+ },
+ {
+  "label": "Bascharage · Rue du Ruisseau",
+  "id": "1682fc36a43d14ad"
+ },
+ {
+  "label": "Bascharage · Rue du Stade",
+  "id": "dc2795211f903da1"
+ },
+ {
+  "label": "Bascharage · Zone Industrielle Bommelscheuer",
+  "id": "4888ad6764fd7454"
+ },
+ {
+  "label": "Bascharage · Zone Op Zaemer",
+  "id": "a8f18c5873d84686"
+ },
+ {
+  "label": "Clemency · Am Bongert",
+  "id": "516c48a984fd9c86"
+ },
+ {
+  "label": "Clemency · Am Huelegäertchen",
+  "id": "88f6a72a3a229dc2"
+ },
+ {
+  "label": "Clemency · Burewiss",
+  "id": "9257fdf5361f2ed4"
+ },
+ {
+  "label": "Clemency · Chemin d'Arlon",
+  "id": "c22c0e435e03207e"
+ },
+ {
+  "label": "Clemency · Rue Basse",
+  "id": "894383c0aa96a4c0"
+ },
+ {
+  "label": "Clemency · Rue Guillaume Jeitz",
+  "id": "0cd4c61c7b72e007"
+ },
+ {
+  "label": "Clemency · Rue Haute",
+  "id": "24df7ddde8331b74"
+ },
+ {
+  "label": "Clemency · Rue Longue",
+  "id": "d6c3d954171206c7"
+ },
+ {
+  "label": "Clemency · Rue de Bascharage",
+  "id": "2f762568ede711bd"
+ },
+ {
+  "label": "Clemency · Rue de Fingig",
+  "id": "9cbdab44f2396dc3"
+ },
+ {
+  "label": "Clemency · Rue de Grass",
+  "id": "23c40f879473adb1"
+ },
+ {
+  "label": "Clemency · Rue de Guerlange",
+  "id": "8c65e43a4c5f6040"
+ },
+ {
+  "label": "Clemency · Rue de Messancy",
+  "id": "2ff719285afc073f"
+ },
+ {
+  "label": "Clemency · Rue de Sélange",
+  "id": "f49da79ac89c4aa5"
+ },
+ {
+  "label": "Clemency · Rue de l'Ecole",
+  "id": "3a3693cf99bb71e8"
+ },
+ {
+  "label": "Clemency · Rue de l'Eglise",
+  "id": "7bec195b025904aa"
+ },
+ {
+  "label": "Clemency · Rue de la Chapelle",
+  "id": "1cacfe616311222c"
+ },
+ {
+  "label": "Clemency · Rue de la Fontaine",
+  "id": "b2f4a9eb5a9358fd"
+ },
+ {
+  "label": "Clemency · Rue de la Gare",
+  "id": "141f65a5c4b1da5f"
+ },
+ {
+  "label": "Clemency · Rue de la Montagne",
+  "id": "49d4c11e1c00bf35"
+ },
+ {
+  "label": "Clemency · Rue des Champs",
+  "id": "ccdd06c9ca8f62eb"
+ },
+ {
+  "label": "Clemency · Rue des Jardins",
+  "id": "7643f1e6a1ca4838"
+ },
+ {
+  "label": "Clemency · Rue des Prés",
+  "id": "adbedc988d7d61c1"
+ },
+ {
+  "label": "Clemency · Rue du Bois",
+  "id": "04d7487ff8897290"
+ },
+ {
+  "label": "Clemency · Schockmillen",
+  "id": "1d57053217dea999"
+ },
+ {
+  "label": "Clemency · Seilenerkopp",
+  "id": "b0d570cd7ef349c5"
+ },
+ {
+  "label": "Fingig · Am Maeschbommert",
+  "id": "42e37f76f13692f5"
+ },
+ {
+  "label": "Fingig · An der Laach",
+  "id": "5db09e871db844b8"
+ },
+ {
+  "label": "Fingig · Rue Centrale",
+  "id": "0298ac67206d0df5"
+ },
+ {
+  "label": "Fingig · Rue Michelacker",
+  "id": "ec07a9efba123ad2"
+ },
+ {
+  "label": "Fingig · Rue Nicolas Margue",
+  "id": "945471fb3ff46e70"
+ },
+ {
+  "label": "Fingig · Rue de Hautcharage",
+  "id": "5890820954573468"
+ },
+ {
+  "label": "Fingig · Rue de l'Eglise",
+  "id": "c3f3121f5f5c81e3"
+ },
+ {
+  "label": "Fingig · Rue de la Montagne",
+  "id": "806ddadc3b4924eb"
+ },
+ {
+  "label": "Fingig · Rue du Bois",
+  "id": "f8537e1e297e343a"
+ },
+ {
+  "label": "Fingig · Rue du Lavoir",
+  "id": "2a2962e07934d30b"
+ },
+ {
+  "label": "Hautcharage · Am Kallek",
+  "id": "7582aad088418d75"
+ },
+ {
+  "label": "Hautcharage · Am Schack",
+  "id": "8b5fe4a7e97bf4a7"
+ },
+ {
+  "label": "Hautcharage · Avenue de Luxembourg",
+  "id": "b9266f97b5c19e5a"
+ },
+ {
+  "label": "Hautcharage · Cité Bommelscheuer",
+  "id": "415b7f9c3c1b7785"
+ },
+ {
+  "label": "Hautcharage · Cité Grand-Duc Jean",
+  "id": "996fb2611dca6b58"
+ },
+ {
+  "label": "Hautcharage · Cité Jean Christophe",
+  "id": "aa2243df3c42eb7e"
+ },
+ {
+  "label": "Hautcharage · Closebierg",
+  "id": "0bbc46fd24ec82be"
+ },
+ {
+  "label": "Hautcharage · Rue Bommel",
+  "id": "e56677fee2c37dd6"
+ },
+ {
+  "label": "Hautcharage · Rue Eugène Mouschand",
+  "id": "36c481a8433c6b1e"
+ },
+ {
+  "label": "Hautcharage · Rue Héierchen",
+  "id": "0d9e436a2e18b43b"
+ },
+ {
+  "label": "Hautcharage · Rue Itschelt",
+  "id": "74a3358b3f6f1e01"
+ },
+ {
+  "label": "Hautcharage · Rue Jean-Pierre Origer",
+  "id": "f4474d960ea03a4b"
+ },
+ {
+  "label": "Hautcharage · Rue Jean-Pierre Thill",
+  "id": "37ea7ee69e2aaea8"
+ },
+ {
+  "label": "Hautcharage · Rue Jean-Pierre Thiry",
+  "id": "b7cd2c092fc19177"
+ },
+ {
+  "label": "Hautcharage · Rue Laangwiss",
+  "id": "1b07e0d971bac12f"
+ },
+ {
+  "label": "Hautcharage · Rue Nicolas Roth",
+  "id": "6d9fdc1d5e8ed58f"
+ },
+ {
+  "label": "Hautcharage · Rue Prince Henri",
+  "id": "f7828670e0f86ee1"
+ },
+ {
+  "label": "Hautcharage · Rue Roger Frisch",
+  "id": "0d6a620da0113f2e"
+ },
+ {
+  "label": "Hautcharage · Rue de Bascharage",
+  "id": "c114652e7f0fd717"
+ },
+ {
+  "label": "Hautcharage · Rue de Hivange",
+  "id": "a7d3b345c18421d7"
+ },
+ {
+  "label": "Hautcharage · Rue de Schouweiler",
+  "id": "f27c8224524251a3"
+ },
+ {
+  "label": "Hautcharage · Rue de l'Ecole",
+  "id": "19af24875c88ee08"
+ },
+ {
+  "label": "Hautcharage · Rue de l'Eglise",
+  "id": "577e5075d7d87392"
+ },
+ {
+  "label": "Hautcharage · Rue de la Gare",
+  "id": "b4d3571c82e566c2"
+ },
+ {
+  "label": "Hautcharage · Rue de la Libération",
+  "id": "3c9533e541478949"
+ },
+ {
+  "label": "Hautcharage · Rue des Sources",
+  "id": "c58b93f55d282aca"
+ },
+ {
+  "label": "Hautcharage · Rue du Choeur",
+  "id": "b6f40dea6cf7038f"
+ },
+ {
+  "label": "Hautcharage · Rue du Dix Septembre",
+  "id": "62314ea4b54c9a81"
+ },
+ {
+  "label": "Hautcharage · Rue du Moulin",
+  "id": "0612db862987827f"
+ },
+ {
+  "label": "Hautcharage · Winkel",
+  "id": "670ddb6c57b2468d"
+ },
+ {
+  "label": "Hautcharage · Zone Industrielle",
+  "id": "04e0a35b0dade768"
+ },
+ {
+  "label": "Hautcharage · Zone Op Zaemer",
+  "id": "d3d37ae1f6d548f4"
+ },
+ {
+  "label": "Linger · An der Uecht",
+  "id": "626970d0cfac9ad3"
+ },
+ {
+  "label": "Linger · Rue Nicolas Jacqué",
+  "id": "2821b33dedd39ba9"
+ },
+ {
+  "label": "Linger · Rue de la Chiers",
+  "id": "099fe652b5f80cf0"
+ },
+ {
+  "label": "Linger · Rue de la Libération",
+  "id": "0dcab71b9d2f9921"
+ },
+ {
+  "label": "Linger · Rue du Bois",
+  "id": "fa1179e4d0503468"
+ }
+]

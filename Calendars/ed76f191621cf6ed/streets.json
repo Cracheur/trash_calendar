@@ -1,0 +1,3094 @@
+[
+ {
+  "label": "Luxembourg · Ale Wee",
+  "id": "2ec9e85999c57420"
+ },
+ {
+  "label": "Luxembourg · Allée Dwight David Eisenhower",
+  "id": "8c8840402af24a77"
+ },
+ {
+  "label": "Luxembourg · Allée Léopold Goebel",
+  "id": "27e797ee6aa902ca"
+ },
+ {
+  "label": "Luxembourg · Allée Marconi",
+  "id": "d53f638661c97b6a"
+ },
+ {
+  "label": "Luxembourg · Allée Pierre de Mansfeld",
+  "id": "cdd875df3852de9b"
+ },
+ {
+  "label": "Luxembourg · Allée Scheffer",
+  "id": "6f3acba1b38b6e12"
+ },
+ {
+  "label": "Luxembourg · Allée de l'Unioun",
+  "id": "7b202e4bcba2fe58"
+ },
+ {
+  "label": "Luxembourg · Allée des Charmes",
+  "id": "2952dad8472da625"
+ },
+ {
+  "label": "Luxembourg · Allée des Châtaigniers",
+  "id": "46ce3980bdc07d6f"
+ },
+ {
+  "label": "Luxembourg · Allée des Poiriers",
+  "id": "40a872658af2c14f"
+ },
+ {
+  "label": "Luxembourg · Allée des Résistants et des Déportés",
+  "id": "3170507a6c9a8435"
+ },
+ {
+  "label": "Luxembourg · Allée du Carmel",
+  "id": "a378c9f206d4602d"
+ },
+ {
+  "label": "Luxembourg · Am Bongert",
+  "id": "bd4c3dc9e3d044e3"
+ },
+ {
+  "label": "Luxembourg · Am Grëndchen",
+  "id": "4016ee7ed276e101"
+ },
+ {
+  "label": "Luxembourg · Am Haff",
+  "id": "c356a4f41ddd4f89"
+ },
+ {
+  "label": "Luxembourg · Ancienne Côte d'Eich",
+  "id": "79805c2a228aa918"
+ },
+ {
+  "label": "Luxembourg · Avenue Amélie",
+  "id": "6a00d2f7690559a0"
+ },
+ {
+  "label": "Luxembourg · Avenue Charles de Gaulle",
+  "id": "cb9e8b39c8e1a02d"
+ },
+ {
+  "label": "Luxembourg · Avenue Emile Reuter",
+  "id": "b25ec8f6d39c46d0"
+ },
+ {
+  "label": "Luxembourg · Avenue Gaston Diderich",
+  "id": "31a8d0efed9d9d8e"
+ },
+ {
+  "label": "Luxembourg · Avenue Guillaume",
+  "id": "eab482a615e48514"
+ },
+ {
+  "label": "Luxembourg · Avenue Jean-Pierre Pescatore",
+  "id": "d5ef62bee3944407"
+ },
+ {
+  "label": "Luxembourg · Avenue John F. Kennedy",
+  "id": "3f764e826690a2d9"
+ },
+ {
+  "label": "Luxembourg · Avenue Joseph Sax",
+  "id": "4b072295efbbcc84"
+ },
+ {
+  "label": "Luxembourg · Avenue Marie-Thérèse",
+  "id": "c8ee1ce8cb450ed5"
+ },
+ {
+  "label": "Luxembourg · Avenue Monterey",
+  "id": "2a72b503681914ca"
+ },
+ {
+  "label": "Luxembourg · Avenue Pasteur",
+  "id": "40a3aa57c727745f"
+ },
+ {
+  "label": "Luxembourg · Avenue Victor Hugo",
+  "id": "bd3d094e43e900fa"
+ },
+ {
+  "label": "Luxembourg · Avenue de la Faïencerie",
+  "id": "a73f97a33caef6fd"
+ },
+ {
+  "label": "Luxembourg · Avenue de la Gare",
+  "id": "e2bfe0d1de6ac520"
+ },
+ {
+  "label": "Luxembourg · Avenue de la Liberté",
+  "id": "efef506cfb6eee80"
+ },
+ {
+  "label": "Luxembourg · Avenue de la Porte-Neuve",
+  "id": "8d3c576450b878c0"
+ },
+ {
+  "label": "Luxembourg · Avenue des Archiducs",
+  "id": "aa21ecd7b28939aa"
+ },
+ {
+  "label": "Luxembourg · Avenue du Bois",
+  "id": "fadc124863bb2004"
+ },
+ {
+  "label": "Luxembourg · Avenue du Dix Septembre",
+  "id": "6ce3cf5883d1473d"
+ },
+ {
+  "label": "Luxembourg · Bd Grande-Duchesse Joséphine-Charlotte",
+  "id": "3b5c986da60c5c3e"
+ },
+ {
+  "label": "Luxembourg · Bei der Härewiss",
+  "id": "43e87390c7e1c15a"
+ },
+ {
+  "label": "Luxembourg · Beim Béinchen",
+  "id": "94ceda2e777ecfdf"
+ },
+ {
+  "label": "Luxembourg · Bisserweg",
+  "id": "a469161e66d56812"
+ },
+ {
+  "label": "Luxembourg · Boulevard Charles Simonis",
+  "id": "33e221daddc1ea04"
+ },
+ {
+  "label": "Luxembourg · Boulevard Dr Charles Marx",
+  "id": "3bce06a65e8f40d8"
+ },
+ {
+  "label": "Luxembourg · Boulevard Dr Ernest Feltgen",
+  "id": "fea8fed448cd4b28"
+ },
+ {
+  "label": "Luxembourg · Boulevard Emmanuel Servais",
+  "id": "45ffc9e3580e981d"
+ },
+ {
+  "label": "Luxembourg · Boulevard F.W. Raiffeisen",
+  "id": "30354ca26c1a6bad"
+ },
+ {
+  "label": "Luxembourg · Boulevard Franklin D. Roosevelt",
+  "id": "30460c4ca089b0b9"
+ },
+ {
+  "label": "Luxembourg · Boulevard Grande-Duchesse Charlotte",
+  "id": "45a747a34a203475"
+ },
+ {
+  "label": "Luxembourg · Boulevard Gustave Jacquemart",
+  "id": "0ebae9308bb61ccd"
+ },
+ {
+  "label": "Luxembourg · Boulevard Général George S. Patton",
+  "id": "89b6c83929027880"
+ },
+ {
+  "label": "Luxembourg · Boulevard Jean Ulveling",
+  "id": "ee49f111c0dfba1a"
+ },
+ {
+  "label": "Luxembourg · Boulevard John J. Pershing",
+  "id": "0c31ccebfcc8f101"
+ },
+ {
+  "label": "Luxembourg · Boulevard Joseph II",
+  "id": "be94b34b6f43502b"
+ },
+ {
+  "label": "Luxembourg · Boulevard Jules Salentiny",
+  "id": "5cd2d0e0d6ee3498"
+ },
+ {
+  "label": "Luxembourg · Boulevard Kaltreis",
+  "id": "eb8d0bd3b8c81941"
+ },
+ {
+  "label": "Luxembourg · Boulevard Konrad Adenauer",
+  "id": "7cde8763db0ac272"
+ },
+ {
+  "label": "Luxembourg · Boulevard Marcel Cahen",
+  "id": "a635c38be4611c47"
+ },
+ {
+  "label": "Luxembourg · Boulevard Napoléon 1er",
+  "id": "23a2f6eabae7248a"
+ },
+ {
+  "label": "Luxembourg · Boulevard Paul Eyschen",
+  "id": "a457406a0b1ab2b7"
+ },
+ {
+  "label": "Luxembourg · Boulevard Pierre Dupong",
+  "id": "1c84d2045533cc41"
+ },
+ {
+  "label": "Luxembourg · Boulevard Pierre Frieden",
+  "id": "bffd40d2929106a0"
+ },
+ {
+  "label": "Luxembourg · Boulevard Pierre Werner",
+  "id": "0a4ab67b1652f993"
+ },
+ {
+  "label": "Luxembourg · Boulevard Prince Charles",
+  "id": "2936d2c56dfcb70a"
+ },
+ {
+  "label": "Luxembourg · Boulevard Prince Félix",
+  "id": "e36e85a7b642d58c"
+ },
+ {
+  "label": "Luxembourg · Boulevard Prince Henri",
+  "id": "4a20d36332900d30"
+ },
+ {
+  "label": "Luxembourg · Boulevard Robert Baden-Powell",
+  "id": "89f632878890939f"
+ },
+ {
+  "label": "Luxembourg · Boulevard Royal",
+  "id": "d27368c58e9e6cc6"
+ },
+ {
+  "label": "Luxembourg · Boulevard d'Avranches",
+  "id": "822af966eea86a80"
+ },
+ {
+  "label": "Luxembourg · Boulevard de Kockelscheuer",
+  "id": "7f676ca36e9ad02a"
+ },
+ {
+  "label": "Luxembourg · Boulevard de Verdun",
+  "id": "bbcdb13491793a54"
+ },
+ {
+  "label": "Luxembourg · Boulevard de l'Alzette",
+  "id": "bf1a03ca4d203a6b"
+ },
+ {
+  "label": "Luxembourg · Boulevard de la Foire",
+  "id": "4496c129ed11b8cb"
+ },
+ {
+  "label": "Luxembourg · Boulevard de la Fraternité",
+  "id": "8de817a167d07150"
+ },
+ {
+  "label": "Luxembourg · Boulevard de la Pétrusse",
+  "id": "63b8faad58cc5e8d"
+ },
+ {
+  "label": "Luxembourg · Boulevard du Brill",
+  "id": "736c74d472c22eca"
+ },
+ {
+  "label": "Luxembourg · Brandgässel",
+  "id": "bce2d164c2f6975b"
+ },
+ {
+  "label": "Luxembourg · Chemin de Roedgen",
+  "id": "8eece8cc0c8f5114"
+ },
+ {
+  "label": "Luxembourg · Château de Beggen",
+  "id": "aa12a8f296ad0da3"
+ },
+ {
+  "label": "Luxembourg · Circuit de la Foire Internationale",
+  "id": "ab4f8496908adbce"
+ },
+ {
+  "label": "Luxembourg · Cour du Couvent",
+  "id": "e40eae4ed49e1101"
+ },
+ {
+  "label": "Luxembourg · Côte d'Eich",
+  "id": "9b554b271ef7b069"
+ },
+ {
+  "label": "Luxembourg · Dernier Sol",
+  "id": "901125390adb3b52"
+ },
+ {
+  "label": "Luxembourg · Eicherfeld",
+  "id": "10e1c791013ba750"
+ },
+ {
+  "label": "Luxembourg · Fond St Martin",
+  "id": "23b59792043f50e2"
+ },
+ {
+  "label": "Luxembourg · Grand-Rue",
+  "id": "54f2a6a8a4bc216a"
+ },
+ {
+  "label": "Luxembourg · Ierzewee",
+  "id": "5bf1592592d752c8"
+ },
+ {
+  "label": "Luxembourg · Impasse Drosbach",
+  "id": "0803b5e2dc87b7e8"
+ },
+ {
+  "label": "Luxembourg · Knäppchen",
+  "id": "17402f118f49e172"
+ },
+ {
+  "label": "Luxembourg · Kohlenberg",
+  "id": "aa9de42e6d79c515"
+ },
+ {
+  "label": "Luxembourg · Leemerwee",
+  "id": "89753086ee0ad779"
+ },
+ {
+  "label": "Luxembourg · Marché-aux-Poissons",
+  "id": "95f608a7abeb7c69"
+ },
+ {
+  "label": "Luxembourg · Millegässel",
+  "id": "68b721415ef4ac1d"
+ },
+ {
+  "label": "Luxembourg · Montée Pilate",
+  "id": "e8ccedc87a5eb963"
+ },
+ {
+  "label": "Luxembourg · Montée St Crépin",
+  "id": "f551e35931eb7d62"
+ },
+ {
+  "label": "Luxembourg · Montée Thommes",
+  "id": "bd1f9f713664373e"
+ },
+ {
+  "label": "Luxembourg · Montée de Clausen",
+  "id": "8b0730dd0a19f3bd"
+ },
+ {
+  "label": "Luxembourg · Montée de Dommeldange",
+  "id": "3d6397ece4079a58"
+ },
+ {
+  "label": "Luxembourg · Montée de Pfaffenthal",
+  "id": "5cb4e880d63749a0"
+ },
+ {
+  "label": "Luxembourg · Montée de la Pétrusse",
+  "id": "ff19bbf031473692"
+ },
+ {
+  "label": "Luxembourg · Montée des Tilleuls",
+  "id": "452eb180c4a71430"
+ },
+ {
+  "label": "Luxembourg · Montée du Grund",
+  "id": "d096ee33cfb01159"
+ },
+ {
+  "label": "Luxembourg · Mühlenweg",
+  "id": "2b0b3949f3ad4f27"
+ },
+ {
+  "label": "Luxembourg · Op der Heed",
+  "id": "dc2c5080b6f07774"
+ },
+ {
+  "label": "Luxembourg · Park Dräi Eechelen",
+  "id": "1e4a00585a5de3ac"
+ },
+ {
+  "label": "Luxembourg · Passage Gëlle Klack",
+  "id": "37cc34ec78982dfc"
+ },
+ {
+  "label": "Luxembourg · Place Abbé P.J. Charles Mullendorff",
+  "id": "4e8c8d88b70551be"
+ },
+ {
+  "label": "Luxembourg · Place Auguste Engel",
+  "id": "072d06b3e35fab63"
+ },
+ {
+  "label": "Luxembourg · Place Auguste Laurent",
+  "id": "ebff6727564ea679"
+ },
+ {
+  "label": "Luxembourg · Place Emile Hamilius",
+  "id": "dc42efdacbf4a278"
+ },
+ {
+  "label": "Luxembourg · Place Emile Mousel",
+  "id": "92467d0c885c4540"
+ },
+ {
+  "label": "Luxembourg · Place François-Joseph Dargent",
+  "id": "c6a2ed2241e56cd7"
+ },
+ {
+  "label": "Luxembourg · Place Guillaume II",
+  "id": "f530d5480f5d6257"
+ },
+ {
+  "label": "Luxembourg · Place Jean Heinisch",
+  "id": "5f381d434c7feee2"
+ },
+ {
+  "label": "Luxembourg · Place Jeanne d'Arc",
+  "id": "afd37da2ef4ceba6"
+ },
+ {
+  "label": "Luxembourg · Place Joseph Thorn",
+  "id": "e0a28d16a24534ee"
+ },
+ {
+  "label": "Luxembourg · Place Léon XIII",
+  "id": "5f479bb918c85e0d"
+ },
+ {
+  "label": "Luxembourg · Place Nicolas Philippe",
+  "id": "0facf0cd781649b3"
+ },
+ {
+  "label": "Luxembourg · Place Sauerwiss",
+  "id": "3beedc568cab4801"
+ },
+ {
+  "label": "Luxembourg · Place St Willibrord",
+  "id": "8afb5af409c4a888"
+ },
+ {
+  "label": "Luxembourg · Place Ste Cunégonde",
+  "id": "53aee0e215f58ed5"
+ },
+ {
+  "label": "Luxembourg · Place Sts Pierre et Paul",
+  "id": "edcddddf05d48d67"
+ },
+ {
+  "label": "Luxembourg · Place Virchow",
+  "id": "97029900ffa5cd79"
+ },
+ {
+  "label": "Luxembourg · Place Winston Churchill",
+  "id": "7793c9475cac0cfe"
+ },
+ {
+  "label": "Luxembourg · Place d'Armes",
+  "id": "f145ba73f9b64f31"
+ },
+ {
+  "label": "Luxembourg · Place de Bruxelles",
+  "id": "693c579f005140a0"
+ },
+ {
+  "label": "Luxembourg · Place de Clairefontaine",
+  "id": "873eaef3658bdc4e"
+ },
+ {
+  "label": "Luxembourg · Place de Durbuy",
+  "id": "88fc361814c70dc2"
+ },
+ {
+  "label": "Luxembourg · Place de France",
+  "id": "71f56eaf513bcc31"
+ },
+ {
+  "label": "Luxembourg · Place de Gand",
+  "id": "d76a6b3a6348fe27"
+ },
+ {
+  "label": "Luxembourg · Place de Liège",
+  "id": "d6ec6ca0545606cd"
+ },
+ {
+  "label": "Luxembourg · Place de Metz",
+  "id": "f7eef27edd73d081"
+ },
+ {
+  "label": "Luxembourg · Place de Nancy",
+  "id": "82756d56483a0c67"
+ },
+ {
+  "label": "Luxembourg · Place de Paris",
+  "id": "39541e0b55257120"
+ },
+ {
+  "label": "Luxembourg · Place de Roedgen",
+  "id": "78a1c03e3eaa2ca7"
+ },
+ {
+  "label": "Luxembourg · Place de Strasbourg",
+  "id": "c2fa6954deca068e"
+ },
+ {
+  "label": "Luxembourg · Place de l'Europe",
+  "id": "95a47e38869aa9e1"
+ },
+ {
+  "label": "Luxembourg · Place de la Constitution",
+  "id": "d620610aab29e955"
+ },
+ {
+  "label": "Luxembourg · Place de la Gare",
+  "id": "23a5918d8ec42cd9"
+ },
+ {
+  "label": "Luxembourg · Place des Bains",
+  "id": "6506db21e3abaad3"
+ },
+ {
+  "label": "Luxembourg · Place des Pays-Bas",
+  "id": "873974aa22372758"
+ },
+ {
+  "label": "Luxembourg · Place du Parc",
+  "id": "53c9586cd7c8eb9b"
+ },
+ {
+  "label": "Luxembourg · Place du Théâtre",
+  "id": "3d69e349f135bc23"
+ },
+ {
+  "label": "Luxembourg · Plateau Altmünster",
+  "id": "eff86423da866db7"
+ },
+ {
+  "label": "Luxembourg · Plateau du Rham",
+  "id": "df4b10fafbfd88a5"
+ },
+ {
+  "label": "Luxembourg · Plateau du St Esprit",
+  "id": "44b112366e4d7cbc"
+ },
+ {
+  "label": "Luxembourg · Rangwee",
+  "id": "00f470fae3c8d6fc"
+ },
+ {
+  "label": "Luxembourg · Raspert",
+  "id": "ab4b89cce015c496"
+ },
+ {
+  "label": "Luxembourg · Reckenthal",
+  "id": "49a89ebe951751ee"
+ },
+ {
+  "label": "Luxembourg · Rives de Clausen",
+  "id": "fbbb1db69ce23ee4"
+ },
+ {
+  "label": "Luxembourg · Route d'Arlon",
+  "id": "ca91c86057590a4d"
+ },
+ {
+  "label": "Luxembourg · Route d'Echternach",
+  "id": "4f9d5db88fcf428b"
+ },
+ {
+  "label": "Luxembourg · Route d'Esch",
+  "id": "6cab6bd7d6ccc855"
+ },
+ {
+  "label": "Luxembourg · Route de Bettembourg",
+  "id": "e6c15ba9b0140931"
+ },
+ {
+  "label": "Luxembourg · Route de Longwy",
+  "id": "1e34fbe4cc387db2"
+ },
+ {
+  "label": "Luxembourg · Route de Remich",
+  "id": "7de2649750ea5a66"
+ },
+ {
+  "label": "Luxembourg · Route de Thionville",
+  "id": "931c280adbbe76b4"
+ },
+ {
+  "label": "Luxembourg · Rue Abbé François Lascombes",
+  "id": "0a4952f0a639ed4c"
+ },
+ {
+  "label": "Luxembourg · Rue Abbé Jos Keup",
+  "id": "a90626f8965ab53f"
+ },
+ {
+  "label": "Luxembourg · Rue Adam Roberti",
+  "id": "4e8e91e2ce9ab025"
+ },
+ {
+  "label": "Luxembourg · Rue Adolphe",
+  "id": "0d5b53af54623db4"
+ },
+ {
+  "label": "Luxembourg · Rue Adolphe Fischer",
+  "id": "7ec3ae8b5e5cf621"
+ },
+ {
+  "label": "Luxembourg · Rue Adolphe Omlor",
+  "id": "c8df2fe9ca8ccdea"
+ },
+ {
+  "label": "Luxembourg · Rue Albert 1er",
+  "id": "b4634bbcd4813b8a"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Borschette",
+  "id": "4a3d0e14f5bb41ac"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Calmes",
+  "id": "fbdc7382ae4ecb75"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Einstein",
+  "id": "9a6d354478769018"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Philippe",
+  "id": "6811d282c9a19b98"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Steffen",
+  "id": "fea98542eecbb6a4"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Unden",
+  "id": "d7ff7900cdd7e70b"
+ },
+ {
+  "label": "Luxembourg · Rue Albert Wehrer",
+  "id": "51829227716747a2"
+ },
+ {
+  "label": "Luxembourg · Rue Alcide de Gasperi",
+  "id": "526f77a3264be8d8"
+ },
+ {
+  "label": "Luxembourg · Rue Aldringen",
+  "id": "71516df6ba46ce89"
+ },
+ {
+  "label": "Luxembourg · Rue Alexandre Fleming",
+  "id": "d4484f16604c995b"
+ },
+ {
+  "label": "Luxembourg · Rue Alfred Kowalsky",
+  "id": "1b67ebe43c7eb927"
+ },
+ {
+  "label": "Luxembourg · Rue Alfred de Musset",
+  "id": "66a57418ae3e0625"
+ },
+ {
+  "label": "Luxembourg · Rue Aloyse Kayser",
+  "id": "a3f69cc3ece89832"
+ },
+ {
+  "label": "Luxembourg · Rue Aloyse Meyer",
+  "id": "d4d9997e457d16d6"
+ },
+ {
+  "label": "Luxembourg · Rue Alphonse Munchen",
+  "id": "8510013a55d3915c"
+ },
+ {
+  "label": "Luxembourg · Rue Alphonse Rupprecht",
+  "id": "bbfc7941e09ff4f2"
+ },
+ {
+  "label": "Luxembourg · Rue Alphonse Weicker",
+  "id": "f54d3ba47c734e40"
+ },
+ {
+  "label": "Luxembourg · Rue Anatole France",
+  "id": "669d371ccdef8eb5"
+ },
+ {
+  "label": "Luxembourg · Rue Andrea Costa-Delvaux",
+  "id": "f43d41b7f94fa360"
+ },
+ {
+  "label": "Luxembourg · Rue André Chevalier",
+  "id": "3c2839fa5444414f"
+ },
+ {
+  "label": "Luxembourg · Rue André Duchscher",
+  "id": "f4f69b221443b3ab"
+ },
+ {
+  "label": "Luxembourg · Rue André Vésale",
+  "id": "c55f47e3ae75a9d5"
+ },
+ {
+  "label": "Luxembourg · Rue Anne Beffort",
+  "id": "84e5d52ae17d38e8"
+ },
+ {
+  "label": "Luxembourg · Rue Annette Schwall-Lacroix",
+  "id": "ec6a8c89f8ce3517"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine",
+  "id": "ff1289540f255768"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine Godart",
+  "id": "5b48aa80110812fa"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine Hirsch",
+  "id": "9815d59c77cabb4e"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine Jans",
+  "id": "d8bc715ae3f7af91"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine Luja",
+  "id": "bc51f92dc4b796d8"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine Meyer",
+  "id": "afa9a97dcaf5a768"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine Zinnen",
+  "id": "48f336535d08fcb4"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine de Saint-Exupéry",
+  "id": "5d0ad59eb9221e81"
+ },
+ {
+  "label": "Luxembourg · Rue Antoine-François Van Der Meulen",
+  "id": "bc672d2945dfe0a9"
+ },
+ {
+  "label": "Luxembourg · Rue Aristide Briand",
+  "id": "a41b88abafe0bc1b"
+ },
+ {
+  "label": "Luxembourg · Rue Aristides de Sousa Mendes",
+  "id": "5ed4f07cd06d40c0"
+ },
+ {
+  "label": "Luxembourg · Rue Arthur Herchen",
+  "id": "1e585eb9c360663c"
+ },
+ {
+  "label": "Luxembourg · Rue Arthur Knaff",
+  "id": "24d0278fc76e0c7f"
+ },
+ {
+  "label": "Luxembourg · Rue Astrid",
+  "id": "ea0f42bc9a00e1e6"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Charles",
+  "id": "b8cdbdedeeceeb5e"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Laval",
+  "id": "4858c8c298c457a8"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Letellier",
+  "id": "277cabf3250880dc"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Liesch",
+  "id": "224f636bc1bed650"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Lumière",
+  "id": "6b54765cfa2b0297"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Neyen",
+  "id": "ce480110bb5d0a21"
+ },
+ {
+  "label": "Luxembourg · Rue Auguste Trémont",
+  "id": "8f8adf97f093be04"
+ },
+ {
+  "label": "Luxembourg · Rue Ausone",
+  "id": "daaf156c8669b825"
+ },
+ {
+  "label": "Luxembourg · Rue Batty Weber",
+  "id": "d6dc3047ccb77010"
+ },
+ {
+  "label": "Luxembourg · Rue Baudouin",
+  "id": "fde2ac381d0878d8"
+ },
+ {
+  "label": "Luxembourg · Rue Beaumont",
+  "id": "15688b9ad3d7caa5"
+ },
+ {
+  "label": "Luxembourg · Rue Beck",
+  "id": "2e588c7a1963f4cd"
+ },
+ {
+  "label": "Luxembourg · Rue Belle-Vue",
+  "id": "7695d75d177eae6a"
+ },
+ {
+  "label": "Luxembourg · Rue Bender",
+  "id": "cbdda1ae14099830"
+ },
+ {
+  "label": "Luxembourg · Rue Benjamin Franklin",
+  "id": "07482367b9aa8909"
+ },
+ {
+  "label": "Luxembourg · Rue Bernard Haal",
+  "id": "918ff329dfaf3c78"
+ },
+ {
+  "label": "Luxembourg · Rue Bischoff",
+  "id": "1a99f47b1accb58f"
+ },
+ {
+  "label": "Luxembourg · Rue Béatrix de Bourbon",
+  "id": "fdc665dac60f691e"
+ },
+ {
+  "label": "Luxembourg · Rue C.M. Spoo",
+  "id": "f57e0d630bed60e6"
+ },
+ {
+  "label": "Luxembourg · Rue Camille Polfer",
+  "id": "7d2266e9a80576c9"
+ },
+ {
+  "label": "Luxembourg · Rue Camille Wampach",
+  "id": "812d029f864e4aaf"
+ },
+ {
+  "label": "Luxembourg · Rue Carlo Hemmer",
+  "id": "3a7d7676e133d258"
+ },
+ {
+  "label": "Luxembourg · Rue Caroline Baldauff-Rothermel",
+  "id": "d7c0c888a2916da2"
+ },
+ {
+  "label": "Luxembourg · Rue Cents",
+  "id": "b38f7f96a773178a"
+ },
+ {
+  "label": "Luxembourg · Rue Ch. W. Gluck",
+  "id": "b50f5e10bf8d63c5"
+ },
+ {
+  "label": "Luxembourg · Rue Charlemagne",
+  "id": "71144e9a9256aa94"
+ },
+ {
+  "label": "Luxembourg · Rue Charles Arendt",
+  "id": "ed63d2340f300f01"
+ },
+ {
+  "label": "Luxembourg · Rue Charles Bernhoeft",
+  "id": "685e00d69cba35a7"
+ },
+ {
+  "label": "Luxembourg · Rue Charles Calmette",
+  "id": "4c9f035d1f9f3ac5"
+ },
+ {
+  "label": "Luxembourg · Rue Charles Darwin",
+  "id": "ebb4f6476dee9a44"
+ },
+ {
+  "label": "Luxembourg · Rue Charles Gounod",
+  "id": "84da8a0fafa99766"
+ },
+ {
+  "label": "Luxembourg · Rue Charles IV",
+  "id": "93afaf6d3cb45659"
+ },
+ {
+  "label": "Luxembourg · Rue Charles Martel",
+  "id": "46bc4b27900e0d6c"
+ },
+ {
+  "label": "Luxembourg · Rue Charles VI",
+  "id": "26d763921bd50f63"
+ },
+ {
+  "label": "Luxembourg · Rue Charles de Tornaco",
+  "id": "6aeae18e2923648c"
+ },
+ {
+  "label": "Luxembourg · Rue Charles-Léon Hammes",
+  "id": "cbc3a339063f9213"
+ },
+ {
+  "label": "Luxembourg · Rue Charles-Quint",
+  "id": "393663bd5e5ff5c2"
+ },
+ {
+  "label": "Luxembourg · Rue Charlotte Engels",
+  "id": "cfcf68d3a608277c"
+ },
+ {
+  "label": "Luxembourg · Rue Chimay",
+  "id": "666953e3860fa503"
+ },
+ {
+  "label": "Luxembourg · Rue Chingiz T. Aitmatov",
+  "id": "11cdaa3662785948"
+ },
+ {
+  "label": "Luxembourg · Rue Christophe Colomb",
+  "id": "2d9d10cabc819aba"
+ },
+ {
+  "label": "Luxembourg · Rue Christophe Plantin",
+  "id": "636320a9ba5c5de5"
+ },
+ {
+  "label": "Luxembourg · Rue Comte Joseph de Ferraris",
+  "id": "abdfb9c63d369823"
+ },
+ {
+  "label": "Luxembourg · Rue Conrad 1er",
+  "id": "da542320728444be"
+ },
+ {
+  "label": "Luxembourg · Rue Cyprien Merjai",
+  "id": "52db1ac580287b18"
+ },
+ {
+  "label": "Luxembourg · Rue Dante",
+  "id": "9292c124e41dd96d"
+ },
+ {
+  "label": "Luxembourg · Rue Demy Schlechter",
+  "id": "d0424dd5c317c740"
+ },
+ {
+  "label": "Luxembourg · Rue Dicks",
+  "id": "d49738cf1af38f9f"
+ },
+ {
+  "label": "Luxembourg · Rue Dominique Lang",
+  "id": "9996c29ff74a1a4a"
+ },
+ {
+  "label": "Luxembourg · Rue Dr Nicolas Clasen",
+  "id": "260eaf352dc15f32"
+ },
+ {
+  "label": "Luxembourg · Rue Edmond Dune",
+  "id": "84e6635f42a8badf"
+ },
+ {
+  "label": "Luxembourg · Rue Edouard Grenier",
+  "id": "a7c67dc592c50198"
+ },
+ {
+  "label": "Luxembourg · Rue Edward Steichen",
+  "id": "96647a26a00cf286"
+ },
+ {
+  "label": "Luxembourg · Rue Eecherschmelz",
+  "id": "404209df93d9cbab"
+ },
+ {
+  "label": "Luxembourg · Rue Emile Bian",
+  "id": "5c2cb7112a0e9826"
+ },
+ {
+  "label": "Luxembourg · Rue Emile Duployé",
+  "id": "639ca221389a36d1"
+ },
+ {
+  "label": "Luxembourg · Rue Emile Lavandier",
+  "id": "31d1c6028aad4184"
+ },
+ {
+  "label": "Luxembourg · Rue Emile Mayrisch",
+  "id": "f3751ad8f1e2ec87"
+ },
+ {
+  "label": "Luxembourg · Rue Emile Metz",
+  "id": "2f14c0f2d9ccd061"
+ },
+ {
+  "label": "Luxembourg · Rue Emile Verhaeren",
+  "id": "5fba1af321fcd404"
+ },
+ {
+  "label": "Luxembourg · Rue Englebert Neveu",
+  "id": "486dcf582e827f75"
+ },
+ {
+  "label": "Luxembourg · Rue Erasme",
+  "id": "6297c7c3c8fb91c4"
+ },
+ {
+  "label": "Luxembourg · Rue Ermesinde",
+  "id": "0f4f21a5acb6e7db"
+ },
+ {
+  "label": "Luxembourg · Rue Ernest Koch",
+  "id": "ee7f1e9b70fac439"
+ },
+ {
+  "label": "Luxembourg · Rue Eugène Ruppert",
+  "id": "1a46374239193e5f"
+ },
+ {
+  "label": "Luxembourg · Rue Eugène Schaus",
+  "id": "eb77b79ae5f87e6d"
+ },
+ {
+  "label": "Luxembourg · Rue Eugène Wolff",
+  "id": "ba958fbb0b921aba"
+ },
+ {
+  "label": "Luxembourg · Rue Evrard Ketten",
+  "id": "d9e3aed0a986b79a"
+ },
+ {
+  "label": "Luxembourg · Rue Evy Friedrich",
+  "id": "e31236efc8b293a6"
+ },
+ {
+  "label": "Luxembourg · Rue Fanny Leclerc",
+  "id": "d7291963e38efb1f"
+ },
+ {
+  "label": "Luxembourg · Rue Fernand D'Huart",
+  "id": "1af44cec562e91fe"
+ },
+ {
+  "label": "Luxembourg · Rue Fernand Mertens",
+  "id": "80660a470c5daa6b"
+ },
+ {
+  "label": "Luxembourg · Rue Frantz Clément",
+  "id": "345b56b7c55c06b3"
+ },
+ {
+  "label": "Luxembourg · Rue Frantz Seimetz",
+  "id": "9b7f1dcffa87b9d9"
+ },
+ {
+  "label": "Luxembourg · Rue Franz Liszt",
+  "id": "b8602e65adf490a9"
+ },
+ {
+  "label": "Luxembourg · Rue François Baclesse",
+  "id": "a24e4703ab5088f6"
+ },
+ {
+  "label": "Luxembourg · Rue François Faber",
+  "id": "bc79bff445be3c24"
+ },
+ {
+  "label": "Luxembourg · Rue François Hogenberg",
+  "id": "22e43307cef32ec9"
+ },
+ {
+  "label": "Luxembourg · Rue François Sébastien Tinant",
+  "id": "c3c158c8a6fb7c93"
+ },
+ {
+  "label": "Luxembourg · Rue Friedrich Wilhelm Engelhardt",
+  "id": "35b7c5974022865d"
+ },
+ {
+  "label": "Luxembourg · Rue Félix de Blochausen",
+  "id": "cbf56446183ff60a"
+ },
+ {
+  "label": "Luxembourg · Rue Gabriel Lippmann",
+  "id": "cd2820ccb74ab7c7"
+ },
+ {
+  "label": "Luxembourg · Rue Gabriel de Marie",
+  "id": "7acd3d6bc14641d0"
+ },
+ {
+  "label": "Luxembourg · Rue Galileo Galilei",
+  "id": "be1386a027453ff0"
+ },
+ {
+  "label": "Luxembourg · Rue Genistre",
+  "id": "71eecc4f6b4ee328"
+ },
+ {
+  "label": "Luxembourg · Rue George C. Marshall",
+  "id": "f29a4c2860ec8881"
+ },
+ {
+  "label": "Luxembourg · Rue Georges Clemenceau",
+  "id": "9dc668ab32753ee6"
+ },
+ {
+  "label": "Luxembourg · Rue Gerhard Mercator",
+  "id": "d66f6df199f94915"
+ },
+ {
+  "label": "Luxembourg · Rue Gioacchino Rossini",
+  "id": "20fc82caa55e8d07"
+ },
+ {
+  "label": "Luxembourg · Rue Giselbert",
+  "id": "da1a8000e5014639"
+ },
+ {
+  "label": "Luxembourg · Rue Giuseppe Verdi",
+  "id": "ae6566e434d17f3a"
+ },
+ {
+  "label": "Luxembourg · Rue Glesener",
+  "id": "c12a45bb6a5bee13"
+ },
+ {
+  "label": "Luxembourg · Rue Godchaux",
+  "id": "d0cdce30b9947888"
+ },
+ {
+  "label": "Luxembourg · Rue Goethe",
+  "id": "97804d8e41c99d2f"
+ },
+ {
+  "label": "Luxembourg · Rue Guido Oppenheim",
+  "id": "3f1560b6366c3f2c"
+ },
+ {
+  "label": "Luxembourg · Rue Guillaume Capus",
+  "id": "b5e9d0606f5c9ad3"
+ },
+ {
+  "label": "Luxembourg · Rue Guillaume J. Kroll",
+  "id": "06d0056812536813"
+ },
+ {
+  "label": "Luxembourg · Rue Guillaume Schneider",
+  "id": "5f31bd8c9f4f3d88"
+ },
+ {
+  "label": "Luxembourg · Rue Guillaume de Machault",
+  "id": "5b7ef391fe49dd84"
+ },
+ {
+  "label": "Luxembourg · Rue Gustave Kahnt",
+  "id": "f1b4030b70397de3"
+ },
+ {
+  "label": "Luxembourg · Rue Général Major Lunsford E. Oliver",
+  "id": "c407854561531f60"
+ },
+ {
+  "label": "Luxembourg · Rue Général Omar N. Bradley",
+  "id": "7970098b3afb7acb"
+ },
+ {
+  "label": "Luxembourg · Rue Haute",
+  "id": "67737002af3064f1"
+ },
+ {
+  "label": "Luxembourg · Rue Heinrich Aigner",
+  "id": "12ede49b4e2fa171"
+ },
+ {
+  "label": "Luxembourg · Rue Heinrich Heine",
+  "id": "a15ef453b17966fe"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Dunant",
+  "id": "fa58374fac14375b"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Frommes",
+  "id": "707d6dbf625357d3"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Heymanns",
+  "id": "5ec22360b21ff75c"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Lamormesnil",
+  "id": "450562d27c8b5e3c"
+ },
+ {
+  "label": "Luxembourg · Rue Henri M. Schnadt",
+  "id": "77a30182477b07ad"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Pensis",
+  "id": "fe4c8a35576779e4"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Tudor",
+  "id": "9d34536f4aa7140f"
+ },
+ {
+  "label": "Luxembourg · Rue Henri VII",
+  "id": "02d46e42672f1bfe"
+ },
+ {
+  "label": "Luxembourg · Rue Henri Vannérus",
+  "id": "ddbcacd0d44e83a5"
+ },
+ {
+  "label": "Luxembourg · Rue Herbert Schaefer",
+  "id": "6f8f14de1430e926"
+ },
+ {
+  "label": "Luxembourg · Rue Hildegard von Bingen",
+  "id": "5c6de3fa49fb5459"
+ },
+ {
+  "label": "Luxembourg · Rue Hugo Gernsback",
+  "id": "e9881db29b08bfbd"
+ },
+ {
+  "label": "Luxembourg · Rue Ignace de la Fontaine",
+  "id": "f3a4918a3a7d4eee"
+ },
+ {
+  "label": "Luxembourg · Rue Irmine",
+  "id": "e62e3463f8ccb409"
+ },
+ {
+  "label": "Luxembourg · Rue Isaac Newton",
+  "id": "72b35f5c37a1e930"
+ },
+ {
+  "label": "Luxembourg · Rue J.A. Muller",
+  "id": "a9a3619b7dd964bd"
+ },
+ {
+  "label": "Luxembourg · Rue Jacques Lamort",
+  "id": "601e03b1a746eeff"
+ },
+ {
+  "label": "Luxembourg · Rue Jacques Stas",
+  "id": "eba591d6ef0b01a4"
+ },
+ {
+  "label": "Luxembourg · Rue Jacques Sturm",
+  "id": "812749023a65b3d3"
+ },
+ {
+  "label": "Luxembourg · Rue Jacques de Deventer",
+  "id": "e8b2cbcae2dcb457"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Bertels",
+  "id": "c73b7f73916ace74"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Bertholet",
+  "id": "f740f7f08ea18a18"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Chalop",
+  "id": "db23f45020ea232a"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Engling",
+  "id": "940d1f372b9923bc"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Jacoby",
+  "id": "b2d87a52995cc1c6"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Jaures",
+  "id": "1848827b6e115a7e"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Linden",
+  "id": "fde2d423809ef42b"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Mersch-Wittenauer",
+  "id": "4b0a61481ea8408d"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Monnet",
+  "id": "f400f04c465fb521"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Origer",
+  "id": "d7a90feed4d2f753"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Piret",
+  "id": "6449134fad199163"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Schaack",
+  "id": "13917d8b2715e7ca"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Schoetter",
+  "id": "77f649aec8bb103b"
+ },
+ {
+  "label": "Luxembourg · Rue Jean Soupert",
+  "id": "abf4b769cd475f54"
+ },
+ {
+  "label": "Luxembourg · Rue Jean l'Aveugle",
+  "id": "35f5dcd5c86435c7"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Baptiste Esch",
+  "id": "6c1c1a9cbc5533a7"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Baptiste Fresez",
+  "id": "c17719087ad51b40"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Baptiste Gellé",
+  "id": "e2259f26daf9ee4d"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Baptiste Merkels",
+  "id": "1fd077ea79679453"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Baptiste Nothomb",
+  "id": "86b736e80177b3e2"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-François Boch",
+  "id": "143a3539f526ce19"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-François Gangler",
+  "id": "ba8ede3b02793197"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Gaspard de Cicignon",
+  "id": "58d5c66f61c40e30"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Georges Willmar",
+  "id": "dc112448b716887f"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Beckius",
+  "id": "0b0f235005c1159a"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Beicht",
+  "id": "44db1fde57f64b13"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Biermann",
+  "id": "8bcadc6de99fd0fa"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Brasseur",
+  "id": "8fbda434a5a3abe4"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre David Heldenstein",
+  "id": "a1cfae7a248124e8"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Erpelding",
+  "id": "212b7d6288066b78"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Huberty",
+  "id": "13772b3260594fef"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Kemmer",
+  "id": "6b08d699e853ea72"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Koenig",
+  "id": "a6c0310721e10c42"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Koltz",
+  "id": "f4e4b6f98ba5891c"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Lamboray",
+  "id": "c8023d9a63937c5d"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Pier",
+  "id": "ca21eddaeb4aff05"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Probst",
+  "id": "01da610f9bfd3e5c"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Sauvage",
+  "id": "4e53bddf1a89b234"
+ },
+ {
+  "label": "Luxembourg · Rue Jean-Pierre Thoma",
+  "id": "e7c5749b4a069347"
+ },
+ {
+  "label": "Luxembourg · Rue Jeanne Rouff",
+  "id": "4c98ac4cb071d0d3"
+ },
+ {
+  "label": "Luxembourg · Rue Johannes Gutenberg",
+  "id": "ff457a808a0837ea"
+ },
+ {
+  "label": "Luxembourg · Rue Johannes Kepler",
+  "id": "76a49bed4f4c9144"
+ },
+ {
+  "label": "Luxembourg · Rue John L. Mac Adam",
+  "id": "6873016c0269323e"
+ },
+ {
+  "label": "Luxembourg · Rue Johny Flick",
+  "id": "68593868794751fa"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Hansen",
+  "id": "73070b375a1c6373"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Heintz",
+  "id": "beccac212080abf2"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Hess",
+  "id": "06b4c8609007bba1"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Junck",
+  "id": "8dd67743ad5503f2"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Kutter",
+  "id": "bc3805cd114e07a4"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Leydenbach",
+  "id": "5047b7e6e3918a7a"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Massarette",
+  "id": "e8774c5eeb5deb78"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Tockert",
+  "id": "2826811edce292ba"
+ },
+ {
+  "label": "Luxembourg · Rue Joseph Weber",
+  "id": "bb701bfe958a0988"
+ },
+ {
+  "label": "Luxembourg · Rue Josy Meyers",
+  "id": "1ac39d8cabe2c5e2"
+ },
+ {
+  "label": "Luxembourg · Rue Joséphine Jacquemart-Jaans",
+  "id": "ae79e70db4bc95b6"
+ },
+ {
+  "label": "Luxembourg · Rue Jules Fischer",
+  "id": "9a5133552f3f6575"
+ },
+ {
+  "label": "Luxembourg · Rue Jules Mersch",
+  "id": "8025e26fa3d96048"
+ },
+ {
+  "label": "Luxembourg · Rue Jules Wilhelm",
+  "id": "7d01e843dd57d6db"
+ },
+ {
+  "label": "Luxembourg · Rue Julien Vesque",
+  "id": "f2de55e452394516"
+ },
+ {
+  "label": "Luxembourg · Rue Kalchesbruck",
+  "id": "f8550bdff4affbbc"
+ },
+ {
+  "label": "Luxembourg · Rue Lamartine",
+  "id": "79310dbf6ae05c44"
+ },
+ {
+  "label": "Luxembourg · Rue Large",
+  "id": "a17afc2265e51568"
+ },
+ {
+  "label": "Luxembourg · Rue Laurent",
+  "id": "5671afd9c55f76df"
+ },
+ {
+  "label": "Luxembourg · Rue Laurent Menager",
+  "id": "759b93e92949bf5a"
+ },
+ {
+  "label": "Luxembourg · Rue Lavoisier",
+  "id": "1846c0c8e17b3dcb"
+ },
+ {
+  "label": "Luxembourg · Rue Lemire",
+  "id": "6ac45afb1aa73797"
+ },
+ {
+  "label": "Luxembourg · Rue Leonardo Da Vinci",
+  "id": "2390101859cc5d8f"
+ },
+ {
+  "label": "Luxembourg · Rue Lily Unden",
+  "id": "6a6503be9541b2d5"
+ },
+ {
+  "label": "Luxembourg · Rue Lise Meitner",
+  "id": "c58ae94f9f4157c5"
+ },
+ {
+  "label": "Luxembourg · Rue Lou Koster",
+  "id": "582665af462e96fc"
+ },
+ {
+  "label": "Luxembourg · Rue Louis Deny",
+  "id": "c5396981c6a4a44d"
+ },
+ {
+  "label": "Luxembourg · Rue Louis XIV",
+  "id": "742805fbfc4a7b41"
+ },
+ {
+  "label": "Luxembourg · Rue Louis de Froment",
+  "id": "0280a07daed96906"
+ },
+ {
+  "label": "Luxembourg · Rue Louise Michel",
+  "id": "fad9498c17055a1b"
+ },
+ {
+  "label": "Luxembourg · Rue Louvigny",
+  "id": "e685b06bf37f4e36"
+ },
+ {
+  "label": "Luxembourg · Rue Luc Housse",
+  "id": "757433d6ba617e14"
+ },
+ {
+  "label": "Luxembourg · Rue Lucien Thiel",
+  "id": "543cbdc51ec6a53d"
+ },
+ {
+  "label": "Luxembourg · Rue Lucien Wercollier",
+  "id": "9e22c51d90243a3b"
+ },
+ {
+  "label": "Luxembourg · Rue Ludwig van Beethoven",
+  "id": "77e042d60200e14a"
+ },
+ {
+  "label": "Luxembourg · Rue Léandre Lacroix",
+  "id": "f5535844b61ad628"
+ },
+ {
+  "label": "Luxembourg · Rue Léo Moulin",
+  "id": "8722b020eafc40bc"
+ },
+ {
+  "label": "Luxembourg · Rue Léon Hengen",
+  "id": "1f36a92f6842f7cc"
+ },
+ {
+  "label": "Luxembourg · Rue Léon Kauffman",
+  "id": "5d6b13146242d829"
+ },
+ {
+  "label": "Luxembourg · Rue Léon Metzler",
+  "id": "d45a28b790af8aec"
+ },
+ {
+  "label": "Luxembourg · Rue Léon Thyes",
+  "id": "afac11d8a74aae77"
+ },
+ {
+  "label": "Luxembourg · Rue Léopold Hoffmann",
+  "id": "c4797af63df9a3ae"
+ },
+ {
+  "label": "Luxembourg · Rue Léopold Sédar Senghor",
+  "id": "8423d4fc473303b2"
+ },
+ {
+  "label": "Luxembourg · Rue Malakoff",
+  "id": "f51d45cf5eb41a5c"
+ },
+ {
+  "label": "Luxembourg · Rue Marcel Fischbach",
+  "id": "7beea6fc6dcdd858"
+ },
+ {
+  "label": "Luxembourg · Rue Marcel Noppeney",
+  "id": "b3af5a01b438198d"
+ },
+ {
+  "label": "Luxembourg · Rue Marcel Reuland",
+  "id": "b8d846323520a95e"
+ },
+ {
+  "label": "Luxembourg · Rue Marguerite Mongenast-Servais",
+  "id": "3f8054f1cfae027e"
+ },
+ {
+  "label": "Luxembourg · Rue Marguerite Thomas-Clement",
+  "id": "935a771415a386fc"
+ },
+ {
+  "label": "Luxembourg · Rue Marguerite de Brabant",
+  "id": "c83c9d7e87320c45"
+ },
+ {
+  "label": "Luxembourg · Rue Marguerite de Busbach",
+  "id": "49cfc9e5a1297eb1"
+ },
+ {
+  "label": "Luxembourg · Rue Marguerite-Séraphine Beving",
+  "id": "79be4e0640ded1d6"
+ },
+ {
+  "label": "Luxembourg · Rue Marie Barbe Joséphine Munchen-Tesch",
+  "id": "34db6f57ee530831"
+ },
+ {
+  "label": "Luxembourg · Rue Marie De Zorn",
+  "id": "e7e2417e08dd83ec"
+ },
+ {
+  "label": "Luxembourg · Rue Marie et Joseph Hackin",
+  "id": "c5865c458090fdb1"
+ },
+ {
+  "label": "Luxembourg · Rue Marie et Pierre Curie",
+  "id": "637dd77424d92f00"
+ },
+ {
+  "label": "Luxembourg · Rue Marie-Adélaide",
+  "id": "b3afdf10b9d14f13"
+ },
+ {
+  "label": "Luxembourg · Rue Marie-Louise Tidick-Ulveling",
+  "id": "414044cc9079c9dd"
+ },
+ {
+  "label": "Luxembourg · Rue Marie-Thérèse Glaesener-Hartmann",
+  "id": "828635d2ef0ab34f"
+ },
+ {
+  "label": "Luxembourg · Rue Maréchal Foch",
+  "id": "a84346dd5a1d5ecc"
+ },
+ {
+  "label": "Luxembourg · Rue Mathias Birthon",
+  "id": "d7a444e9d24b5032"
+ },
+ {
+  "label": "Luxembourg · Rue Mathias Hardt",
+  "id": "20fc24692021150a"
+ },
+ {
+  "label": "Luxembourg · Rue Mathias Hertert",
+  "id": "75cf3f978bccbaa3"
+ },
+ {
+  "label": "Luxembourg · Rue Mathias Kirsch",
+  "id": "3db480f79c7a3bcf"
+ },
+ {
+  "label": "Luxembourg · Rue Mathias Tresch",
+  "id": "cba3b4baebdef8e0"
+ },
+ {
+  "label": "Luxembourg · Rue Mathieu Lambert Schrobilgen",
+  "id": "2558873771317e44"
+ },
+ {
+  "label": "Luxembourg · Rue Maurice Barrès",
+  "id": "63e622202ee22f11"
+ },
+ {
+  "label": "Luxembourg · Rue Melchior Bourg-Gemen",
+  "id": "421a1dd49cb061c4"
+ },
+ {
+  "label": "Luxembourg · Rue Mercier",
+  "id": "f99d58c6ef958382"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Engels",
+  "id": "95ae9a3b9a280593"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Flammang",
+  "id": "c5fded752892ae1a"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Gehrend",
+  "id": "584e1204744c4aef"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Hulsemann",
+  "id": "233d0d4dae198fa1"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Lentz",
+  "id": "6f3ffde562358eb2"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Rodange",
+  "id": "0731a072b5317131"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Theato",
+  "id": "741af58411765e2b"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Welter",
+  "id": "45c66f082c40ab90"
+ },
+ {
+  "label": "Luxembourg · Rue Michel Weyer",
+  "id": "06966a7d934f15af"
+ },
+ {
+  "label": "Luxembourg · Rue Mil Neuf Cents",
+  "id": "92b642a2698462b8"
+ },
+ {
+  "label": "Luxembourg · Rue Mohrfels",
+  "id": "dedf2474ee257f9a"
+ },
+ {
+  "label": "Luxembourg · Rue Munkacsy",
+  "id": "a85bffb2dcda7399"
+ },
+ {
+  "label": "Luxembourg · Rue Munster",
+  "id": "5cbef6b4d8cbff6a"
+ },
+ {
+  "label": "Luxembourg · Rue Mère Franziska",
+  "id": "a30b0a6564a1c5ef"
+ },
+ {
+  "label": "Luxembourg · Rue N.S. Pierret",
+  "id": "deb12e38e6ddeb16"
+ },
+ {
+  "label": "Luxembourg · Rue Nennig",
+  "id": "87d972ebc95a037d"
+ },
+ {
+  "label": "Luxembourg · Rue Nico Klopp",
+  "id": "8ec0a9b04a7ec5c9"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Adames",
+  "id": "79c6279b1f6c3810"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Bové",
+  "id": "7c3dd0929e253f81"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Braunshausen",
+  "id": "bdcc00ff42c81c33"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Gonner",
+  "id": "2dd17d4fe46794c1"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Gredt",
+  "id": "8e4e450510776b74"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Hein",
+  "id": "cd2a3d9de9314460"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Liez",
+  "id": "d82f018cfcd1fa05"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Majerus",
+  "id": "a5f0215af97a6e3e"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Mameranus",
+  "id": "aa6be24ab730fdad"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Margue",
+  "id": "054a31146a8dcf08"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Martha",
+  "id": "4896ed9547212927"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Petit",
+  "id": "6c7d5d1f5ca2efa4"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Ries",
+  "id": "629a4d6f488d5f51"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Rollinger",
+  "id": "9a4e4bb4c4d60674"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Simmer",
+  "id": "e46b418e0d7836c0"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Van Werveke",
+  "id": "e041ecadfea9bef9"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas Welter",
+  "id": "6b663ba26bc4f1cd"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolas-Ernest Barblé",
+  "id": "72faaad07c25ef32"
+ },
+ {
+  "label": "Luxembourg · Rue Nicolaus Copernicus",
+  "id": "24d929a3d0c05736"
+ },
+ {
+  "label": "Luxembourg · Rue Nina et Julien Lefèvre",
+  "id": "4e7bb40fa7d62e52"
+ },
+ {
+  "label": "Luxembourg · Rue Notre-Dame",
+  "id": "fd7759838cba0fae"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Albrecht",
+  "id": "b76306e216deda47"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Henkes",
+  "id": "81e1311d6630fd08"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Medinger",
+  "id": "d36c4aa8257c4424"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Noesen",
+  "id": "52edb00ec6375184"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Palgen",
+  "id": "a41f8b581926cfec"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Sontag",
+  "id": "8f7f7fc4c9740a3d"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Séjourné",
+  "id": "03ec6950af40d4ef"
+ },
+ {
+  "label": "Luxembourg · Rue Paul Wilwertz",
+  "id": "af9c6cb045b4982a"
+ },
+ {
+  "label": "Luxembourg · Rue Pepin le Bref",
+  "id": "7dc5495a88c0d707"
+ },
+ {
+  "label": "Luxembourg · Rue Philippe II",
+  "id": "e809196fe5d5b3de"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Blanc",
+  "id": "65af786b34574e38"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Brandenbourger",
+  "id": "daacab02af3607d0"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Eloi Schoué",
+  "id": "4c4461b8902702ac"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Federspiel",
+  "id": "7a25c3a6bd3531c6"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Hentges",
+  "id": "0c8f739d5492f24c"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Kohner",
+  "id": "93aea47aad1e3059"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Krier",
+  "id": "6a241fdbc41c49b3"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Maisonnet",
+  "id": "b4fc410d5edb51a1"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Notting",
+  "id": "3b135a343a736a07"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre Thinnes",
+  "id": "5d25708b3171f437"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre d'Aspelt",
+  "id": "0a84b0a75e310089"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre de Coubertin",
+  "id": "3377f2702923d33f"
+ },
+ {
+  "label": "Luxembourg · Rue Pierre-Joseph Redouté",
+  "id": "a1f30ca121a155da"
+ },
+ {
+  "label": "Luxembourg · Rue Plaetis",
+  "id": "77dd0ca1b437ea66"
+ },
+ {
+  "label": "Luxembourg · Rue Poutty Stein",
+  "id": "25e226353684fddb"
+ },
+ {
+  "label": "Luxembourg · Rue Père Dominique Pire",
+  "id": "f2497d8324dd7999"
+ },
+ {
+  "label": "Luxembourg · Rue Raoul Follereau",
+  "id": "4cfe1254ddfa3061"
+ },
+ {
+  "label": "Luxembourg · Rue Raymond Poincaré",
+  "id": "1dbeb524c0824657"
+ },
+ {
+  "label": "Luxembourg · Rue Renert",
+  "id": "df81e38e3055dd25"
+ },
+ {
+  "label": "Luxembourg · Rue René Weimerskirch",
+  "id": "a19b6300ce27157d"
+ },
+ {
+  "label": "Luxembourg · Rue Richard Coudenhove-Kalergi",
+  "id": "63f2593e9de4bedc"
+ },
+ {
+  "label": "Luxembourg · Rue Richard Wagner",
+  "id": "5c9eb4ff339328b4"
+ },
+ {
+  "label": "Luxembourg · Rue Robert Bruch",
+  "id": "dedf2405203ac465"
+ },
+ {
+  "label": "Luxembourg · Rue Robert Stumper",
+  "id": "ce478d308d16812e"
+ },
+ {
+  "label": "Luxembourg · Rue Rosalind Franklin",
+  "id": "be7366f38c67b142"
+ },
+ {
+  "label": "Luxembourg · Rue Rosemarie Kieffer",
+  "id": "6bbcfbf514781438"
+ },
+ {
+  "label": "Luxembourg · Rue Ry Boissaux",
+  "id": "c279d0628608f6db"
+ },
+ {
+  "label": "Luxembourg · Rue S. G. Thomas",
+  "id": "dc4d13b74fd408b9"
+ },
+ {
+  "label": "Luxembourg · Rue Sainte Thérèse d'Avila",
+  "id": "b406582d3255360f"
+ },
+ {
+  "label": "Luxembourg · Rue Schetzel",
+  "id": "70e07eeb13580660"
+ },
+ {
+  "label": "Luxembourg · Rue Schiller",
+  "id": "37d759ef12b546a3"
+ },
+ {
+  "label": "Luxembourg · Rue Sigefroi",
+  "id": "9b918ad3c3116743"
+ },
+ {
+  "label": "Luxembourg · Rue Siggy vu Lëtzebuerg",
+  "id": "1a2f9ec526ed0717"
+ },
+ {
+  "label": "Luxembourg · Rue Sigismond",
+  "id": "549ec51c02c7e4c6"
+ },
+ {
+  "label": "Luxembourg · Rue Simone De Beauvoir",
+  "id": "dd665dab37b405b9"
+ },
+ {
+  "label": "Luxembourg · Rue Sosthene Weis",
+  "id": "704e73535e28cefc"
+ },
+ {
+  "label": "Luxembourg · Rue St Fiacre",
+  "id": "fae7d132087d37a8"
+ },
+ {
+  "label": "Luxembourg · Rue St Gengoul",
+  "id": "e4c094eb7bb7064a"
+ },
+ {
+  "label": "Luxembourg · Rue St Joseph",
+  "id": "1e849408ad65cb5b"
+ },
+ {
+  "label": "Luxembourg · Rue St Mathieu",
+  "id": "982f874a2da3f885"
+ },
+ {
+  "label": "Luxembourg · Rue St Quirin",
+  "id": "eb372cd2b47203cf"
+ },
+ {
+  "label": "Luxembourg · Rue St Ulric",
+  "id": "73e59da6fbe4c8c1"
+ },
+ {
+  "label": "Luxembourg · Rue St Willibrord",
+  "id": "c9be30abeaa7d0af"
+ },
+ {
+  "label": "Luxembourg · Rue Ste Catherine",
+  "id": "a285668f43606435"
+ },
+ {
+  "label": "Luxembourg · Rue Ste Zithe",
+  "id": "bf812109f3559ce6"
+ },
+ {
+  "label": "Luxembourg · Rue Thomas Byrne",
+  "id": "32708e01b93dd7e3"
+ },
+ {
+  "label": "Luxembourg · Rue Théodore Eberhard",
+  "id": "20df51d53f074697"
+ },
+ {
+  "label": "Luxembourg · Rue Théophile Funck-Brentano",
+  "id": "575c91dad46e91ca"
+ },
+ {
+  "label": "Luxembourg · Rue Tony Bourg",
+  "id": "5776cc3f76964446"
+ },
+ {
+  "label": "Luxembourg · Rue Tony Dutreux",
+  "id": "ef0337fae11b0046"
+ },
+ {
+  "label": "Luxembourg · Rue Tony Neuman",
+  "id": "9bed753c9b36fbac"
+ },
+ {
+  "label": "Luxembourg · Rue Tony Rollman",
+  "id": "fc21d76e1f7b6aa9"
+ },
+ {
+  "label": "Luxembourg · Rue Tubis",
+  "id": "57792cb622dc3c19"
+ },
+ {
+  "label": "Luxembourg · Rue Valentin Simon",
+  "id": "598b08cfb6e4f154"
+ },
+ {
+  "label": "Luxembourg · Rue Vauban",
+  "id": "0038f00c39ff4037"
+ },
+ {
+  "label": "Luxembourg · Rue Verte",
+  "id": "b5471034c92eb684"
+ },
+ {
+  "label": "Luxembourg · Rue Victor Ferrant",
+  "id": "63322954cdf18d30"
+ },
+ {
+  "label": "Luxembourg · Rue Václav Havel",
+  "id": "7171c07fc4f7bfe7"
+ },
+ {
+  "label": "Luxembourg · Rue W.A. Mozart",
+  "id": "e6e0adda8dee3329"
+ },
+ {
+  "label": "Luxembourg · Rue Walram",
+  "id": "11ea777f3452bff0"
+ },
+ {
+  "label": "Luxembourg · Rue Walter Colling",
+  "id": "ae7d2a7c875841b6"
+ },
+ {
+  "label": "Luxembourg · Rue Wenceslas 1er",
+  "id": "07a247ec54ce864d"
+ },
+ {
+  "label": "Luxembourg · Rue William Turner",
+  "id": "aeb6206c2e1f057b"
+ },
+ {
+  "label": "Luxembourg · Rue Willy Goergen",
+  "id": "29260a71854a7229"
+ },
+ {
+  "label": "Luxembourg · Rue Wilson",
+  "id": "379f423a70c86207"
+ },
+ {
+  "label": "Luxembourg · Rue Wiltheim",
+  "id": "b1619c0e0673875e"
+ },
+ {
+  "label": "Luxembourg · Rue Wurth-Paquet",
+  "id": "653e2aa577bb1bb1"
+ },
+ {
+  "label": "Luxembourg · Rue Xavier de Feller",
+  "id": "492298ee479fd379"
+ },
+ {
+  "label": "Luxembourg · Rue Yolande",
+  "id": "1cbbe294b2fb9f86"
+ },
+ {
+  "label": "Luxembourg · Rue d'Allamont",
+  "id": "806ccb6ddb52646a"
+ },
+ {
+  "label": "Luxembourg · Rue d'Alsace",
+  "id": "2773dfbbada38783"
+ },
+ {
+  "label": "Luxembourg · Rue d'Amsterdam",
+  "id": "3138b8e9937e6caf"
+ },
+ {
+  "label": "Luxembourg · Rue d'Anvers",
+  "id": "8e129197716fe0c6"
+ },
+ {
+  "label": "Luxembourg · Rue d'Avalon",
+  "id": "3d4ae46ad41258d9"
+ },
+ {
+  "label": "Luxembourg · Rue d'Eich",
+  "id": "707a9e48d8f546a8"
+ },
+ {
+  "label": "Luxembourg · Rue d'Epernay",
+  "id": "60c3145d50c974c1"
+ },
+ {
+  "label": "Luxembourg · Rue d'Etalle",
+  "id": "4b5a5376afb85669"
+ },
+ {
+  "label": "Luxembourg · Rue d'Ethe",
+  "id": "2312e44f07646b3b"
+ },
+ {
+  "label": "Luxembourg · Rue d'Itzig",
+  "id": "9e982c197ceeaa87"
+ },
+ {
+  "label": "Luxembourg · Rue d'Ivoix",
+  "id": "14b3facc71f63b56"
+ },
+ {
+  "label": "Luxembourg · Rue d'Oradour",
+  "id": "b1880c56ce1a44ca"
+ },
+ {
+  "label": "Luxembourg · Rue d'Orange",
+  "id": "23b0a918a23e17f1"
+ },
+ {
+  "label": "Luxembourg · Rue d'Orchimont",
+  "id": "76b7cea64242769e"
+ },
+ {
+  "label": "Luxembourg · Rue d'Orval",
+  "id": "9a18c1128d76527d"
+ },
+ {
+  "label": "Luxembourg · Rue d'Ostende",
+  "id": "56b3e37d1d30827a"
+ },
+ {
+  "label": "Luxembourg · Rue de Bastogne",
+  "id": "685171ce012d7540"
+ },
+ {
+  "label": "Luxembourg · Rue de Beggen",
+  "id": "c314f18b13b400ec"
+ },
+ {
+  "label": "Luxembourg · Rue de Bitbourg",
+  "id": "40894679d22c3316"
+ },
+ {
+  "label": "Luxembourg · Rue de Bonnevoie",
+  "id": "352fffbe4f1b6445"
+ },
+ {
+  "label": "Luxembourg · Rue de Bouillon",
+  "id": "3e0e3e3f3222790e"
+ },
+ {
+  "label": "Luxembourg · Rue de Bourgogne",
+  "id": "911554db01908130"
+ },
+ {
+  "label": "Luxembourg · Rue de Bragance",
+  "id": "3005ed294e604bcc"
+ },
+ {
+  "label": "Luxembourg · Rue de Bridel",
+  "id": "84517a97a7f947cd"
+ },
+ {
+  "label": "Luxembourg · Rue de Carignan",
+  "id": "4c7bbfcc5955ab26"
+ },
+ {
+  "label": "Luxembourg · Rue de Cessange",
+  "id": "f4454b9c84757ef3"
+ },
+ {
+  "label": "Luxembourg · Rue de Chicago",
+  "id": "1afd7480ddd6474a"
+ },
+ {
+  "label": "Luxembourg · Rue de Chiny",
+  "id": "c8751e2c65207fb7"
+ },
+ {
+  "label": "Luxembourg · Rue de Clausen",
+  "id": "d4cc6ca6bccdef2c"
+ },
+ {
+  "label": "Luxembourg · Rue de Clervaux",
+  "id": "cbe9a01d4fb20685"
+ },
+ {
+  "label": "Luxembourg · Rue de Crécy",
+  "id": "aa601f9c04f505fa"
+ },
+ {
+  "label": "Luxembourg · Rue de Dormans",
+  "id": "205f3be9b80b2db9"
+ },
+ {
+  "label": "Luxembourg · Rue de Gasperich",
+  "id": "ea590de3ebc75527"
+ },
+ {
+  "label": "Luxembourg · Rue de Gibraltar",
+  "id": "a4e53cf77052c243"
+ },
+ {
+  "label": "Luxembourg · Rue de Halanzy",
+  "id": "972fa00f01480f88"
+ },
+ {
+  "label": "Luxembourg · Rue de Hamm",
+  "id": "7a080ce000262d86"
+ },
+ {
+  "label": "Luxembourg · Rue de Hesperange",
+  "id": "bbc37576e5f73f00"
+ },
+ {
+  "label": "Luxembourg · Rue de Hollerich",
+  "id": "350d5bab750b98d8"
+ },
+ {
+  "label": "Luxembourg · Rue de Houffalize",
+  "id": "eef5ad88d87e4463"
+ },
+ {
+  "label": "Luxembourg · Rue de Kevelaer",
+  "id": "26f359b33cd4e26c"
+ },
+ {
+  "label": "Luxembourg · Rue de Kirchberg",
+  "id": "59ab5dcdb3c1f63d"
+ },
+ {
+  "label": "Luxembourg · Rue de Laroche",
+  "id": "25308b6412a69ed7"
+ },
+ {
+  "label": "Luxembourg · Rue de Leudelange",
+  "id": "13ef9394e58d76ec"
+ },
+ {
+  "label": "Luxembourg · Rue de Malines",
+  "id": "1136ce9a94a6a316"
+ },
+ {
+  "label": "Luxembourg · Rue de Marche",
+  "id": "511dbc4e5ef9a164"
+ },
+ {
+  "label": "Luxembourg · Rue de Marville",
+  "id": "678fdf70f4b1fbd7"
+ },
+ {
+  "label": "Luxembourg · Rue de Merl",
+  "id": "d4e8ab91aca16cde"
+ },
+ {
+  "label": "Luxembourg · Rue de Mondorf",
+  "id": "8cd3cde422a229bc"
+ },
+ {
+  "label": "Luxembourg · Rue de Montmédy",
+  "id": "b513c6ceeaac0276"
+ },
+ {
+  "label": "Luxembourg · Rue de Mühlenbach",
+  "id": "5eedb94947329bcc"
+ },
+ {
+  "label": "Luxembourg · Rue de Namur",
+  "id": "cab5c86b7056deef"
+ },
+ {
+  "label": "Luxembourg · Rue de Nassau",
+  "id": "89f002e33177693b"
+ },
+ {
+  "label": "Luxembourg · Rue de Neudorf",
+  "id": "72d3478cfc10eae0"
+ },
+ {
+  "label": "Luxembourg · Rue de Neuerburg",
+  "id": "3ed64d3d3b2730de"
+ },
+ {
+  "label": "Luxembourg · Rue de Neufchâteau",
+  "id": "9c8aa0e7279ec3a3"
+ },
+ {
+  "label": "Luxembourg · Rue de Pont-Remy",
+  "id": "dc26ed05d557e8ab"
+ },
+ {
+  "label": "Luxembourg · Rue de Prague",
+  "id": "39cc6da4c9039aae"
+ },
+ {
+  "label": "Luxembourg · Rue de Pulvermühl",
+  "id": "3344c171943efbbe"
+ },
+ {
+  "label": "Luxembourg · Rue de Reims",
+  "id": "39d1c11e858ebfb6"
+ },
+ {
+  "label": "Luxembourg · Rue de Rochefort",
+  "id": "3dd44991a13cf1d5"
+ },
+ {
+  "label": "Luxembourg · Rue de Rollingergrund",
+  "id": "1eac5272af08e2d8"
+ },
+ {
+  "label": "Luxembourg · Rue de Saint-Hubert",
+  "id": "eb1d1a2aaff8019c"
+ },
+ {
+  "label": "Luxembourg · Rue de Saint-Vith",
+  "id": "57abd3ea8c4ec901"
+ },
+ {
+  "label": "Luxembourg · Rue de Salm",
+  "id": "713686100a04f333"
+ },
+ {
+  "label": "Luxembourg · Rue de Stavelot",
+  "id": "de5826ac54a61fe5"
+ },
+ {
+  "label": "Luxembourg · Rue de Strasbourg",
+  "id": "50582182900fc208"
+ },
+ {
+  "label": "Luxembourg · Rue de Strassen",
+  "id": "5043b494b9f94494"
+ },
+ {
+  "label": "Luxembourg · Rue de Trèves",
+  "id": "9544d49a97bfb5d6"
+ },
+ {
+  "label": "Luxembourg · Rue de Vianden",
+  "id": "fed0f4f12d703d73"
+ },
+ {
+  "label": "Luxembourg · Rue de Virton",
+  "id": "469565811e60572a"
+ },
+ {
+  "label": "Luxembourg · Rue de Wiltz",
+  "id": "d85686be73bc3997"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Abattoir",
+  "id": "ae2cd430cc38e511"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Aciérie",
+  "id": "e0d080cc8e9dc697"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Ancien Athénée",
+  "id": "aaa6d283421ca35d"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Avenir",
+  "id": "45b06e56151bf20a"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Eau",
+  "id": "35e23d6baa60e6a2"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Ecole",
+  "id": "b6b26ff0213ec381"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Egalité",
+  "id": "a332b96947b58c7f"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Eglise",
+  "id": "23477a5441b06140"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Hippodrome",
+  "id": "9ffb4117218aea21"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Industrie",
+  "id": "0858bd6118a17afb"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Ordre de la Couronne de Chêne",
+  "id": "2b8d1969354d8324"
+ },
+ {
+  "label": "Luxembourg · Rue de l'Ouest",
+  "id": "e9d976cfcb59ee7e"
+ },
+ {
+  "label": "Luxembourg · Rue de la Barrière",
+  "id": "a42469ef0283d840"
+ },
+ {
+  "label": "Luxembourg · Rue de la Boucherie",
+  "id": "19b317a6dab3dae1"
+ },
+ {
+  "label": "Luxembourg · Rue de la Chapelle",
+  "id": "e44bf4000e890c23"
+ },
+ {
+  "label": "Luxembourg · Rue de la Cimenterie",
+  "id": "03f419473a74710d"
+ },
+ {
+  "label": "Luxembourg · Rue de la Congrégation",
+  "id": "34b9d413af8df189"
+ },
+ {
+  "label": "Luxembourg · Rue de la Déportation",
+  "id": "e210ac8cae1f7cbd"
+ },
+ {
+  "label": "Luxembourg · Rue de la Fonderie",
+  "id": "40c9a3c6b0ab3298"
+ },
+ {
+  "label": "Luxembourg · Rue de la Forge",
+  "id": "b4b289d19c8ae8af"
+ },
+ {
+  "label": "Luxembourg · Rue de la Forêt",
+  "id": "c95598f093d580bb"
+ },
+ {
+  "label": "Luxembourg · Rue de la Francophonie",
+  "id": "cfa91a9f71d243e7"
+ },
+ {
+  "label": "Luxembourg · Rue de la Grève",
+  "id": "edf7a883ed132612"
+ },
+ {
+  "label": "Luxembourg · Rue de la Lavande",
+  "id": "a193549760636eb8"
+ },
+ {
+  "label": "Luxembourg · Rue de la Loge",
+  "id": "52ab8b84e190584d"
+ },
+ {
+  "label": "Luxembourg · Rue de la Malterie",
+  "id": "5eae480ccfbee93d"
+ },
+ {
+  "label": "Luxembourg · Rue de la Monnaie",
+  "id": "49fb32b422f80ce1"
+ },
+ {
+  "label": "Luxembourg · Rue de la Montagne",
+  "id": "997e1827bfe93adb"
+ },
+ {
+  "label": "Luxembourg · Rue de la Paix",
+  "id": "2e58390eeacfca90"
+ },
+ {
+  "label": "Luxembourg · Rue de la Poste",
+  "id": "ae0da9b074263d20"
+ },
+ {
+  "label": "Luxembourg · Rue de la Reine",
+  "id": "82173eeaadb90dc5"
+ },
+ {
+  "label": "Luxembourg · Rue de la Rotonde",
+  "id": "6844a70e2dd42bb5"
+ },
+ {
+  "label": "Luxembourg · Rue de la Semois",
+  "id": "8aed1ae5d0b1060e"
+ },
+ {
+  "label": "Luxembourg · Rue de la Station",
+  "id": "5d457652779aa5bd"
+ },
+ {
+  "label": "Luxembourg · Rue de la Toison D'Or",
+  "id": "360f3a0147c306fe"
+ },
+ {
+  "label": "Luxembourg · Rue de la Tour Jacob",
+  "id": "f983956d4b20c6dc"
+ },
+ {
+  "label": "Luxembourg · Rue de la Vallée",
+  "id": "b50f8b97a7ab5407"
+ },
+ {
+  "label": "Luxembourg · Rue des Alouettes",
+  "id": "f81e0ed3f4c91308"
+ },
+ {
+  "label": "Luxembourg · Rue des Anémones",
+  "id": "9570e64745d9c95b"
+ },
+ {
+  "label": "Luxembourg · Rue des Ardennes",
+  "id": "5ccb150d326bf3cf"
+ },
+ {
+  "label": "Luxembourg · Rue des Arquebusiers",
+  "id": "f593d89014e3469f"
+ },
+ {
+  "label": "Luxembourg · Rue des Artisans",
+  "id": "4d01054d7ca1ac60"
+ },
+ {
+  "label": "Luxembourg · Rue des Aubépines",
+  "id": "de13d614d745a382"
+ },
+ {
+  "label": "Luxembourg · Rue des Bains",
+  "id": "9f4dccebeadbf9b8"
+ },
+ {
+  "label": "Luxembourg · Rue des Bleuets",
+  "id": "3a06c57112b40b4f"
+ },
+ {
+  "label": "Luxembourg · Rue des Capucins",
+  "id": "bbaf1ea61ada1ed9"
+ },
+ {
+  "label": "Luxembourg · Rue des Carrières",
+  "id": "3f10dd1b4b269bd5"
+ },
+ {
+  "label": "Luxembourg · Rue des Celtes",
+  "id": "9bc9696b3a54d868"
+ },
+ {
+  "label": "Luxembourg · Rue des Cerisiers",
+  "id": "4ac48e37d2a5cad5"
+ },
+ {
+  "label": "Luxembourg · Rue des Champs",
+  "id": "718c58e6b61e0ea8"
+ },
+ {
+  "label": "Luxembourg · Rue des Chênes",
+  "id": "696f6d0554380785"
+ },
+ {
+  "label": "Luxembourg · Rue des Cigales",
+  "id": "7c8c91e2557dfa63"
+ },
+ {
+  "label": "Luxembourg · Rue des Coquelicots",
+  "id": "ebfe10f49d2e86c9"
+ },
+ {
+  "label": "Luxembourg · Rue des Dahlias",
+  "id": "3c24cff80e914f32"
+ },
+ {
+  "label": "Luxembourg · Rue des Dominicains",
+  "id": "8ad1f6fa77daf5d8"
+ },
+ {
+  "label": "Luxembourg · Rue des Draperies",
+  "id": "7f69bc9d9a2ded60"
+ },
+ {
+  "label": "Luxembourg · Rue des Eglantiers",
+  "id": "45fcda77d8f1c491"
+ },
+ {
+  "label": "Luxembourg · Rue des Etats-Unis",
+  "id": "2c718c86b7f3257c"
+ },
+ {
+  "label": "Luxembourg · Rue des Forains",
+  "id": "1077f685ebc7b90d"
+ },
+ {
+  "label": "Luxembourg · Rue des Foyers",
+  "id": "eb6fc5a411e978b3"
+ },
+ {
+  "label": "Luxembourg · Rue des Franciscaines",
+  "id": "21f816293c3cfad4"
+ },
+ {
+  "label": "Luxembourg · Rue des Frênes",
+  "id": "5568908ed0a0d0ab"
+ },
+ {
+  "label": "Luxembourg · Rue des Gaulois",
+  "id": "78b83880a7ac0700"
+ },
+ {
+  "label": "Luxembourg · Rue des Genêts",
+  "id": "09bd2c155cf20e5b"
+ },
+ {
+  "label": "Luxembourg · Rue des Girondins",
+  "id": "f5cdb9532132269b"
+ },
+ {
+  "label": "Luxembourg · Rue des Glacis",
+  "id": "9780ccf30f22d020"
+ },
+ {
+  "label": "Luxembourg · Rue des Grottes",
+  "id": "2c902bc33594678f"
+ },
+ {
+  "label": "Luxembourg · Rue des Hauts-Fourneaux",
+  "id": "a3f2a7c8b7b2b393"
+ },
+ {
+  "label": "Luxembourg · Rue des Jardiniers",
+  "id": "a55139a76a58efde"
+ },
+ {
+  "label": "Luxembourg · Rue des Labours",
+  "id": "b40679cc6572a667"
+ },
+ {
+  "label": "Luxembourg · Rue des Ligures",
+  "id": "e0c24798cef62020"
+ },
+ {
+  "label": "Luxembourg · Rue des Lilas",
+  "id": "535af100eabc5dae"
+ },
+ {
+  "label": "Luxembourg · Rue des Légionnaires",
+  "id": "34d57a20b808a59e"
+ },
+ {
+  "label": "Luxembourg · Rue des Maraîchers",
+  "id": "69ff64ce34e52642"
+ },
+ {
+  "label": "Luxembourg · Rue des Marguerites",
+  "id": "119218b062a9a30c"
+ },
+ {
+  "label": "Luxembourg · Rue des Muguets",
+  "id": "b5d026e700e88fee"
+ },
+ {
+  "label": "Luxembourg · Rue des Peupliers",
+  "id": "7e63d87d48b9681c"
+ },
+ {
+  "label": "Luxembourg · Rue des Pommiers",
+  "id": "db4a8ece54cff4f3"
+ },
+ {
+  "label": "Luxembourg · Rue des Primevères",
+  "id": "71f4e1d7cd1c0c1f"
+ },
+ {
+  "label": "Luxembourg · Rue des Prunelles",
+  "id": "07f004e230eaeaeb"
+ },
+ {
+  "label": "Luxembourg · Rue des Pruniers",
+  "id": "8f4162dce4af45de"
+ },
+ {
+  "label": "Luxembourg · Rue des Prés",
+  "id": "687fa48e2ece83f8"
+ },
+ {
+  "label": "Luxembourg · Rue des Pâquerettes",
+  "id": "83b1b6fe184ef75e"
+ },
+ {
+  "label": "Luxembourg · Rue des Romains",
+  "id": "c735d27df2eaeb12"
+ },
+ {
+  "label": "Luxembourg · Rue des Roses",
+  "id": "6661aae84d956f93"
+ },
+ {
+  "label": "Luxembourg · Rue des Réservoirs",
+  "id": "c1b987dbddc8fdfd"
+ },
+ {
+  "label": "Luxembourg · Rue des Sept-Arpents",
+  "id": "dea2163555923e75"
+ },
+ {
+  "label": "Luxembourg · Rue des Sept-Fontaines",
+  "id": "ddfdb5334a56bfe2"
+ },
+ {
+  "label": "Luxembourg · Rue des Sources",
+  "id": "bd07f0f5edc09729"
+ },
+ {
+  "label": "Luxembourg · Rue des Sports",
+  "id": "a984e4762bcf9486"
+ },
+ {
+  "label": "Luxembourg · Rue des Tanneurs",
+  "id": "d2663130a0624a02"
+ },
+ {
+  "label": "Luxembourg · Rue des Trois Glands",
+  "id": "34f81160dfcaf3a1"
+ },
+ {
+  "label": "Luxembourg · Rue des Trévires",
+  "id": "cf16f02cba51cd9c"
+ },
+ {
+  "label": "Luxembourg · Rue du Charly",
+  "id": "11a518a5357c518d"
+ },
+ {
+  "label": "Luxembourg · Rue du Chemin de Fer",
+  "id": "f9f1fd362520d13c"
+ },
+ {
+  "label": "Luxembourg · Rue du Château",
+  "id": "b87001fe58065910"
+ },
+ {
+  "label": "Luxembourg · Rue du Cimetière",
+  "id": "5b0234d8f6cc0759"
+ },
+ {
+  "label": "Luxembourg · Rue du Commerce",
+  "id": "4de50b30b99af8dc"
+ },
+ {
+  "label": "Luxembourg · Rue du Curé",
+  "id": "7a04567c60e64ab0"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Berlaimont",
+  "id": "cb9463a114f35fb2"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Bourbon",
+  "id": "8d44e262642aa0b6"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Dumoulin",
+  "id": "92ce7ec30f1836d3"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Elisabeth",
+  "id": "5599d1876daa13f7"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Neipperg",
+  "id": "4c5af5d168c2dddb"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Niedergrünewald",
+  "id": "1aa28b2bca9309e6"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Olisy",
+  "id": "afa712c8cf2319f4"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Rheinsheim",
+  "id": "8194b98bae0b877a"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Thüngen",
+  "id": "db3ef39f305fd929"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Wallis",
+  "id": "c546b69f61c9d3e0"
+ },
+ {
+  "label": "Luxembourg · Rue du Fort Wedell",
+  "id": "ed626cef8dc5ffd6"
+ },
+ {
+  "label": "Luxembourg · Rue du Fossé",
+  "id": "ce0eb1f3717c4780"
+ },
+ {
+  "label": "Luxembourg · Rue du Grünewald",
+  "id": "c22f06f6f923e68a"
+ },
+ {
+  "label": "Luxembourg · Rue du Kiem",
+  "id": "827d9c823ef63815"
+ },
+ {
+  "label": "Luxembourg · Rue du Laboratoire",
+  "id": "9592c8170cd9152f"
+ },
+ {
+  "label": "Luxembourg · Rue du Marché-aux-Herbes",
+  "id": "0168b3a29b53a81b"
+ },
+ {
+  "label": "Luxembourg · Rue du Mur",
+  "id": "12b6d6592ea81f01"
+ },
+ {
+  "label": "Luxembourg · Rue du Neuf Septembre 1867",
+  "id": "dab89baa55a7bc4f"
+ },
+ {
+  "label": "Luxembourg · Rue du Nord",
+  "id": "87e206ce7ffca248"
+ },
+ {
+  "label": "Luxembourg · Rue du Palais de Justice",
+  "id": "649775c1d3bc6d55"
+ },
+ {
+  "label": "Luxembourg · Rue du Parc",
+  "id": "2382089c4c0d601c"
+ },
+ {
+  "label": "Luxembourg · Rue du Plébiscite",
+  "id": "6b800804ce830418"
+ },
+ {
+  "label": "Luxembourg · Rue du Pont",
+  "id": "c4a96420656d498f"
+ },
+ {
+  "label": "Luxembourg · Rue du Potager",
+  "id": "155d57588409de66"
+ },
+ {
+  "label": "Luxembourg · Rue du Puits",
+  "id": "06f4a0a0fa037bf1"
+ },
+ {
+  "label": "Luxembourg · Rue du Père Jacques Brocquart",
+  "id": "e6d5dca7b9be0989"
+ },
+ {
+  "label": "Luxembourg · Rue du Père Raphaël",
+  "id": "93fe3a7c4a0df921"
+ },
+ {
+  "label": "Luxembourg · Rue du Rham",
+  "id": "d5e95dd2ec2673ad"
+ },
+ {
+  "label": "Luxembourg · Rue du Rost",
+  "id": "a5bcdedf16414b33"
+ },
+ {
+  "label": "Luxembourg · Rue du Soleil",
+  "id": "fa49d723c6573e1d"
+ },
+ {
+  "label": "Luxembourg · Rue du St Esprit",
+  "id": "ef9fef3b5f73a1ce"
+ },
+ {
+  "label": "Luxembourg · Rue du Stade",
+  "id": "73f5c34778f6b045"
+ },
+ {
+  "label": "Luxembourg · Rue du Travail",
+  "id": "db6d29a60732328c"
+ },
+ {
+  "label": "Luxembourg · Rue du Verger",
+  "id": "aeb280b72d84c394"
+ },
+ {
+  "label": "Luxembourg · Salzhof",
+  "id": "ffdecdb2af8da02a"
+ },
+ {
+  "label": "Luxembourg · Sentier de Bricherhof",
+  "id": "8edf739a7ae74bb1"
+ },
+ {
+  "label": "Luxembourg · Sentier de l'Espérance",
+  "id": "cfbfeceab9922574"
+ },
+ {
+  "label": "Luxembourg · Sentier de la Scierie",
+  "id": "42f54a5b172ddda4"
+ },
+ {
+  "label": "Luxembourg · Square Aloyse Meyer",
+  "id": "39cb164966f829c7"
+ },
+ {
+  "label": "Luxembourg · Square Edouard André",
+  "id": "3a29fbe3bd0184ba"
+ },
+ {
+  "label": "Luxembourg · Square Jan Palach",
+  "id": "deeb1941a813b28d"
+ },
+ {
+  "label": "Luxembourg · Square de New York",
+  "id": "ca6b7a07dd5b5f65"
+ },
+ {
+  "label": "Luxembourg · Tawioun",
+  "id": "6b6360179dd8ae85"
+ },
+ {
+  "label": "Luxembourg · Val Fleuri",
+  "id": "2b94f7a197c59181"
+ },
+ {
+  "label": "Luxembourg · Val St André",
+  "id": "86d6117ab0062032"
+ },
+ {
+  "label": "Luxembourg · Val Ste Croix",
+  "id": "c3003daeb007d31d"
+ },
+ {
+  "label": "Luxembourg · Val de Hamm",
+  "id": "07cbcd5c66265027"
+ },
+ {
+  "label": "Luxembourg · Val des Bons-Malades",
+  "id": "85ef5a3029566f74"
+ },
+ {
+  "label": "Luxembourg · Val du Scheid",
+  "id": "3b923f4aea69305a"
+ }
+]

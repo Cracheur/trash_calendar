@@ -1,0 +1,722 @@
+[
+ {
+  "label": "Dudelange · A Boujel",
+  "id": "08862defa822b11f"
+ },
+ {
+  "label": "Dudelange · Am Duerf",
+  "id": "6c005ba946eb983c"
+ },
+ {
+  "label": "Dudelange · Am Hanzendahl",
+  "id": "94c32e009fc342ab"
+ },
+ {
+  "label": "Dudelange · Am Weierchen",
+  "id": "75e50de9f3483b87"
+ },
+ {
+  "label": "Dudelange · An Hauwenpaerchen",
+  "id": "c49e726995f04da7"
+ },
+ {
+  "label": "Dudelange · An Hinnefen",
+  "id": "b4858f58201759cb"
+ },
+ {
+  "label": "Dudelange · An der Foxenhiel",
+  "id": "22ef344df194cd36"
+ },
+ {
+  "label": "Dudelange · An der Soibelkaul",
+  "id": "362cd5558718c41e"
+ },
+ {
+  "label": "Dudelange · Avenue G.D. Charlotte",
+  "id": "6896eb4b51a560c1"
+ },
+ {
+  "label": "Dudelange · Cité Aloyse Meyer",
+  "id": "d70c4394e35ff057"
+ },
+ {
+  "label": "Dudelange · Op Lenkeschlei",
+  "id": "bfa1902acc002f0f"
+ },
+ {
+  "label": "Dudelange · Op der Nuddelsfabrik",
+  "id": "fa10656a99230d5a"
+ },
+ {
+  "label": "Dudelange · Place Cécile Biever-Wagner",
+  "id": "694904fe2822614b"
+ },
+ {
+  "label": "Dudelange · Place Gymnich",
+  "id": "de4202266cdc6fb0"
+ },
+ {
+  "label": "Dudelange · Place Thierry Van Werveke",
+  "id": "50fd4ff5a868840e"
+ },
+ {
+  "label": "Dudelange · Place de l’Hôtel de Ville",
+  "id": "50f28f1c00dd4b42"
+ },
+ {
+  "label": "Dudelange · Route de Bettembourg",
+  "id": "ce4117c2f2513ed8"
+ },
+ {
+  "label": "Dudelange · Route de Boudersberg",
+  "id": "b1a2a0810b76628c"
+ },
+ {
+  "label": "Dudelange · Route de Burange",
+  "id": "7df6016f13244370"
+ },
+ {
+  "label": "Dudelange · Route de Hellange",
+  "id": "be4d73048efc6eb3"
+ },
+ {
+  "label": "Dudelange · Route de Kayl",
+  "id": "9fa812d77524efda"
+ },
+ {
+  "label": "Dudelange · Route de Luxembourg",
+  "id": "3d50aed30e8e371e"
+ },
+ {
+  "label": "Dudelange · Route de Noertzange",
+  "id": "f4548502b967b280"
+ },
+ {
+  "label": "Dudelange · Route de Thionville",
+  "id": "cbc69cf25782ba0d"
+ },
+ {
+  "label": "Dudelange · Route de Volmerange",
+  "id": "6f1af55a2e8871d6"
+ },
+ {
+  "label": "Dudelange · Route de Zoufftgen",
+  "id": "e3fc26617a40ddb8"
+ },
+ {
+  "label": "Dudelange · Ruckeschgässel",
+  "id": "d42ac6929872c4eb"
+ },
+ {
+  "label": "Dudelange · Rue Abbé Lemire",
+  "id": "9986ac16d10087ac"
+ },
+ {
+  "label": "Dudelange · Rue Albert Cremmer",
+  "id": "1dbd7906083811a0"
+ },
+ {
+  "label": "Dudelange · Rue Alexandre Fleming",
+  "id": "aa8464bc32528326"
+ },
+ {
+  "label": "Dudelange · Rue Aloyse Kayser",
+  "id": "497ced60dd2444ac"
+ },
+ {
+  "label": "Dudelange · Rue Alphonse Benoit",
+  "id": "ec8475e78b32dbab"
+ },
+ {
+  "label": "Dudelange · Rue André Gide",
+  "id": "8eff54fb012a05fb"
+ },
+ {
+  "label": "Dudelange · Rue Andrée Vienot-Mayrisch",
+  "id": "099eb844ddde0018"
+ },
+ {
+  "label": "Dudelange · Rue Angeldall",
+  "id": "e7c10f103f2f2914"
+ },
+ {
+  "label": "Dudelange · Rue Anne Holtz",
+  "id": "ef78ddea19fb2df2"
+ },
+ {
+  "label": "Dudelange · Rue Antoine Zinnen",
+  "id": "267a1837ae00015b"
+ },
+ {
+  "label": "Dudelange · Rue Auguste Liesch",
+  "id": "a8d582833406664e"
+ },
+ {
+  "label": "Dudelange · Rue Baltzing",
+  "id": "85fea2b7c78010f7"
+ },
+ {
+  "label": "Dudelange · Rue Bannent",
+  "id": "d19fbe0b4533f8cf"
+ },
+ {
+  "label": "Dudelange · Rue Batty Weber",
+  "id": "7a4c120ffc03b664"
+ },
+ {
+  "label": "Dudelange · Rue Belair",
+  "id": "862785d77bcb1eb4"
+ },
+ {
+  "label": "Dudelange · Rue Boitenberg",
+  "id": "9e64ba2506a3616b"
+ },
+ {
+  "label": "Dudelange · Rue Ceca",
+  "id": "8a089569eccac4dc"
+ },
+ {
+  "label": "Dudelange · Rue Comte de Bertier",
+  "id": "b53651fa328ab344"
+ },
+ {
+  "label": "Dudelange · Rue Curie",
+  "id": "7ffeb6c72419822c"
+ },
+ {
+  "label": "Dudelange · Rue Dicks",
+  "id": "910ecc296578a6c4"
+ },
+ {
+  "label": "Dudelange · Rue Ditzenheck",
+  "id": "9db9baa48559a931"
+ },
+ {
+  "label": "Dudelange · Rue Dominique Lang",
+  "id": "b2e9c2ab5007bede"
+ },
+ {
+  "label": "Dudelange · Rue Dr. Albert Schweitzer",
+  "id": "d1d700429b700c95"
+ },
+ {
+  "label": "Dudelange · Rue Dr. Orphée Bernard",
+  "id": "b01bba85f38a6b09"
+ },
+ {
+  "label": "Dudelange · Rue Dr. Welter",
+  "id": "d8cb9ee1e54c43ba"
+ },
+ {
+  "label": "Dudelange · Rue Edison",
+  "id": "4066f623f284e4fa"
+ },
+ {
+  "label": "Dudelange · Rue Emely Arnoldy-Loos",
+  "id": "5286f42a85fa99ff"
+ },
+ {
+  "label": "Dudelange · Rue Emile Ludwig",
+  "id": "235055999f9e8e75"
+ },
+ {
+  "label": "Dudelange · Rue Emile Mayrisch",
+  "id": "c5a31eaefab4772c"
+ },
+ {
+  "label": "Dudelange · Rue Eugène Conrad",
+  "id": "24a8edbbf2c2ef30"
+ },
+ {
+  "label": "Dudelange · Rue Fany Schumacher",
+  "id": "071057f5b6262ed1"
+ },
+ {
+  "label": "Dudelange · Rue G.D. Adolphe",
+  "id": "038cc8dbbb25af15"
+ },
+ {
+  "label": "Dudelange · Rue Gaffelt",
+  "id": "3d01b5c95fbd8caa"
+ },
+ {
+  "label": "Dudelange · Rue Gare-Usines",
+  "id": "51b803e4884a64a8"
+ },
+ {
+  "label": "Dudelange · Rue Gaston Barbanson",
+  "id": "9dee39f47971ca0b"
+ },
+ {
+  "label": "Dudelange · Rue Goethe",
+  "id": "ef8761beb0c6cb97"
+ },
+ {
+  "label": "Dudelange · Rue Henri Bessemer",
+  "id": "ddf577d5e899df8b"
+ },
+ {
+  "label": "Dudelange · Rue Henri Dunant",
+  "id": "d0846f89a4517f0e"
+ },
+ {
+  "label": "Dudelange · Rue Hubert Clement",
+  "id": "f771f9821a000d23"
+ },
+ {
+  "label": "Dudelange · Rue J.F. Kennedy",
+  "id": "8580395c4d494ace"
+ },
+ {
+  "label": "Dudelange · Rue Jacques Reifenberg",
+  "id": "94196d36ebb04b0d"
+ },
+ {
+  "label": "Dudelange · Rue Jean Berchem",
+  "id": "abbc7b27169f8494"
+ },
+ {
+  "label": "Dudelange · Rue Jean Eiffes",
+  "id": "7d1773da230517ec"
+ },
+ {
+  "label": "Dudelange · Rue Jean Friedrich",
+  "id": "380618b31051c188"
+ },
+ {
+  "label": "Dudelange · Rue Jean Jaurès",
+  "id": "20cb371547277dc6"
+ },
+ {
+  "label": "Dudelange · Rue Jean Mylius",
+  "id": "96339de4e38276de"
+ },
+ {
+  "label": "Dudelange · Rue Jean Origer",
+  "id": "545883ee23fd0a93"
+ },
+ {
+  "label": "Dudelange · Rue Jean Simon",
+  "id": "1543bc89e1828316"
+ },
+ {
+  "label": "Dudelange · Rue Jean Wolter",
+  "id": "92903be7314cebe2"
+ },
+ {
+  "label": "Dudelange · Rue Jean-Baptiste Wolff",
+  "id": "b6b7f500a3353045"
+ },
+ {
+  "label": "Dudelange · Rue Jean-Pierre Bausch",
+  "id": "ce37990a3d51a67e"
+ },
+ {
+  "label": "Dudelange · Rue Karl Marx",
+  "id": "ec4b34765e832a23"
+ },
+ {
+  "label": "Dudelange · Rue Large",
+  "id": "7b0d19baa4192714"
+ },
+ {
+  "label": "Dudelange · Rue Laurent Menager",
+  "id": "dd6d97da04e620a7"
+ },
+ {
+  "label": "Dudelange · Rue Lebork",
+  "id": "94381c2116a0c3fe"
+ },
+ {
+  "label": "Dudelange · Rue Lentz",
+  "id": "05eeaacac0fa3f87"
+ },
+ {
+  "label": "Dudelange · Rue Louis Rech",
+  "id": "df60646e9a50b876"
+ },
+ {
+  "label": "Dudelange · Rue Lucien Wercollier",
+  "id": "c1f9961255be08cc"
+ },
+ {
+  "label": "Dudelange · Rue Lumière",
+  "id": "51d60212a39c5262"
+ },
+ {
+  "label": "Dudelange · Rue Léon Weirich",
+  "id": "71a5ed23ed21a868"
+ },
+ {
+  "label": "Dudelange · Rue Marcel Schmit",
+  "id": "e72c5d29cbb407b6"
+ },
+ {
+  "label": "Dudelange · Rue Marie Berg-Clausse",
+  "id": "048fb360af15275f"
+ },
+ {
+  "label": "Dudelange · Rue Marie Heffenisch-Carmes",
+  "id": "cc12e5f8dc805226"
+ },
+ {
+  "label": "Dudelange · Rue Marion Hammang",
+  "id": "648b56b66ad7aad1"
+ },
+ {
+  "label": "Dudelange · Rue Marthe Bigelbach-Fohrmann",
+  "id": "c49c5afefa882bf7"
+ },
+ {
+  "label": "Dudelange · Rue Mathias Cungs",
+  "id": "40684783913f2431"
+ },
+ {
+  "label": "Dudelange · Rue Michel Gindt",
+  "id": "3ef79a513f3264fb"
+ },
+ {
+  "label": "Dudelange · Rue Michel Rasquin",
+  "id": "a72a16ff8348c522"
+ },
+ {
+  "label": "Dudelange · Rue Michel Rodange",
+  "id": "fceafa35c710f8db"
+ },
+ {
+  "label": "Dudelange · Rue Milly Steinmetz-Ludwig",
+  "id": "c40d3bd0272bd2c9"
+ },
+ {
+  "label": "Dudelange · Rue Mme Mayrisch de St Hubert",
+  "id": "7bc1890f0708a177"
+ },
+ {
+  "label": "Dudelange · Rue Nic Conrady",
+  "id": "f10ddac511843eb0"
+ },
+ {
+  "label": "Dudelange · Rue Nic. Biever",
+  "id": "0b60abac83ed2308"
+ },
+ {
+  "label": "Dudelange · Rue Nic. Bodry",
+  "id": "11b0b8d621e10153"
+ },
+ {
+  "label": "Dudelange · Rue Norbert Metz",
+  "id": "6939988be4cac8ae"
+ },
+ {
+  "label": "Dudelange · Rue Pasteur",
+  "id": "b7a23e6513741009"
+ },
+ {
+  "label": "Dudelange · Rue Pierre Dupong",
+  "id": "e877b3e12c1b8b90"
+ },
+ {
+  "label": "Dudelange · Rue Pierre Krier",
+  "id": "05daa62f36866dd0"
+ },
+ {
+  "label": "Dudelange · Rue Pierre Theis",
+  "id": "532f77dcf5e89607"
+ },
+ {
+  "label": "Dudelange · Rue Raoul Follereau",
+  "id": "f894b6bc0fc59ac6"
+ },
+ {
+  "label": "Dudelange · Rue Reiteschkopp",
+  "id": "fe7079e0a1f77c54"
+ },
+ {
+  "label": "Dudelange · Rue René Hartmann",
+  "id": "2e65a054bbcf6c3b"
+ },
+ {
+  "label": "Dudelange · Rue Ribeschpont",
+  "id": "c62566390c6a9252"
+ },
+ {
+  "label": "Dudelange · Rue Robert Schuman",
+  "id": "5fcd521d1c5e9ce2"
+ },
+ {
+  "label": "Dudelange · Rue Ry Boissaux",
+  "id": "00aafb11ddc47de9"
+ },
+ {
+  "label": "Dudelange · Rue Révérend Père Jacques Thiel",
+  "id": "94f123d4e966eb50"
+ },
+ {
+  "label": "Dudelange · Rue Schiller",
+  "id": "a537640e24dd1eda"
+ },
+ {
+  "label": "Dudelange · Rue Schortgen",
+  "id": "f88e0973df8f99dc"
+ },
+ {
+  "label": "Dudelange · Rue Sidney Thomas",
+  "id": "c3f83e0b682998d1"
+ },
+ {
+  "label": "Dudelange · Rue St. Martin",
+  "id": "6b65aaad55eeef5c"
+ },
+ {
+  "label": "Dudelange · Rue Stade Jos. Nosbaum",
+  "id": "7c8f75dce9f5cbfe"
+ },
+ {
+  "label": "Dudelange · Rue Ste Barbe",
+  "id": "0aa151d10ae71a69"
+ },
+ {
+  "label": "Dudelange · Rue Tattenberg",
+  "id": "927635c846fbe34e"
+ },
+ {
+  "label": "Dudelange · Rue Théodore Thiel",
+  "id": "c247ff393bd2ea63"
+ },
+ {
+  "label": "Dudelange · Rue Triny Bourkel",
+  "id": "93bcd3e39062fa32"
+ },
+ {
+  "label": "Dudelange · Rue Verte",
+  "id": "d1837d2eb914eab2"
+ },
+ {
+  "label": "Dudelange · Rue Victor Tesch",
+  "id": "59c2a06fdcf7f040"
+ },
+ {
+  "label": "Dudelange · Rue am Schwarze Wée",
+  "id": "c1b4b653afe873ec"
+ },
+ {
+  "label": "Dudelange · Rue de Lauenburg",
+  "id": "841f9135876807f7"
+ },
+ {
+  "label": "Dudelange · Rue de Manom",
+  "id": "77f74a09f3ed8958"
+ },
+ {
+  "label": "Dudelange · Rue de la Brasserie",
+  "id": "6a89f9ebbfc894eb"
+ },
+ {
+  "label": "Dudelange · Rue de la Chapelle",
+  "id": "fa1ed761c758076f"
+ },
+ {
+  "label": "Dudelange · Rue de la Fontaine",
+  "id": "356febf3eaeecee2"
+ },
+ {
+  "label": "Dudelange · Rue de la Forêt",
+  "id": "91015818498756e9"
+ },
+ {
+  "label": "Dudelange · Rue de la Libération",
+  "id": "7ab2fb60c2d3c9f0"
+ },
+ {
+  "label": "Dudelange · Rue de la Paix",
+  "id": "da4868c156d56959"
+ },
+ {
+  "label": "Dudelange · Rue de la Rivière",
+  "id": "170a677b3d4d7e8b"
+ },
+ {
+  "label": "Dudelange · Rue de la Tour",
+  "id": "76947c8351957b5f"
+ },
+ {
+  "label": "Dudelange · Rue de la Vallée",
+  "id": "b9ec739b23e27a66"
+ },
+ {
+  "label": "Dudelange · Rue de l’Abattoir",
+  "id": "431e627fe5b961b3"
+ },
+ {
+  "label": "Dudelange · Rue de l’Acier",
+  "id": "a952dfdbd93ce8b1"
+ },
+ {
+  "label": "Dudelange · Rue de l’Eau",
+  "id": "4861ea31552f1da1"
+ },
+ {
+  "label": "Dudelange · Rue de l’Eglise",
+  "id": "ac7f71774d18fe0b"
+ },
+ {
+  "label": "Dudelange · Rue de l’Etang",
+  "id": "f8f7d94dc81c0ec5"
+ },
+ {
+  "label": "Dudelange · Rue de l’Hôpital",
+  "id": "6ff05e2676a075ae"
+ },
+ {
+  "label": "Dudelange · Rue de l’Indépendance",
+  "id": "9ccebf548dca20e7"
+ },
+ {
+  "label": "Dudelange · Rue des Aubépines",
+  "id": "817bf49d4faa1868"
+ },
+ {
+  "label": "Dudelange · Rue des Bleuets",
+  "id": "aae847c3ad0cb0f8"
+ },
+ {
+  "label": "Dudelange · Rue des Bobineurs",
+  "id": "c6c4b34e5c65e13e"
+ },
+ {
+  "label": "Dudelange · Rue des Bouleaux",
+  "id": "8d0234f628f4a8bc"
+ },
+ {
+  "label": "Dudelange · Rue des Champs",
+  "id": "ca11d288c23223e3"
+ },
+ {
+  "label": "Dudelange · Rue des Chaudronniers",
+  "id": "1f9121f7a700408b"
+ },
+ {
+  "label": "Dudelange · Rue des Cocquelicots",
+  "id": "7028f83746885395"
+ },
+ {
+  "label": "Dudelange · Rue des Ecoles",
+  "id": "700dc1a6a0b8e9e3"
+ },
+ {
+  "label": "Dudelange · Rue des Fleurs",
+  "id": "2cfa067e1698757f"
+ },
+ {
+  "label": "Dudelange · Rue des Fondeurs",
+  "id": "1ca9debc0e477eb7"
+ },
+ {
+  "label": "Dudelange · Rue des Forgerons",
+  "id": "89705ae4896dae40"
+ },
+ {
+  "label": "Dudelange · Rue des Gaulois",
+  "id": "3d035b71c0ca3d07"
+ },
+ {
+  "label": "Dudelange · Rue des Genêts",
+  "id": "d1e387c461f1cac6"
+ },
+ {
+  "label": "Dudelange · Rue des Lamineurs",
+  "id": "ace25aa110aed8f5"
+ },
+ {
+  "label": "Dudelange · Rue des Marguerites",
+  "id": "741d92315cdc8cb6"
+ },
+ {
+  "label": "Dudelange · Rue des Minières",
+  "id": "d671296fbd1c0a75"
+ },
+ {
+  "label": "Dudelange · Rue des Modeleurs",
+  "id": "c13e07c08bdc130e"
+ },
+ {
+  "label": "Dudelange · Rue des Mouleurs",
+  "id": "facda1f859def7e5"
+ },
+ {
+  "label": "Dudelange · Rue des Muguets",
+  "id": "978188f8730a6e69"
+ },
+ {
+  "label": "Dudelange · Rue des Poseurs",
+  "id": "e899df1db35f5e34"
+ },
+ {
+  "label": "Dudelange · Rue des Prunelles",
+  "id": "e14b05be74940251"
+ },
+ {
+  "label": "Dudelange · Rue des Prés",
+  "id": "b080e544057ae325"
+ },
+ {
+  "label": "Dudelange · Rue des Romains",
+  "id": "5589aeb3874bd000"
+ },
+ {
+  "label": "Dudelange · Rue des Saules",
+  "id": "fa57e94c4f50249c"
+ },
+ {
+  "label": "Dudelange · Rue des Traçeurs",
+  "id": "a1c880d1c721ba77"
+ },
+ {
+  "label": "Dudelange · Rue des Violettes",
+  "id": "b36ad0e431c0e73b"
+ },
+ {
+  "label": "Dudelange · Rue du Berger",
+  "id": "0214764eb1c0eb11"
+ },
+ {
+  "label": "Dudelange · Rue du Centenaire",
+  "id": "ac75c6bca7dc488b"
+ },
+ {
+  "label": "Dudelange · Rue du Chemin de Fer",
+  "id": "f2f50b23e666f447"
+ },
+ {
+  "label": "Dudelange · Rue du Château-Fort",
+  "id": "d1fa5258333d1c96"
+ },
+ {
+  "label": "Dudelange · Rue du Commerce",
+  "id": "b8a319b92719b8e7"
+ },
+ {
+  "label": "Dudelange · Rue du Mont St. Jean",
+  "id": "f2c48d6a57e522dc"
+ },
+ {
+  "label": "Dudelange · Rue du Nord",
+  "id": "382f2e0cac18d7f8"
+ },
+ {
+  "label": "Dudelange · Rue du Parc",
+  "id": "18249889afc4da6a"
+ },
+ {
+  "label": "Dudelange · Um Ginzebierg",
+  "id": "2aaf6e4f141764f4"
+ },
+ {
+  "label": "Dudelange · Um Kraizbierg",
+  "id": "4d9d59766a97b7e0"
+ },
+ {
+  "label": "Dudelange · Um Tunnel",
+  "id": "c41d1e3de4209936"
+ }
+]

@@ -1,0 +1,1102 @@
+[
+ {
+  "label": "Esch-sur-Alzette · Am Pudel",
+  "id": "6684f2e708be0cc1"
+ },
+ {
+  "label": "Esch-sur-Alzette · An der Schmelz",
+  "id": "5a49e08840899006"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue de la Gare",
+  "id": "2a9113cbd2a8c549"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue de la Paix",
+  "id": "fb29ad3a08e37206"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue des Hauts-Fourneaux",
+  "id": "2f2bbb31f1dc454c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue des Sidérurgistes",
+  "id": "e19dc2e3a74b9b91"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue des Terres-Rouges",
+  "id": "155706f8ac20eb73"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue du Rock'n'Roll",
+  "id": "8bf1a4d78944378e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Avenue du Swing",
+  "id": "b6b4bba8bff696ac"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Aloyse Meyer",
+  "id": "e6a567bdcee4cccd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Charles de Gaulle",
+  "id": "5b189a6c65e54ed6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Grande-Duchesse Charlotte",
+  "id": "77dd134e5a3c5ddc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Hubert Clément",
+  "id": "c11e31e5de3c6696"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard J.F. Kennedy",
+  "id": "c02018e405706b2f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Pierre Dupong",
+  "id": "f9c06d8a1a7a0084"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Pierre Krier",
+  "id": "47ac870d72c202f0"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard Prince Henri",
+  "id": "080229e9fa2ed559"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard des Lumières",
+  "id": "0d75f3b63d4227b8"
+ },
+ {
+  "label": "Esch-sur-Alzette · Boulevard du Jazz",
+  "id": "aff90981b7d2e651"
+ },
+ {
+  "label": "Esch-sur-Alzette · Burgronn",
+  "id": "87e12a6ba0b602e2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité C.E.C.A.",
+  "id": "1a6cdd4f40d436f7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Dr Nicolas Schaeftgen",
+  "id": "48985611c68102ae"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Franz Leesberg",
+  "id": "3c231d0cee57d494"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Joseph Brebsom",
+  "id": "65b3734683e44251"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Louis Blum",
+  "id": "5112c6d0746e824d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Pierre Krier",
+  "id": "fe30ba01ad8ed354"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Salvador Allende",
+  "id": "ee45eb5fb055711b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité Verte",
+  "id": "353bbf3db3ba353d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Cité de l'Espérance",
+  "id": "1425d9610e963699"
+ },
+ {
+  "label": "Esch-sur-Alzette · Dieswee",
+  "id": "2f9f1bb4d96ded5b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Domaine du Schlassgoard",
+  "id": "b3a6ace2c8e52a37"
+ },
+ {
+  "label": "Esch-sur-Alzette · Ellergronn",
+  "id": "211cf0ca0fc14482"
+ },
+ {
+  "label": "Esch-sur-Alzette · Faubourg",
+  "id": "21507cbdd3c45ac5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Gaalgebierg",
+  "id": "e48d901d2886bb8b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Grand-Rue",
+  "id": "1c0043b16961f756"
+ },
+ {
+  "label": "Esch-sur-Alzette · Kazebierg",
+  "id": "d80720767c8baf3e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Kleesgrëndchen",
+  "id": "59c61536c8f44e5c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Montagne de l'Ecole",
+  "id": "b21065ead9f93e9f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Neiduerf",
+  "id": "e28a5de6ea44d3a9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Op den Drieschen",
+  "id": "b7b865b750361913"
+ },
+ {
+  "label": "Esch-sur-Alzette · Op der Léier",
+  "id": "659196a1d642fc02"
+ },
+ {
+  "label": "Esch-sur-Alzette · Passage de l'Académie",
+  "id": "ce7d39aeaef5e22b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Petite Rue du Moulin",
+  "id": "1fb6384813b573e9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Adeline Pellegrino",
+  "id": "ed26fc93108e7fde"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Am Boltgen",
+  "id": "b2effb962a61cdd5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Benelux",
+  "id": "9e75e3b9a696f34d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Grobirchen",
+  "id": "506999c560a2014a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Jean Jaurès",
+  "id": "e491bf96ef82f57d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Jean-Pierre Manternach",
+  "id": "de7fcf5cc6655794"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Léon Jouhaux",
+  "id": "469c722f38c0227d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Norbert Metz",
+  "id": "88ff1aa1d140ee6d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Pierre Krier",
+  "id": "44b4e110438f9c24"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place St Jean",
+  "id": "3cd7f06a5315bf7f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place St Michel",
+  "id": "e90f1f538eb0eaa2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place Victor Hugo",
+  "id": "5ff9f157d4d77563"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de Lodève",
+  "id": "095b0a0461d09840"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de Stalingrad",
+  "id": "e4ab2168a966e943"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de l'Académie",
+  "id": "934533d7f9b21081"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de l'Eglise",
+  "id": "a1dd3d838dcdd4f5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de l'Europe",
+  "id": "2bbb6f6427cbfd88"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de l'Exposition",
+  "id": "82291b0359fa4548"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de l'Hôtel de Ville",
+  "id": "76f0e9473c064fe9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de l'Université",
+  "id": "72596520fa6855f6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de la Lorraine",
+  "id": "82fd5673966e67e1"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de la Paix",
+  "id": "8e5bdd878dbca9e8"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place de la Résistance",
+  "id": "0e0fb695d5fd63ee"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place des Franciscains",
+  "id": "61046194740b2fd5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place des Mines",
+  "id": "66703a5617d1b8de"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place des Remparts",
+  "id": "1da5c0abfc52d658"
+ },
+ {
+  "label": "Esch-sur-Alzette · Place des Sacrifiés 1940-1945",
+  "id": "0f7b797ac4b9b8dd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Porte de France",
+  "id": "d50b8a3bb20ae24e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Porte des Sciences",
+  "id": "25f7212923522159"
+ },
+ {
+  "label": "Esch-sur-Alzette · Quartier",
+  "id": "4bdfb8d1d3969f88"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Abbé Jules Lemire",
+  "id": "e929f96572655b6b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Ada Lovelace",
+  "id": "cf35d245a12cab07"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Albert Einstein",
+  "id": "3493836976777794"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Albert Goedert",
+  "id": "bc7894f9ba350005"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Aline de Saint-Hubert",
+  "id": "4df847920c71ac06"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Aloyse Kayser",
+  "id": "c995645cf8f01633"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue André Koch",
+  "id": "96ae598c89494f7d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Antoine Diederich",
+  "id": "06cb4446371d7ec5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Arthur Useldinger",
+  "id": "0f28e45bd073ae33"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Barbourg",
+  "id": "a7fda68206449fd2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Batty Weber",
+  "id": "c52cf1a4b5f248fd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Berwart",
+  "id": "75155cc2bbfb8e4a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Blaise Pascal",
+  "id": "8f95cd4d8f66e723"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Boltgen",
+  "id": "ea01114332726752"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Burgoard",
+  "id": "f4e61051c90fc684"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Caspar-Mathias Spoo",
+  "id": "c8a37b7e959a8476"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Catherine Schleimer-Kill",
+  "id": "7e189fa6ee310a5c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Charly Gaul",
+  "id": "04ef98de69923e4d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Clair-Chêne",
+  "id": "d5f595383bf91129"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Curé Jacques Kayser",
+  "id": "d600d02d2a457083"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dellhéicht",
+  "id": "e01250e88b943a07"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dicks",
+  "id": "08e6f76a6fa4e8f6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dominique-Joseph Hoferlin",
+  "id": "196725d7fa9df44d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dr Emile Colling",
+  "id": "c9b6bc00e55e9e12"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dr Jean-Pierre Knaff",
+  "id": "acf0e8509ef39794"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dr Michel Welter",
+  "id": "db3fd73a14432fab"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Dr Philippe Bastian",
+  "id": "3f5b8b4f9afda9c4"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Edouard Fellens",
+  "id": "1977b7f8ba4fd8ff"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Emile Eischen",
+  "id": "88c009f5cd0668fd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Emile Mayrisch",
+  "id": "d695eae2edb7d5dd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Ernie Reitz",
+  "id": "f534d8076dffe81b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Eugène Mousset",
+  "id": "59ce6db14d4473dd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Eugène Reichling",
+  "id": "6730cbddba13dadc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Ferdinand Nothomb",
+  "id": "4e9dc5f6a4dbf750"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Florence Nightingale",
+  "id": "4a77fb2e0e0a547b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue François Cigrang",
+  "id": "49a904143dba524c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue François Donven",
+  "id": "86e98a9f5f9bf56c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Frédéric Joliot-Curie",
+  "id": "8603ad474ecf7ab7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Gabriel Lippmann",
+  "id": "604db884d0e3844d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Gaston Barbanson",
+  "id": "dd68dba5cf105480"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Guillaume Capus",
+  "id": "ec61fcdf968b0432"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Guillaume J. Kroll",
+  "id": "0dcb2fbb254e2dfc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Général G.S. Patton",
+  "id": "e291540b041e751c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Helen Buchholtz",
+  "id": "ac7f16706c7b1e75"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Henri Dunant",
+  "id": "6f1200acefc4b48e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Henri Habig",
+  "id": "f052f033cffb8bdc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Henri Koch",
+  "id": "422368524aec431a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Henri Tudor",
+  "id": "45173f048a531cd2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Henry Bessemer",
+  "id": "5c2bbe20d3646e76"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Hiehl",
+  "id": "09a56af064fb4860"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean Berg",
+  "id": "54e9dd23998b2d9f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean Erpelding",
+  "id": "7a156228297669e1"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean Jaurès",
+  "id": "adbb9b29764e487b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean Origer",
+  "id": "470007190172f0bc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean Schortgen",
+  "id": "850f1f9a90fc2d52"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean Wolter",
+  "id": "bb58a7b232a6fd4c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean l'Aveugle",
+  "id": "fc27f78af0be5b38"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean-Pierre Bausch",
+  "id": "e02a14ca790356fe"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean-Pierre Michels",
+  "id": "ffb7ef2344ab0a0e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Jean-Pierre Pierrard",
+  "id": "d5843331b6d35200"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Joseph Hackin",
+  "id": "07858170da91002b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Joseph Kieffer",
+  "id": "7dca3e1e5c2710b0"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Joseph Wester",
+  "id": "90c2c2d5cabf415a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Karl Marx",
+  "id": "d88fdf39499c581a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Lankelz",
+  "id": "128d45d207618a42"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Large",
+  "id": "9f1e87ac3f89704e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Laura Bassi",
+  "id": "257d6f4fce9778f6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Le Bataclan",
+  "id": "4ecb469c5e2fa969"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Louis Braille",
+  "id": "9626e91ea2d3ebf6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Louis Pasteur",
+  "id": "9333eddf34820be7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Louis Petit",
+  "id": "05d28641e8ba07ac"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Léon Jouhaux",
+  "id": "fb1176990b22301f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Léon Kinsch",
+  "id": "caa43bb44ea76b7b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Léon Lamort",
+  "id": "e41a477365815246"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Léon Metz",
+  "id": "ea217ce034a3aca5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Léon Thurm",
+  "id": "4bdf1d4ed90ed832"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Léon Weirich",
+  "id": "fbf89174ce69e9e1"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Marcel Reuland",
+  "id": "87a0371a5427da99"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Marcelle Dauphin",
+  "id": "2807aaeb42b7c53b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Maria Mitchell",
+  "id": "67ce723f6fb677a4"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Marie Muller-Tesch",
+  "id": "02b54d93f4996b32"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Mathias Koener",
+  "id": "2ccc25d116ad6dd4"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Michel Lentz",
+  "id": "171970511bd330a2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Michel Rasquin",
+  "id": "1e6121fdbf6977cf"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Michel Rodange",
+  "id": "e0405758733a4fcc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Micky Bintz-Erpelding",
+  "id": "8e4a695ef8adf5a2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Nelson Mandela",
+  "id": "d866f0f5da8af77d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Nicolas Biever",
+  "id": "5775319c5d27ef04"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Nicolas Mannes",
+  "id": "f0ec5449bc26afee"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Norbert Le Gallais",
+  "id": "127af9392c5d1ea6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Pierre Claude",
+  "id": "7fb08a6cea78f87e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Pierre Goedert",
+  "id": "59ac35b97012940c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Pierre Kersch",
+  "id": "6e0affdc62e051cb"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Portland",
+  "id": "5bcd3f87684e6cd6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Renaudin",
+  "id": "1cdacb51d2b1c9be"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Robert Schuman",
+  "id": "ab09ae1d30f5816a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Romain Fandel",
+  "id": "77bed7f5ace904da"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Rosalind Franklin",
+  "id": "d5abf607c082c729"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Sidney Thomas",
+  "id": "4787f49b8e62b279"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Simon Bolivar",
+  "id": "72c35d1510b0104f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Sophie Germain",
+  "id": "73800e16e3a84374"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Antoine",
+  "id": "b07d7aa94e0a5de1"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Henri",
+  "id": "aaf7637957411dd5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Jean",
+  "id": "9937e8cfbfc658ab"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Joseph",
+  "id": "0bc742a8174e3bd9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Martin",
+  "id": "d9425f63650b3fda"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Nicolas",
+  "id": "eb03a552d94a9a8c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue St Vincent",
+  "id": "b410b280745c5eab"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Ste Barbe",
+  "id": "cb2ae5680a1c83b7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Thomas Edison",
+  "id": "5ec987bea2bb10e9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Théodore Kapp",
+  "id": "ad4d1ec327bbd059"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Théodore de Wacquant",
+  "id": "1ee4a334cdd59180"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Victor Ewen",
+  "id": "091ab3865b06c716"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Victor Hugo",
+  "id": "159cb6099c445b38"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Victor Neuens",
+  "id": "208933dc631bbb48"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Victor Wilhelm",
+  "id": "b192402014eb7e80"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Winston Churchill",
+  "id": "1854b9c42d39fbb5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Würth-Paquet",
+  "id": "e46a9e5654c4f020"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Xavier Brasseur",
+  "id": "0b6ee1f96a61dc7f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue Zénon Bernard",
+  "id": "0ad8e6527671ac6e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue d'Audun",
+  "id": "893de5e0b255233e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue d'Ehlerange",
+  "id": "fb10e2d8ce077b5f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue d'Offenbach",
+  "id": "f929814b565f850b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Belval",
+  "id": "4b0827464c6fc90b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Belvaux",
+  "id": "74bee75fc03fc6b8"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Bergem",
+  "id": "612f7adbaed07daa"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Cologne",
+  "id": "8d89b45d1111af2b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Lallange",
+  "id": "e701aab735af18bd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Lille",
+  "id": "d6a8d0f85587bec0"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Liège",
+  "id": "017ca028e480ad3a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Luxembourg",
+  "id": "5c376d7f12f4e856"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Marcinelle",
+  "id": "0e5930d18f95892a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Moedling",
+  "id": "efe2c35cf15182b2"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Mondercange",
+  "id": "86a78e10c4a811e6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Montpellier",
+  "id": "1898e306dbc86f69"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Mâcon",
+  "id": "6fa59213f780bdf0"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Puteaux",
+  "id": "194806f0abbcdbca"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Raemerich",
+  "id": "6dee8a7b4d06fadb"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Rotterdam",
+  "id": "f4a9a51e42f50ab6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Rumelange",
+  "id": "ecdb2199d17600e9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Saint-Gilles",
+  "id": "298890ef4922fbdf"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Schifflange",
+  "id": "96de96d4d87fd119"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Soleuvre",
+  "id": "6cd519c87d7804df"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Stalingrad",
+  "id": "b3d0f27ee2341f88"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Tilburg",
+  "id": "8d707f72e064ddda"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Turin",
+  "id": "b21c377da6eb44ae"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de Velletri",
+  "id": "051aa609e9c4260d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Acier",
+  "id": "cab53fe73a5f6bd4"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Alzette",
+  "id": "c36c42da5116c3b0"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Aérodrome",
+  "id": "0690c955a7648c54"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Eau",
+  "id": "6bc8ff5c6d19b6aa"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Ecole",
+  "id": "5105093724e53937"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Eglise",
+  "id": "af9814b0ca614dd8"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Hôpital",
+  "id": "02057a66462595c7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Industrie",
+  "id": "d8a4325e6ee63dd5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de l'Usine",
+  "id": "e9bbc410187e9f5a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Colline",
+  "id": "5b4bd841d28362ec"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Fontaine",
+  "id": "d8cb256bc43dcdfc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Fonte",
+  "id": "50c54e5b4d1dfb90"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Libération",
+  "id": "3b614db0f10cf053"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Lorraine",
+  "id": "6c422d075ac66ba6"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Montagne",
+  "id": "d8cc8ba9ce07b86a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Source",
+  "id": "7024a80db3d526ab"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue de la Tuilerie",
+  "id": "929cb3afb8b42fd9"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Acacias",
+  "id": "9171e752de080e16"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Argentins",
+  "id": "9a46ea4b28420501"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Artisans",
+  "id": "990422d5115315b7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Champs",
+  "id": "8786be35ad5c97ca"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Charbons",
+  "id": "cf07377ac8c84627"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Fondeurs",
+  "id": "297ea98ab63de598"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Franciscains",
+  "id": "998ab7c01a174546"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Jardins",
+  "id": "b1a1f4ebd4f57a28"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Maquisards",
+  "id": "e37c5fc7a2d2e62c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Martyrs",
+  "id": "d30401b4d61c136f"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Mines",
+  "id": "465d88b8c67bfe0e"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Mineurs",
+  "id": "ec038b6715f4d703"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Noyers",
+  "id": "086af32dd792b276"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Remparts",
+  "id": "47e780c0ad15cc19"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Romains",
+  "id": "d38b3098a73d2de8"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue des Sports",
+  "id": "970fc0adf4004f99"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Bois",
+  "id": "c11d69be8fdb0aa0"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Brill",
+  "id": "9ac84cc02e43399d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Canal",
+  "id": "a376777b8e156eb5"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Cimetière",
+  "id": "d6f23d37dd404839"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Cinquantenaire",
+  "id": "b258765c71e023fb"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Commerce",
+  "id": "eb4baaf983d1fddc"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Fossé",
+  "id": "9a840d39d424eb52"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Laminoir",
+  "id": "2a9e79dee6facfdd"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Lycée",
+  "id": "acf16bcbbf8c6ee7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Moulin",
+  "id": "b127ed13a0464fcb"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Nord",
+  "id": "91fee7db410ac945"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Stade",
+  "id": "aca8fbe98da637da"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Tramway",
+  "id": "036c61f94c3a4608"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du Viaduc",
+  "id": "a008fdd60fdd74c7"
+ },
+ {
+  "label": "Esch-sur-Alzette · Rue du X Septembre",
+  "id": "58cc9f0236a36529"
+ },
+ {
+  "label": "Esch-sur-Alzette · Ruelle du Château",
+  "id": "d03d6a1bb494e627"
+ },
+ {
+  "label": "Esch-sur-Alzette · Résidence Jean-Pierre Theisen",
+  "id": "1d609d3c5083f34a"
+ },
+ {
+  "label": "Esch-sur-Alzette · Résidence Michel Rasquin",
+  "id": "29d7809149eee85d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Schneier",
+  "id": "8249e5856c99e06d"
+ },
+ {
+  "label": "Esch-sur-Alzette · Sentier de Kayl",
+  "id": "c6b8dc37d684703c"
+ },
+ {
+  "label": "Esch-sur-Alzette · Square Emile Mayrisch",
+  "id": "1d0a23d3ed89c66b"
+ },
+ {
+  "label": "Esch-sur-Alzette · Ënnert den Héichiewen",
+  "id": "c30334a51c5ab92d"
+ }
+]

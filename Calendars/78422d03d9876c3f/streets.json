@@ -1,0 +1,830 @@
+[
+ {
+  "label": "Differdange · An der Gewännchen",
+  "id": "ab66eb760fefcef3"
+ },
+ {
+  "label": "Differdange · Avenue Charlotte",
+  "id": "859789c81c7c9153"
+ },
+ {
+  "label": "Differdange · Avenue d'Oberkorn",
+  "id": "3bdb924378eac494"
+ },
+ {
+  "label": "Differdange · Avenue de la Liberté",
+  "id": "abafa74c34739cca"
+ },
+ {
+  "label": "Differdange · Bacher Jang",
+  "id": "257b1dcf0b694822"
+ },
+ {
+  "label": "Differdange · Boulevard Emile Krieps",
+  "id": "a6690a76b190958b"
+ },
+ {
+  "label": "Differdange · Cité Breitfeld",
+  "id": "ab5782b6b2fbdc9e"
+ },
+ {
+  "label": "Differdange · Cité Henri Grey",
+  "id": "7f19a11f32768b81"
+ },
+ {
+  "label": "Differdange · Cité Sidney Thomas",
+  "id": "2a8515ebe3fca84c"
+ },
+ {
+  "label": "Differdange · Grand-Rue",
+  "id": "711a99f23aed85e9"
+ },
+ {
+  "label": "Differdange · Impasse du Château",
+  "id": "79aec939027ec3ae"
+ },
+ {
+  "label": "Differdange · Montée du Haut-Wangert",
+  "id": "596cae9a6ee278a3"
+ },
+ {
+  "label": "Differdange · Montée du Wangert",
+  "id": "d08b3f8bb827ef0d"
+ },
+ {
+  "label": "Differdange · Place Marie-Paule Molitor-Peffer",
+  "id": "e7e5be6d522df4f7"
+ },
+ {
+  "label": "Differdange · Place Millchen",
+  "id": "03390be10e25d538"
+ },
+ {
+  "label": "Differdange · Place Nelson Mandela",
+  "id": "2546fd350970c02a"
+ },
+ {
+  "label": "Differdange · Place des Alliés",
+  "id": "a77b5a3046e43e3d"
+ },
+ {
+  "label": "Differdange · Place du Marché",
+  "id": "64165ccad33d925d"
+ },
+ {
+  "label": "Differdange · Ravin des Chôlets",
+  "id": "53c21ef3a8be11d7"
+ },
+ {
+  "label": "Differdange · Rue Adolphe Krieps",
+  "id": "75f88b0864b30906"
+ },
+ {
+  "label": "Differdange · Rue Ady Claude",
+  "id": "20f7a09427d3730d"
+ },
+ {
+  "label": "Differdange · Rue Albert Ungeheuer",
+  "id": "308e591f26dcf740"
+ },
+ {
+  "label": "Differdange · Rue Alexandre",
+  "id": "a0d00e416e4e2ee1"
+ },
+ {
+  "label": "Differdange · Rue Aloyse Kayser",
+  "id": "e1339e018528cd5c"
+ },
+ {
+  "label": "Differdange · Rue Anna Lindh",
+  "id": "40a977edb5d42afb"
+ },
+ {
+  "label": "Differdange · Rue Asca Rampini",
+  "id": "bb71a79f01b6ff0e"
+ },
+ {
+  "label": "Differdange · Rue Astrid Lindgren",
+  "id": "6be414310b9af40e"
+ },
+ {
+  "label": "Differdange · Rue Batty Weber",
+  "id": "de52f62f8d6e3625"
+ },
+ {
+  "label": "Differdange · Rue Belair",
+  "id": "b3fa9733241e70a6"
+ },
+ {
+  "label": "Differdange · Rue C.-M. Spoo",
+  "id": "e1331d410be609b2"
+ },
+ {
+  "label": "Differdange · Rue Catherine Krieps-Welbes",
+  "id": "beae951f6495e4ca"
+ },
+ {
+  "label": "Differdange · Rue Dicks-Lentz",
+  "id": "99f08c26b22124de"
+ },
+ {
+  "label": "Differdange · Rue Dr Conzémius",
+  "id": "2cebc1fc1a61f27f"
+ },
+ {
+  "label": "Differdange · Rue Edmond Zinnen",
+  "id": "149991b3e243a527"
+ },
+ {
+  "label": "Differdange · Rue Emile Mark",
+  "id": "f4563af272faebbc"
+ },
+ {
+  "label": "Differdange · Rue Gabriel Maugas",
+  "id": "92c2bf829ea1722b"
+ },
+ {
+  "label": "Differdange · Rue Gaston Thorn",
+  "id": "dd325f1be102771f"
+ },
+ {
+  "label": "Differdange · Rue Gustave Lemaire",
+  "id": "44a038d4a8fdaa73"
+ },
+ {
+  "label": "Differdange · Rue Gustave Metzler",
+  "id": "6e29028691f068b4"
+ },
+ {
+  "label": "Differdange · Rue Henri Bessemer",
+  "id": "53754217ab79b0cf"
+ },
+ {
+  "label": "Differdange · Rue Henri Dunant",
+  "id": "c223b236502331b1"
+ },
+ {
+  "label": "Differdange · Rue Hubert Clément",
+  "id": "119cd149c1f66a0d"
+ },
+ {
+  "label": "Differdange · Rue J.-F. Kennedy",
+  "id": "6717bd8d0c1716d7"
+ },
+ {
+  "label": "Differdange · Rue John Castegnaro",
+  "id": "9abfe7504c8a1d98"
+ },
+ {
+  "label": "Differdange · Rue John Ernest Dolibois",
+  "id": "bdca338c83e6d5c2"
+ },
+ {
+  "label": "Differdange · Rue Josy Goerres",
+  "id": "d75169c06477109a"
+ },
+ {
+  "label": "Differdange · Rue Kalekerbach",
+  "id": "4c14604f3d0fbcfd"
+ },
+ {
+  "label": "Differdange · Rue Kondel",
+  "id": "155c9543f43f02ac"
+ },
+ {
+  "label": "Differdange · Rue Louis Meyer",
+  "id": "8f2090361128a4b7"
+ },
+ {
+  "label": "Differdange · Rue Loushaff",
+  "id": "4f886c485ac841c0"
+ },
+ {
+  "label": "Differdange · Rue Léon Kauffman",
+  "id": "3153a0bf67f5f41a"
+ },
+ {
+  "label": "Differdange · Rue Marie Rausch-Weynand",
+  "id": "206eba6132b673d9"
+ },
+ {
+  "label": "Differdange · Rue Menager",
+  "id": "8f1e5fe3bbd1acb5"
+ },
+ {
+  "label": "Differdange · Rue Metzkimmert",
+  "id": "54047ea85dce17a0"
+ },
+ {
+  "label": "Differdange · Rue Michel Rasquin",
+  "id": "ca4c0fccd02d1fca"
+ },
+ {
+  "label": "Differdange · Rue Michel Rodange",
+  "id": "d23793cb0150c447"
+ },
+ {
+  "label": "Differdange · Rue Neuwies",
+  "id": "df16110e087f9fbe"
+ },
+ {
+  "label": "Differdange · Rue Nicolas Kremer",
+  "id": "6a667e8d0b00ca0d"
+ },
+ {
+  "label": "Differdange · Rue Pasteur",
+  "id": "2a87014e3b12c8d5"
+ },
+ {
+  "label": "Differdange · Rue Penzberg",
+  "id": "0dff6283db658282"
+ },
+ {
+  "label": "Differdange · Rue Pierre Dupong",
+  "id": "18bce87d9fc81b31"
+ },
+ {
+  "label": "Differdange · Rue Pierre Frieden",
+  "id": "7ab7aa78af41dc17"
+ },
+ {
+  "label": "Differdange · Rue Pierre Krier",
+  "id": "85eebdd6f52d85de"
+ },
+ {
+  "label": "Differdange · Rue Pierre Neiertz",
+  "id": "fc5f88fb0062bca5"
+ },
+ {
+  "label": "Differdange · Rue Pierre Werner",
+  "id": "e45c6f57ccf013f9"
+ },
+ {
+  "label": "Differdange · Rue Pütz",
+  "id": "b65ccbb2ecee0225"
+ },
+ {
+  "label": "Differdange · Rue Renée Lazard",
+  "id": "e0da868bf935c39d"
+ },
+ {
+  "label": "Differdange · Rue Roosevelt",
+  "id": "0bf8ad265196d73f"
+ },
+ {
+  "label": "Differdange · Rue Rosper",
+  "id": "e8d63b363b74f10c"
+ },
+ {
+  "label": "Differdange · Rue St. Hubert",
+  "id": "fb837e0d98b65c26"
+ },
+ {
+  "label": "Differdange · Rue St. Joseph",
+  "id": "14bdd292a939ace3"
+ },
+ {
+  "label": "Differdange · Rue St. Nicolas",
+  "id": "0dbf29148eaa87af"
+ },
+ {
+  "label": "Differdange · Rue Victor Hugo",
+  "id": "5226543c383541af"
+ },
+ {
+  "label": "Differdange · Rue Woiwer",
+  "id": "713763e520a6b2ba"
+ },
+ {
+  "label": "Differdange · Rue Xavier Brasseur",
+  "id": "2c2ba8542a6fcb46"
+ },
+ {
+  "label": "Differdange · Rue Yvonne Stoffel-Wagener",
+  "id": "80fa5aa9dbe4f111"
+ },
+ {
+  "label": "Differdange · Rue Yvonne Useldinger-Hostert",
+  "id": "5c04c489e3a9990a"
+ },
+ {
+  "label": "Differdange · Rue Zénon Bernard",
+  "id": "fabfe4d10835b0e8"
+ },
+ {
+  "label": "Differdange · Rue d'Ahlen",
+  "id": "8b487eed8dbe8e4f"
+ },
+ {
+  "label": "Differdange · Rue de Fiuminata",
+  "id": "9fd7f8fe5792736b"
+ },
+ {
+  "label": "Differdange · Rue de Hussigny",
+  "id": "783950b29894eac2"
+ },
+ {
+  "label": "Differdange · Rue de Lasauvage",
+  "id": "70bccc0bafbb4c20"
+ },
+ {
+  "label": "Differdange · Rue de Soleuvre",
+  "id": "4040aac0f02c5bb4"
+ },
+ {
+  "label": "Differdange · Rue de Waterloo",
+  "id": "7f6bfd506d712bf5"
+ },
+ {
+  "label": "Differdange · Rue de l'Hôpital",
+  "id": "b182278c0360d168"
+ },
+ {
+  "label": "Differdange · Rue de la Banlieue",
+  "id": "b88b9f78f82557fc"
+ },
+ {
+  "label": "Differdange · Rue de la Chapelle",
+  "id": "82b8c3adaf61b458"
+ },
+ {
+  "label": "Differdange · Rue de la Chiers",
+  "id": "9306288406694fd7"
+ },
+ {
+  "label": "Differdange · Rue de la Clef",
+  "id": "0a4b630617df9030"
+ },
+ {
+  "label": "Differdange · Rue de la Grève Nationale",
+  "id": "be814bf57c07ebfc"
+ },
+ {
+  "label": "Differdange · Rue de la Montagne",
+  "id": "9d4eca1da525c0af"
+ },
+ {
+  "label": "Differdange · Rue de la Poste",
+  "id": "28645179a0e2a421"
+ },
+ {
+  "label": "Differdange · Rue des Jardins",
+  "id": "5eb03c720ca557f0"
+ },
+ {
+  "label": "Differdange · Rue des Prés",
+  "id": "60f3f02d5b6a1eb4"
+ },
+ {
+  "label": "Differdange · Rue du Bois des Bonnes Soeurs",
+  "id": "893972109e9e8936"
+ },
+ {
+  "label": "Differdange · Rue du Chemin de Fer",
+  "id": "89754425ed65c7fa"
+ },
+ {
+  "label": "Differdange · Rue du Couvent",
+  "id": "ce44dae9f2ee7888"
+ },
+ {
+  "label": "Differdange · Rue du Gaz",
+  "id": "0fc2dd98d9fc5f16"
+ },
+ {
+  "label": "Differdange · Rue du Marché",
+  "id": "a1da2b056d490c44"
+ },
+ {
+  "label": "Differdange · Rue du Moulin",
+  "id": "838290599724fe59"
+ },
+ {
+  "label": "Differdange · Rue du Parc de Gerlache",
+  "id": "af45dff941e41dab"
+ },
+ {
+  "label": "Differdange · Rue du Stade Henri Jungers",
+  "id": "522e81abd87e04f4"
+ },
+ {
+  "label": "Differdange · Terrasses de la Ville",
+  "id": "80917e3778fd144d"
+ },
+ {
+  "label": "Differdange · Um Bau",
+  "id": "50b478c03304d910"
+ },
+ {
+  "label": "Differdange · Vesquenhaff",
+  "id": "a4bddfd384a727ce"
+ },
+ {
+  "label": "Lasauvage · Balcon",
+  "id": "34916d6d85758866"
+ },
+ {
+  "label": "Lasauvage · Place de Saintignon",
+  "id": "b06bb458cc64dbb6"
+ },
+ {
+  "label": "Lasauvage · Rue Principale",
+  "id": "7458bd175e8b1267"
+ },
+ {
+  "label": "Lasauvage · Rue de Differdange",
+  "id": "b3db25ea97e1eb6e"
+ },
+ {
+  "label": "Lasauvage · Rue de Rodange",
+  "id": "f82b5a84b2252004"
+ },
+ {
+  "label": "Lasauvage · Rue de la Crosnière",
+  "id": "95ed517920295cc7"
+ },
+ {
+  "label": "Lasauvage · Rue des Mineurs",
+  "id": "f8a9ec19f7ac3b85"
+ },
+ {
+  "label": "Lasauvage · Rue des Passeurs",
+  "id": "41ef193c3571e005"
+ },
+ {
+  "label": "Niederkorn · Avenue de la Liberté",
+  "id": "3c8374b1eb3d9f17"
+ },
+ {
+  "label": "Niederkorn · Cité Galerie Hondsbësch",
+  "id": "451537b0f5b30aa2"
+ },
+ {
+  "label": "Niederkorn · Cité Op Lauterbann",
+  "id": "712a6c44557596e1"
+ },
+ {
+  "label": "Niederkorn · Montée du Haut-Wangert",
+  "id": "b04540993cf31dfe"
+ },
+ {
+  "label": "Niederkorn · Route de Bascharage",
+  "id": "0deb1eb1d8fb61cb"
+ },
+ {
+  "label": "Niederkorn · Route de Pétange",
+  "id": "051dfdd0a379caea"
+ },
+ {
+  "label": "Niederkorn · Rue Aeppelboesch",
+  "id": "2bd795d6207a3d3b"
+ },
+ {
+  "label": "Niederkorn · Rue Anne Beffort",
+  "id": "165f732b57f7a5f7"
+ },
+ {
+  "label": "Niederkorn · Rue Dr Emile Pauly",
+  "id": "f3056214d32210a4"
+ },
+ {
+  "label": "Niederkorn · Rue Franz Erpelding",
+  "id": "1efc4dd296af55cb"
+ },
+ {
+  "label": "Niederkorn · Rue Françoise Groben",
+  "id": "616c81c738988613"
+ },
+ {
+  "label": "Niederkorn · Rue Hahneboesch",
+  "id": "022afc676238288d"
+ },
+ {
+  "label": "Niederkorn · Rue J.-B. Scharlé",
+  "id": "532166d854e81512"
+ },
+ {
+  "label": "Niederkorn · Rue Johny Lahure",
+  "id": "8a7f963e6f380ead"
+ },
+ {
+  "label": "Niederkorn · Rue Jos Lommel",
+  "id": "07be328a9b040025"
+ },
+ {
+  "label": "Niederkorn · Rue Kelvert",
+  "id": "e6595dc3d2dfc1a2"
+ },
+ {
+  "label": "Niederkorn · Rue Lisa Berg",
+  "id": "e4b2f90e4daa347c"
+ },
+ {
+  "label": "Niederkorn · Rue Mathendahl",
+  "id": "60febebca51ff9de"
+ },
+ {
+  "label": "Niederkorn · Rue Paul Eyschen",
+  "id": "a5855010760f686d"
+ },
+ {
+  "label": "Niederkorn · Rue Pierre Gansen",
+  "id": "923a6fcf068185cf"
+ },
+ {
+  "label": "Niederkorn · Rue Prinzenberg",
+  "id": "4b917e57ae609c5a"
+ },
+ {
+  "label": "Niederkorn · Rue Sophia de Mello Breyner Andresen",
+  "id": "da3603e857a976af"
+ },
+ {
+  "label": "Niederkorn · Rue St. Antoine",
+  "id": "a8c4b05de7dbf81c"
+ },
+ {
+  "label": "Niederkorn · Rue St. Paul",
+  "id": "7e222e2c896cdfab"
+ },
+ {
+  "label": "Niederkorn · Rue St. Pierre",
+  "id": "bba18131865a144d"
+ },
+ {
+  "label": "Niederkorn · Rue Ste. Barbe",
+  "id": "d30e7b19d0428ef0"
+ },
+ {
+  "label": "Niederkorn · Rue Titelberg",
+  "id": "9cddf8071a922e4a"
+ },
+ {
+  "label": "Niederkorn · Rue Winterthur",
+  "id": "a4446116116407ae"
+ },
+ {
+  "label": "Niederkorn · Rue de Longwy",
+  "id": "95f7c1b0a3f437f6"
+ },
+ {
+  "label": "Niederkorn · Rue de Sanem",
+  "id": "55433df3859d67c1"
+ },
+ {
+  "label": "Niederkorn · Rue de l'Acier",
+  "id": "889b2d26e8b3ac31"
+ },
+ {
+  "label": "Niederkorn · Rue de l'Atelier",
+  "id": "afa5e27f635f7d45"
+ },
+ {
+  "label": "Niederkorn · Rue de l'Eglise",
+  "id": "67a34f271d4219fa"
+ },
+ {
+  "label": "Niederkorn · Rue de la Fontaine",
+  "id": "6548a61c118544f4"
+ },
+ {
+  "label": "Niederkorn · Rue des Artisans",
+  "id": "700c062e3d185506"
+ },
+ {
+  "label": "Niederkorn · Rue des Celtes",
+  "id": "48e904c57b8ce005"
+ },
+ {
+  "label": "Niederkorn · Rue des Cerisiers",
+  "id": "86d80cab7c35b64f"
+ },
+ {
+  "label": "Niederkorn · Rue des Ecoles",
+  "id": "e3aa1ef3223ed5ad"
+ },
+ {
+  "label": "Niederkorn · Rue des Fleurs",
+  "id": "be7cf3c8cbdd7d59"
+ },
+ {
+  "label": "Niederkorn · Rue des Ligures",
+  "id": "213bbd6aa8fdd7f0"
+ },
+ {
+  "label": "Niederkorn · Rue des Poiriers",
+  "id": "9755fbca5a79a9d4"
+ },
+ {
+  "label": "Niederkorn · Rue des Pommiers",
+  "id": "f99283bf11815cc9"
+ },
+ {
+  "label": "Niederkorn · Rue des Pruniers",
+  "id": "4d276c980d222656"
+ },
+ {
+  "label": "Niederkorn · Rue des Romains",
+  "id": "fd183dbed9fa92d5"
+ },
+ {
+  "label": "Niederkorn · Rue des Rosiers",
+  "id": "afbbf75b765bd189"
+ },
+ {
+  "label": "Niederkorn · Rue des Trévires",
+  "id": "e760b0844c55c8d7"
+ },
+ {
+  "label": "Niederkorn · Rue du Castel",
+  "id": "71d99e7218c797db"
+ },
+ {
+  "label": "Niederkorn · Rue du Cimetière",
+  "id": "2816461c7a625d0d"
+ },
+ {
+  "label": "Niederkorn · Rue du Kirchberg",
+  "id": "7342394f1ff65a4b"
+ },
+ {
+  "label": "Niederkorn · Rue du Rail",
+  "id": "32d11392e85bb77c"
+ },
+ {
+  "label": "Niederkorn · Rue du Verger",
+  "id": "ed0c46c78ee88354"
+ },
+ {
+  "label": "Niederkorn · Z.A. Gadderscheier",
+  "id": "f3436f2d21bb06d0"
+ },
+ {
+  "label": "Niederkorn · Z.A.C. Hahneboesch II",
+  "id": "b7ec28450558af24"
+ },
+ {
+  "label": "Niederkorn · Z.I. Hahneboesch",
+  "id": "a1fafe9dc06b826b"
+ },
+ {
+  "label": "Oberkorn · Am Kazebësch",
+  "id": "6b25ebf6803ce50c"
+ },
+ {
+  "label": "Oberkorn · Avenue Charlotte",
+  "id": "cf7c6d8846840fe6"
+ },
+ {
+  "label": "Oberkorn · Avenue d'Oberkorn",
+  "id": "ce1112a2f4bdc5e9"
+ },
+ {
+  "label": "Oberkorn · Avenue du Parc des Sports",
+  "id": "f23583947c20dbf2"
+ },
+ {
+  "label": "Oberkorn · Place Prince Jean",
+  "id": "f31ef294aedfdba0"
+ },
+ {
+  "label": "Oberkorn · Pont Noir",
+  "id": "35a6fceff35cb937"
+ },
+ {
+  "label": "Oberkorn · Route de Belvaux",
+  "id": "17ceed7e83c429fa"
+ },
+ {
+  "label": "Oberkorn · Rue Boettelchen",
+  "id": "ed0bdd1cc3a34675"
+ },
+ {
+  "label": "Oberkorn · Rue Camille Gira",
+  "id": "a73d88efa8e8a4f4"
+ },
+ {
+  "label": "Oberkorn · Rue Charles Schambourg",
+  "id": "8be348211683307e"
+ },
+ {
+  "label": "Oberkorn · Rue Dalscheidt",
+  "id": "75fb13376e2c810d"
+ },
+ {
+  "label": "Oberkorn · Rue Dicks-Lentz",
+  "id": "8060599d964b64e0"
+ },
+ {
+  "label": "Oberkorn · Rue Dr Welter",
+  "id": "7756882c5388f779"
+ },
+ {
+  "label": "Oberkorn · Rue Duchscher",
+  "id": "e4752a185a3d2363"
+ },
+ {
+  "label": "Oberkorn · Rue Jean Gallion",
+  "id": "1c42a09be1492c59"
+ },
+ {
+  "label": "Oberkorn · Rue Jeannot Kremer",
+  "id": "665889cb9801f4c7"
+ },
+ {
+  "label": "Oberkorn · Rue Laboulle",
+  "id": "f4be500f7643d858"
+ },
+ {
+  "label": "Oberkorn · Rue Louise Welter",
+  "id": "9c73937566452d40"
+ },
+ {
+  "label": "Oberkorn · Rue Marie Speyer",
+  "id": "fcccdd649c9e7970"
+ },
+ {
+  "label": "Oberkorn · Rue Michel Mosinger",
+  "id": "7d85a1ef777e794d"
+ },
+ {
+  "label": "Oberkorn · Rue Oschterbour",
+  "id": "9c7d38a801a424d6"
+ },
+ {
+  "label": "Oberkorn · Rue Pierre Martin",
+  "id": "d466725f225d3441"
+ },
+ {
+  "label": "Oberkorn · Rue Pierre Meintz",
+  "id": "4b50fe6536715bcb"
+ },
+ {
+  "label": "Oberkorn · Rue Prince Henri",
+  "id": "5ee56ba095188bf6"
+ },
+ {
+  "label": "Oberkorn · Rue Prommenschenkel",
+  "id": "7a65ae7b4fcd9f36"
+ },
+ {
+  "label": "Oberkorn · Rue Rattem",
+  "id": "2a6822f04ce0998f"
+ },
+ {
+  "label": "Oberkorn · Rue Ronnwisen",
+  "id": "b787f0efa54c4ebe"
+ },
+ {
+  "label": "Oberkorn · Rue St. Etienne",
+  "id": "38d7f19cc2549ec7"
+ },
+ {
+  "label": "Oberkorn · Rue Woiwer",
+  "id": "9e15f804953a74c4"
+ },
+ {
+  "label": "Oberkorn · Rue de l'Eau",
+  "id": "f57692b116abb75f"
+ },
+ {
+  "label": "Oberkorn · Rue de l'Industrie",
+  "id": "e663476e9b1e7482"
+ },
+ {
+  "label": "Oberkorn · Rue de la Gare",
+  "id": "932d661d5c339a5b"
+ },
+ {
+  "label": "Oberkorn · Rue de la Métallurgie",
+  "id": "7f777ef18c6744b9"
+ },
+ {
+  "label": "Oberkorn · Rue de la Sidérurgie",
+  "id": "99fc4357ee9716bf"
+ },
+ {
+  "label": "Oberkorn · Rue des Champs",
+  "id": "bf79321dbad38b7b"
+ },
+ {
+  "label": "Oberkorn · Rue des Fours",
+  "id": "9a1e233ea8522d01"
+ },
+ {
+  "label": "Oberkorn · Rue des Mines",
+  "id": "55cb7b8125524781"
+ },
+ {
+  "label": "Oberkorn · Rue du Funiculaire",
+  "id": "852001e49ad803da"
+ },
+ {
+  "label": "Oberkorn · Rue du Travail",
+  "id": "59181f7cfcb22fd7"
+ },
+ {
+  "label": "Oberkorn · Um Biergwee",
+  "id": "1e581caec0a987e7"
+ }
+]

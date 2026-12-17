@@ -1,0 +1,714 @@
+<city id="dudelange" name="Düdelingen (Dudelange)" selection="street" years="2026 2027" putOutFromPreviousDay="17:00">
+  <street name="Rue de l’Abattoir" route="mo" />
+  <street name="Rue de l’Acier" route="mi" />
+  <street name="Rue G.D. Adolphe" route="mi" />
+  <street name="Rue Angeldall" route="mo" />
+  <street name="Rue Emely Arnoldy-Loos" route="mo" />
+  <street name="Rue des Aubépines" route="do" />
+  <street name="Rue Baltzing" route="mo" />
+  <street name="Rue Bannent" route="mi" />
+  <street name="Rue Gaston Barbanson" route="di" />
+  <street name="Rue Ste Barbe" route="do" />
+  <street name="Rue Jean-Pierre Bausch" route="fr" />
+  <street name="Rue Belair" route="fr" />
+  <street name="Rue Alphonse Benoit" route="fr" />
+  <street name="Rue Jean Berchem" route="di" />
+  <street name="Rue Marie Berg-Clausse" route="fr" />
+  <street name="Rue du Berger" route="di" />
+  <street name="Rue Dr. Orphée Bernard" route="mo" />
+  <street name="Rue Comte de Bertier" route="di" />
+  <street name="Rue Henri Bessemer" route="di" />
+  <street name="Route de Bettembourg" route="di" />
+  <street name="Rue Nic. Biever" route="fr" />
+  <street name="Place Cécile Biever-Wagner" route="fr" />
+  <street name="Rue Marthe Bigelbach-Fohrmann" route="fr" />
+  <street name="Rue des Bleuets" route="mo" />
+  <street name="Rue des Bobineurs" route="mo" />
+  <street name="Rue Nic. Bodry" route="mo" />
+  <street name="Rue Ry Boissaux" route="fr" />
+  <street name="Rue Boitenberg" route="fr" />
+  <street name="Route de Boudersberg" route="mo" />
+  <street name="A Boujel" route="mo" />
+  <street name="Rue des Bouleaux" route="mo" />
+  <street name="Rue Triny Bourkel" route="di" />
+  <street name="Rue de la Brasserie" route="di" />
+  <street name="Route de Burange" route="di" />
+  <street name="Rue Ceca" route="di" />
+  <street name="Rue du Centenaire" route="mi" />
+  <street name="Rue des Champs" route="mo" />
+  <street name="Rue de la Chapelle" route="mo" />
+  <street name="Avenue G.D. Charlotte" route="mi" />
+  <street name="Rue du Château-Fort" route="mo" />
+  <street name="Rue des Chaudronniers" route="mo" />
+  <street name="Rue du Chemin de Fer" route="mi" />
+  <street name="Rue Hubert Clement" route="fr" />
+  <street name="Rue des Cocquelicots" route="mo" />
+  <street name="Rue du Commerce" route="mi" />
+  <street name="Rue Eugène Conrad" route="di" />
+  <street name="Rue Nic Conrady" route="fr" />
+  <street name="Rue Albert Cremmer" route="do" />
+  <street name="Rue Mathias Cungs" route="fr" />
+  <street name="Rue Curie" route="mo" />
+  <street name="Rue Dicks" route="do" />
+  <street name="Rue Ditzenheck" route="mo" />
+  <street name="Am Duerf" route="mi" />
+  <street name="Rue Henri Dunant" route="mo" />
+  <street name="Rue Pierre Dupong" route="di" />
+  <street name="Rue de l’Eau" route="mi" />
+  <street name="Rue des Ecoles" route="mi" />
+  <street name="Rue Edison" route="fr" />
+  <street name="Rue de l’Eglise" route="fr" />
+  <street name="Rue Jean Eiffes" route="mo" />
+  <street name="Rue de l’Etang" route="mi" />
+  <street name="Rue Alexandre Fleming" route="di" />
+  <street name="Rue des Fleurs" route="fr" />
+  <street name="Rue Raoul Follereau" route="mo" />
+  <street name="Rue des Fondeurs" route="mo" />
+  <street name="Rue de la Fontaine" route="do" />
+  <street name="Rue de la Forêt" route="fr" />
+  <street name="Rue des Forgerons" route="mo" />
+  <street name="An der Foxenhiel" route="fr" />
+  <street name="Rue Jean Friedrich" route="do" />
+  <street name="Rue Gaffelt" route="do" />
+  <street name="Rue Gare-Usines" route="do" />
+  <street name="Rue des Gaulois" route="mo" />
+  <street name="Rue des Genêts" route="fr" />
+  <street name="Rue André Gide" route="fr" />
+  <street name="Rue Michel Gindt" route="do" />
+  <street name="Um Ginzebierg" route="mi" />
+  <street name="Rue Goethe" route="fr" />
+  <street name="Place Gymnich" route="mo" />
+  <street name="Rue Marion Hammang" route="di" />
+  <street name="Am Hanzendahl" route="fr" />
+  <street name="Rue René Hartmann" route="di" />
+  <street name="An Hauwenpaerchen" route="di" />
+  <street name="Rue Marie Heffenisch-Carmes" route="fr" />
+  <street name="Route de Hellange" route="mo" />
+  <street name="An Hinnefen" route="fr" />
+  <street name="Rue Anne Holtz" route="di" />
+  <street name="Rue de l’Hôpital" route="mi" />
+  <street name="Place de l’Hôtel de Ville" route="mi" />
+  <street name="Rue de l’Indépendance" route="fr" />
+  <street name="Rue Jean Jaurès" route="mi" />
+  <street name="Route de Kayl" route="do" />
+  <street name="Rue Aloyse Kayser" route="do" />
+  <street name="Rue J.F. Kennedy" route="di" />
+  <street name="Um Kraizbierg" route="fr" />
+  <street name="Rue Pierre Krier" route="di" />
+  <street name="Rue des Lamineurs" route="mo" />
+  <street name="Rue Dominique Lang" route="fr" />
+  <street name="Rue Large" route="mo" />
+  <street name="Rue de Lauenburg" route="mo" />
+  <street name="Rue Lebork" route="mo" />
+  <street name="Rue Abbé Lemire" route="mo" />
+  <street name="Op Lenkeschlei" route="fr" />
+  <street name="Rue Lentz" route="fr" />
+  <street name="Rue de la Libération" route="mi" />
+  <street name="Rue Auguste Liesch" route="mi" />
+  <street name="Rue Emile Ludwig" route="di" />
+  <street name="Rue Lumière" route="di" />
+  <street name="Route de Luxembourg" route="di" />
+  <street name="Rue de Manom" route="mo" />
+  <street name="Rue des Marguerites" route="mo" />
+  <street name="Rue St. Martin" route="mi" />
+  <street name="Rue Karl Marx" route="mi" />
+  <street name="Rue Mme Mayrisch de St Hubert" route="fr" />
+  <street name="Rue Emile Mayrisch" route="di" />
+  <street name="Rue Laurent Menager" route="fr" />
+  <street name="Rue Norbert Metz" route="di" />
+  <street name="Cité Aloyse Meyer" route="fr" />
+  <street name="Rue des Minières" route="do" />
+  <street name="Rue des Modeleurs" route="mo" />
+  <street name="Rue du Mont St. Jean" route="mo" />
+  <street name="Rue des Mouleurs" route="mo" />
+  <street name="Rue des Muguets" route="mo" />
+  <street name="Rue Jean Mylius" route="mo" />
+  <street name="Route de Noertzange" route="mo" />
+  <street name="Rue du Nord" route="mo" />
+  <street name="Rue Stade Jos. Nosbaum" route="fr" />
+  <street name="Op der Nuddelsfabrik" route="di" />
+  <street name="Rue Jean Origer" route="fr" />
+  <street name="Rue de la Paix" route="fr" />
+  <street name="Rue du Parc" route="di" />
+  <street name="Rue Pasteur" route="mo" />
+  <street name="Rue des Poseurs" route="mo" />
+  <street name="Rue des Prés" route="mo" />
+  <street name="Rue des Prunelles" route="do" />
+  <street name="Rue Michel Rasquin" route="fr" />
+  <street name="Rue Louis Rech" route="mo" />
+  <street name="Rue Jacques Reifenberg" route="mo" />
+  <street name="Rue Reiteschkopp" route="do" />
+  <street name="Rue Ribeschpont" route="mo" />
+  <street name="Rue de la Rivière" route="mi" />
+  <street name="Rue Michel Rodange" route="fr" />
+  <street name="Rue des Romains" route="mo" />
+  <street name="Ruckeschgässel" route="mi" />
+  <street name="Rue des Saules" route="mo" />
+  <street name="Rue Schiller" route="fr" />
+  <street name="Rue Marcel Schmit" route="di" />
+  <street name="Rue Schortgen" route="do" />
+  <street name="Rue Fany Schumacher" route="di" />
+  <street name="Rue Robert Schuman" route="mo" />
+  <street name="Rue am Schwarze Wée" route="mi" />
+  <street name="Rue Dr. Albert Schweitzer" route="mo" />
+  <street name="Rue Jean Simon" route="di" />
+  <street name="An der Soibelkaul" route="mo" />
+  <street name="Rue Milly Steinmetz-Ludwig" route="fr" />
+  <street name="Rue Tattenberg" route="do" />
+  <street name="Rue Victor Tesch" route="di" />
+  <street name="Rue Pierre Theis" route="di" />
+  <street name="Rue Révérend Père Jacques Thiel" route="mo" />
+  <street name="Rue Théodore Thiel" route="mo" />
+  <street name="Route de Thionville" route="mi" />
+  <street name="Rue Sidney Thomas" route="di" />
+  <street name="Rue de la Tour" route="do" />
+  <street name="Rue des Traçeurs" route="mo" />
+  <street name="Um Tunnel" route="fr" />
+  <street name="Rue de la Vallée" route="do" />
+  <street name="Place Thierry Van Werveke" route="mi" />
+  <street name="Rue Verte" route="di" />
+  <street name="Rue Andrée Vienot-Mayrisch" route="fr" />
+  <street name="Rue des Violettes" route="mo" />
+  <street name="Route de Volmerange" route="mi" />
+  <street name="Rue Batty Weber" route="do" />
+  <street name="Am Weierchen" route="mo" />
+  <street name="Rue Léon Weirich" route="fr" />
+  <street name="Rue Dr. Welter" route="di" />
+  <street name="Rue Lucien Wercollier" route="fr" />
+  <street name="Rue Jean-Baptiste Wolff" route="mo" />
+  <street name="Rue Jean Wolter" route="mi" />
+  <street name="Rue Antoine Zinnen" route="fr" />
+  <street name="Route de Zoufftgen" route="fr" />
+  <route id="do" label="Donnerstag" file="esp/dudelange-do.xml">
+    <pickup date="2026-01-03" types="rest papier" movedFrom="2026-01-01" />
+    <pickup date="2026-01-08" types="rest bio valorlux" />
+    <pickup date="2026-01-15" types="rest glas" />
+    <pickup date="2026-01-22" types="rest bio valorlux" />
+    <pickup date="2026-01-29" types="rest papier" />
+    <pickup date="2026-02-05" types="rest bio valorlux" />
+    <pickup date="2026-02-12" types="rest glas" />
+    <pickup date="2026-02-19" types="rest bio valorlux" />
+    <pickup date="2026-02-26" types="rest bio papier" />
+    <pickup date="2026-03-05" types="rest bio valorlux" />
+    <pickup date="2026-03-12" types="rest bio glas" />
+    <pickup date="2026-03-19" types="rest bio valorlux" />
+    <pickup date="2026-03-26" types="rest bio papier" />
+    <pickup date="2026-04-02" types="rest bio valorlux" />
+    <pickup date="2026-04-09" types="rest bio glas" />
+    <pickup date="2026-04-16" types="rest bio valorlux" />
+    <pickup date="2026-04-23" types="rest bio papier" />
+    <pickup date="2026-04-30" types="rest bio valorlux" />
+    <pickup date="2026-05-07" types="rest bio glas" />
+    <pickup date="2026-05-16" types="rest bio valorlux" movedFrom="2026-05-14" />
+    <pickup date="2026-05-21" types="rest bio papier" />
+    <pickup date="2026-05-28" types="rest bio valorlux" />
+    <pickup date="2026-06-04" types="rest bio glas" />
+    <pickup date="2026-06-11" types="rest bio valorlux" />
+    <pickup date="2026-06-18" types="rest bio papier" />
+    <pickup date="2026-06-25" types="rest bio valorlux" />
+    <pickup date="2026-07-02" types="rest bio glas" />
+    <pickup date="2026-07-09" types="rest bio valorlux" />
+    <pickup date="2026-07-16" types="rest bio papier" />
+    <pickup date="2026-07-23" types="rest bio valorlux" />
+    <pickup date="2026-07-30" types="rest bio glas" />
+    <pickup date="2026-08-06" types="rest bio valorlux" />
+    <pickup date="2026-08-13" types="rest bio papier" />
+    <pickup date="2026-08-20" types="rest bio valorlux" />
+    <pickup date="2026-08-27" types="rest bio glas" />
+    <pickup date="2026-09-03" types="rest bio valorlux" />
+    <pickup date="2026-09-10" types="rest bio papier" />
+    <pickup date="2026-09-17" types="rest bio valorlux" />
+    <pickup date="2026-09-24" types="rest bio glas" />
+    <pickup date="2026-10-01" types="rest bio valorlux" />
+    <pickup date="2026-10-08" types="rest bio papier" />
+    <pickup date="2026-10-15" types="rest bio valorlux" />
+    <pickup date="2026-10-22" types="rest bio glas" />
+    <pickup date="2026-10-29" types="rest bio valorlux" />
+    <pickup date="2026-11-05" types="rest bio papier" />
+    <pickup date="2026-11-12" types="rest bio valorlux" />
+    <pickup date="2026-11-19" types="rest glas" />
+    <pickup date="2026-11-26" types="rest bio valorlux" />
+    <pickup date="2026-12-03" types="rest papier" />
+    <pickup date="2026-12-10" types="rest bio valorlux" />
+    <pickup date="2026-12-17" types="rest glas" />
+    <pickup date="2026-12-24" types="rest bio valorlux" />
+    <pickup date="2026-12-31" types="rest papier" />
+    <pickup date="2027-01-07" types="rest bio valorlux" />
+    <pickup date="2027-01-14" types="rest glas" />
+    <pickup date="2027-01-21" types="rest bio valorlux" />
+    <pickup date="2027-01-28" types="rest papier" />
+    <pickup date="2027-02-04" types="rest bio valorlux" />
+    <pickup date="2027-02-11" types="rest glas" />
+    <pickup date="2027-02-18" types="rest bio valorlux" />
+    <pickup date="2027-02-25" types="rest bio papier" />
+    <pickup date="2027-03-04" types="rest bio valorlux" />
+    <pickup date="2027-03-11" types="rest bio glas" />
+    <pickup date="2027-03-18" types="rest bio valorlux" />
+    <pickup date="2027-03-25" types="rest bio papier" />
+    <pickup date="2027-04-01" types="rest bio valorlux" />
+    <pickup date="2027-04-08" types="rest bio glas" />
+    <pickup date="2027-04-15" types="rest bio valorlux" />
+    <pickup date="2027-04-22" types="rest bio papier" />
+    <pickup date="2027-04-29" types="rest bio valorlux" />
+    <pickup date="2027-05-08" types="rest bio glas" movedFrom="2027-05-06" />
+    <pickup date="2027-05-13" types="rest bio valorlux" />
+    <pickup date="2027-05-20" types="rest bio papier" />
+    <pickup date="2027-05-27" types="rest bio valorlux" />
+    <pickup date="2027-06-03" types="rest bio glas" />
+    <pickup date="2027-06-10" types="rest bio valorlux" />
+    <pickup date="2027-06-17" types="rest bio papier" />
+    <pickup date="2027-06-24" types="rest bio valorlux" />
+    <pickup date="2027-07-01" types="rest bio glas" />
+    <pickup date="2027-07-08" types="rest bio valorlux" />
+    <pickup date="2027-07-15" types="rest bio papier" />
+    <pickup date="2027-07-22" types="rest bio valorlux" />
+    <pickup date="2027-07-29" types="rest bio glas" />
+    <pickup date="2027-08-05" types="rest bio valorlux" />
+    <pickup date="2027-08-12" types="rest bio papier" />
+    <pickup date="2027-08-19" types="rest bio valorlux" />
+    <pickup date="2027-08-26" types="rest bio glas" />
+    <pickup date="2027-09-02" types="rest bio valorlux" />
+    <pickup date="2027-09-09" types="rest bio papier" />
+    <pickup date="2027-09-16" types="rest bio valorlux" />
+    <pickup date="2027-09-23" types="rest bio glas" />
+    <pickup date="2027-09-30" types="rest bio valorlux" />
+    <pickup date="2027-10-07" types="rest bio papier" />
+    <pickup date="2027-10-14" types="rest bio valorlux" />
+    <pickup date="2027-10-21" types="rest bio glas" />
+    <pickup date="2027-10-28" types="rest bio valorlux" />
+    <pickup date="2027-11-04" types="rest bio papier" />
+    <pickup date="2027-11-11" types="rest bio valorlux" />
+    <pickup date="2027-11-18" types="rest glas" />
+    <pickup date="2027-11-25" types="rest bio valorlux" />
+    <pickup date="2027-12-02" types="rest papier" />
+    <pickup date="2027-12-09" types="rest bio valorlux" />
+    <pickup date="2027-12-16" types="rest glas" />
+    <pickup date="2027-12-23" types="rest bio valorlux" />
+    <pickup date="2027-12-30" types="rest papier" />
+  </route>
+  <route id="fr" label="Freitag" file="esp/dudelange-fr.xml">
+    <pickup date="2026-01-02" types="rest papier" />
+    <pickup date="2026-01-09" types="rest bio valorlux" />
+    <pickup date="2026-01-16" types="rest glas" />
+    <pickup date="2026-01-23" types="rest bio valorlux" />
+    <pickup date="2026-01-30" types="rest papier" />
+    <pickup date="2026-02-06" types="rest bio valorlux" />
+    <pickup date="2026-02-13" types="rest glas" />
+    <pickup date="2026-02-20" types="rest bio valorlux" />
+    <pickup date="2026-02-27" types="rest bio papier" />
+    <pickup date="2026-03-06" types="rest bio valorlux" />
+    <pickup date="2026-03-13" types="rest bio glas" />
+    <pickup date="2026-03-20" types="rest bio valorlux" />
+    <pickup date="2026-03-27" types="rest bio papier" />
+    <pickup date="2026-04-03" types="rest bio valorlux" />
+    <pickup date="2026-04-10" types="rest bio glas" />
+    <pickup date="2026-04-17" types="rest bio valorlux" />
+    <pickup date="2026-04-24" types="rest bio papier" />
+    <pickup date="2026-05-02" types="rest bio valorlux" movedFrom="2026-05-01" />
+    <pickup date="2026-05-08" types="rest bio glas" />
+    <pickup date="2026-05-15" types="rest bio valorlux" />
+    <pickup date="2026-05-22" types="rest bio papier" />
+    <pickup date="2026-05-29" types="rest bio valorlux" />
+    <pickup date="2026-06-05" types="rest bio glas" />
+    <pickup date="2026-06-12" types="rest bio valorlux" />
+    <pickup date="2026-06-19" types="rest bio papier" />
+    <pickup date="2026-06-26" types="rest bio valorlux" />
+    <pickup date="2026-07-03" types="rest bio glas" />
+    <pickup date="2026-07-10" types="rest bio valorlux" />
+    <pickup date="2026-07-17" types="rest bio papier" />
+    <pickup date="2026-07-24" types="rest bio valorlux" />
+    <pickup date="2026-07-31" types="rest bio glas" />
+    <pickup date="2026-08-07" types="rest bio valorlux" />
+    <pickup date="2026-08-14" types="rest bio papier" />
+    <pickup date="2026-08-21" types="rest bio valorlux" />
+    <pickup date="2026-08-28" types="rest bio glas" />
+    <pickup date="2026-09-04" types="rest bio valorlux" />
+    <pickup date="2026-09-11" types="rest bio papier" />
+    <pickup date="2026-09-18" types="rest bio valorlux" />
+    <pickup date="2026-09-25" types="rest bio glas" />
+    <pickup date="2026-10-02" types="rest bio valorlux" />
+    <pickup date="2026-10-09" types="rest bio papier" />
+    <pickup date="2026-10-16" types="rest bio valorlux" />
+    <pickup date="2026-10-23" types="rest bio glas" />
+    <pickup date="2026-10-30" types="rest bio valorlux" />
+    <pickup date="2026-11-06" types="rest bio papier" />
+    <pickup date="2026-11-13" types="rest bio valorlux" />
+    <pickup date="2026-11-20" types="rest glas" />
+    <pickup date="2026-11-27" types="rest bio valorlux" />
+    <pickup date="2026-12-04" types="rest papier" />
+    <pickup date="2026-12-11" types="rest bio valorlux" />
+    <pickup date="2026-12-18" types="rest glas" />
+    <pickup date="2026-12-27" types="rest bio valorlux" movedFrom="2026-12-25" />
+    <pickup date="2027-01-02" types="rest papier" movedFrom="2027-01-01" />
+    <pickup date="2027-01-08" types="rest bio valorlux" />
+    <pickup date="2027-01-15" types="rest glas" />
+    <pickup date="2027-01-22" types="rest bio valorlux" />
+    <pickup date="2027-01-29" types="rest papier" />
+    <pickup date="2027-02-05" types="rest bio valorlux" />
+    <pickup date="2027-02-12" types="rest glas" />
+    <pickup date="2027-02-19" types="rest bio valorlux" />
+    <pickup date="2027-02-26" types="rest bio papier" />
+    <pickup date="2027-03-05" types="rest bio valorlux" />
+    <pickup date="2027-03-12" types="rest bio glas" />
+    <pickup date="2027-03-19" types="rest bio valorlux" />
+    <pickup date="2027-03-26" types="rest bio papier" />
+    <pickup date="2027-04-02" types="rest bio valorlux" />
+    <pickup date="2027-04-09" types="rest bio glas" />
+    <pickup date="2027-04-16" types="rest bio valorlux" />
+    <pickup date="2027-04-23" types="rest bio papier" />
+    <pickup date="2027-04-30" types="rest bio valorlux" />
+    <pickup date="2027-05-07" types="rest bio glas" />
+    <pickup date="2027-05-14" types="rest bio valorlux" />
+    <pickup date="2027-05-21" types="rest bio papier" />
+    <pickup date="2027-05-28" types="rest bio valorlux" />
+    <pickup date="2027-06-04" types="rest bio glas" />
+    <pickup date="2027-06-11" types="rest bio valorlux" />
+    <pickup date="2027-06-18" types="rest bio papier" />
+    <pickup date="2027-06-25" types="rest bio valorlux" />
+    <pickup date="2027-07-02" types="rest bio glas" />
+    <pickup date="2027-07-09" types="rest bio valorlux" />
+    <pickup date="2027-07-16" types="rest bio papier" />
+    <pickup date="2027-07-23" types="rest bio valorlux" />
+    <pickup date="2027-07-30" types="rest bio glas" />
+    <pickup date="2027-08-06" types="rest bio valorlux" />
+    <pickup date="2027-08-13" types="rest bio papier" />
+    <pickup date="2027-08-20" types="rest bio valorlux" />
+    <pickup date="2027-08-27" types="rest bio glas" />
+    <pickup date="2027-09-03" types="rest bio valorlux" />
+    <pickup date="2027-09-10" types="rest bio papier" />
+    <pickup date="2027-09-17" types="rest bio valorlux" />
+    <pickup date="2027-09-24" types="rest bio glas" />
+    <pickup date="2027-10-01" types="rest bio valorlux" />
+    <pickup date="2027-10-08" types="rest bio papier" />
+    <pickup date="2027-10-15" types="rest bio valorlux" />
+    <pickup date="2027-10-22" types="rest bio glas" />
+    <pickup date="2027-10-29" types="rest bio valorlux" />
+    <pickup date="2027-11-05" types="rest bio papier" />
+    <pickup date="2027-11-12" types="rest bio valorlux" />
+    <pickup date="2027-11-19" types="rest glas" />
+    <pickup date="2027-11-26" types="rest bio valorlux" />
+    <pickup date="2027-12-03" types="rest papier" />
+    <pickup date="2027-12-10" types="rest bio valorlux" />
+    <pickup date="2027-12-17" types="rest glas" />
+    <pickup date="2027-12-24" types="rest bio valorlux" />
+    <pickup date="2027-12-31" types="rest papier" />
+  </route>
+  <route id="mo" label="Montag" file="esp/dudelange-mo.xml">
+    <pickup date="2026-01-05" types="rest bio valorlux" />
+    <pickup date="2026-01-12" types="rest glas" />
+    <pickup date="2026-01-19" types="rest bio valorlux" />
+    <pickup date="2026-01-26" types="rest papier" />
+    <pickup date="2026-02-02" types="rest bio valorlux" />
+    <pickup date="2026-02-09" types="rest glas" />
+    <pickup date="2026-02-16" types="rest bio valorlux" />
+    <pickup date="2026-02-23" types="rest bio papier" />
+    <pickup date="2026-03-02" types="rest bio valorlux" />
+    <pickup date="2026-03-09" types="rest bio glas" />
+    <pickup date="2026-03-16" types="rest bio valorlux" />
+    <pickup date="2026-03-23" types="rest bio papier" />
+    <pickup date="2026-03-30" types="rest bio valorlux" />
+    <pickup date="2026-04-04" types="rest bio glas" movedFrom="2026-04-06" />
+    <pickup date="2026-04-13" types="rest bio valorlux" />
+    <pickup date="2026-04-20" types="rest bio papier" />
+    <pickup date="2026-04-27" types="rest bio valorlux" />
+    <pickup date="2026-05-04" types="rest bio glas" />
+    <pickup date="2026-05-11" types="rest bio valorlux" />
+    <pickup date="2026-05-18" types="rest bio papier" />
+    <pickup date="2026-05-23" types="rest bio valorlux" movedFrom="2026-05-25" />
+    <pickup date="2026-06-01" types="rest bio glas" />
+    <pickup date="2026-06-08" types="rest bio valorlux" />
+    <pickup date="2026-06-15" types="rest bio papier" />
+    <pickup date="2026-06-22" types="rest bio valorlux" />
+    <pickup date="2026-06-29" types="rest bio glas" />
+    <pickup date="2026-07-06" types="rest bio valorlux" />
+    <pickup date="2026-07-13" types="rest bio papier" />
+    <pickup date="2026-07-20" types="rest bio valorlux" />
+    <pickup date="2026-07-27" types="rest bio glas" />
+    <pickup date="2026-08-03" types="rest bio valorlux" />
+    <pickup date="2026-08-10" types="rest bio papier" />
+    <pickup date="2026-08-17" types="rest bio valorlux" />
+    <pickup date="2026-08-24" types="rest bio glas" />
+    <pickup date="2026-08-31" types="rest bio valorlux" />
+    <pickup date="2026-09-07" types="rest bio papier" />
+    <pickup date="2026-09-14" types="rest bio valorlux" />
+    <pickup date="2026-09-21" types="rest bio glas" />
+    <pickup date="2026-09-28" types="rest bio valorlux" />
+    <pickup date="2026-10-05" types="rest bio papier" />
+    <pickup date="2026-10-12" types="rest bio valorlux" />
+    <pickup date="2026-10-19" types="rest bio glas" />
+    <pickup date="2026-10-26" types="rest bio valorlux" />
+    <pickup date="2026-11-02" types="rest bio papier" />
+    <pickup date="2026-11-09" types="rest bio valorlux" />
+    <pickup date="2026-11-16" types="rest glas" />
+    <pickup date="2026-11-23" types="rest bio valorlux" />
+    <pickup date="2026-11-30" types="rest papier" />
+    <pickup date="2026-12-07" types="rest bio valorlux" />
+    <pickup date="2026-12-14" types="rest glas" />
+    <pickup date="2026-12-21" types="rest bio valorlux" />
+    <pickup date="2026-12-28" types="rest papier" />
+    <pickup date="2027-01-04" types="rest bio valorlux" />
+    <pickup date="2027-01-11" types="rest glas" />
+    <pickup date="2027-01-18" types="rest bio valorlux" />
+    <pickup date="2027-01-25" types="rest papier" />
+    <pickup date="2027-02-01" types="rest bio valorlux" />
+    <pickup date="2027-02-08" types="rest glas" />
+    <pickup date="2027-02-15" types="rest bio valorlux" />
+    <pickup date="2027-02-22" types="rest bio papier" />
+    <pickup date="2027-03-01" types="rest bio valorlux" />
+    <pickup date="2027-03-08" types="rest bio glas" />
+    <pickup date="2027-03-15" types="rest bio valorlux" />
+    <pickup date="2027-03-22" types="rest bio papier" />
+    <pickup date="2027-03-27" types="rest bio valorlux" movedFrom="2027-03-29" />
+    <pickup date="2027-04-05" types="rest bio glas" />
+    <pickup date="2027-04-12" types="rest bio valorlux" />
+    <pickup date="2027-04-19" types="rest bio papier" />
+    <pickup date="2027-04-26" types="rest bio valorlux" />
+    <pickup date="2027-05-03" types="rest bio glas" />
+    <pickup date="2027-05-10" types="rest bio valorlux" />
+    <pickup date="2027-05-15" types="rest bio papier" movedFrom="2027-05-17" />
+    <pickup date="2027-05-24" types="rest bio valorlux" />
+    <pickup date="2027-05-31" types="rest bio glas" />
+    <pickup date="2027-06-07" types="rest bio valorlux" />
+    <pickup date="2027-06-14" types="rest bio papier" />
+    <pickup date="2027-06-21" types="rest bio valorlux" />
+    <pickup date="2027-06-28" types="rest bio glas" />
+    <pickup date="2027-07-05" types="rest bio valorlux" />
+    <pickup date="2027-07-12" types="rest bio papier" />
+    <pickup date="2027-07-19" types="rest bio valorlux" />
+    <pickup date="2027-07-26" types="rest bio glas" />
+    <pickup date="2027-08-02" types="rest bio valorlux" />
+    <pickup date="2027-08-09" types="rest bio papier" />
+    <pickup date="2027-08-16" types="rest bio valorlux" />
+    <pickup date="2027-08-23" types="rest bio glas" />
+    <pickup date="2027-08-30" types="rest bio valorlux" />
+    <pickup date="2027-09-06" types="rest bio papier" />
+    <pickup date="2027-09-13" types="rest bio valorlux" />
+    <pickup date="2027-09-20" types="rest bio glas" />
+    <pickup date="2027-09-27" types="rest bio valorlux" />
+    <pickup date="2027-10-04" types="rest bio papier" />
+    <pickup date="2027-10-11" types="rest bio valorlux" />
+    <pickup date="2027-10-18" types="rest bio glas" />
+    <pickup date="2027-10-25" types="rest bio valorlux" />
+    <pickup date="2027-10-30" types="rest bio papier" movedFrom="2027-11-01" />
+    <pickup date="2027-11-08" types="rest bio valorlux" />
+    <pickup date="2027-11-15" types="rest glas" />
+    <pickup date="2027-11-22" types="rest bio valorlux" />
+    <pickup date="2027-11-29" types="rest papier" />
+    <pickup date="2027-12-06" types="rest bio valorlux" />
+    <pickup date="2027-12-13" types="rest glas" />
+    <pickup date="2027-12-20" types="rest bio valorlux" />
+    <pickup date="2027-12-27" types="rest papier" />
+  </route>
+  <route id="di" label="Dienstag" file="esp/dudelange-di.xml">
+    <pickup date="2026-01-06" types="rest bio valorlux" />
+    <pickup date="2026-01-13" types="rest glas" />
+    <pickup date="2026-01-20" types="rest bio valorlux" />
+    <pickup date="2026-01-27" types="rest papier" />
+    <pickup date="2026-02-03" types="rest bio valorlux" />
+    <pickup date="2026-02-10" types="rest glas" />
+    <pickup date="2026-02-17" types="rest bio valorlux" />
+    <pickup date="2026-02-24" types="rest bio papier" />
+    <pickup date="2026-03-03" types="rest bio valorlux" />
+    <pickup date="2026-03-10" types="rest bio glas" />
+    <pickup date="2026-03-17" types="rest bio valorlux" />
+    <pickup date="2026-03-24" types="rest bio papier" />
+    <pickup date="2026-03-31" types="rest bio valorlux" />
+    <pickup date="2026-04-07" types="rest bio glas" />
+    <pickup date="2026-04-14" types="rest bio valorlux" />
+    <pickup date="2026-04-21" types="rest bio papier" />
+    <pickup date="2026-04-28" types="rest bio valorlux" />
+    <pickup date="2026-05-05" types="rest bio glas" />
+    <pickup date="2026-05-12" types="rest bio valorlux" />
+    <pickup date="2026-05-19" types="rest bio papier" />
+    <pickup date="2026-05-26" types="rest bio valorlux" />
+    <pickup date="2026-06-02" types="rest bio glas" />
+    <pickup date="2026-06-09" types="rest bio valorlux" />
+    <pickup date="2026-06-16" types="rest bio papier" />
+    <pickup date="2026-06-20" types="rest bio valorlux" movedFrom="2026-06-23" />
+    <pickup date="2026-06-30" types="rest bio glas" />
+    <pickup date="2026-07-07" types="rest bio valorlux" />
+    <pickup date="2026-07-14" types="rest bio papier" />
+    <pickup date="2026-07-21" types="rest bio valorlux" />
+    <pickup date="2026-07-28" types="rest bio glas" />
+    <pickup date="2026-08-04" types="rest bio valorlux" />
+    <pickup date="2026-08-11" types="rest bio papier" />
+    <pickup date="2026-08-18" types="rest bio valorlux" />
+    <pickup date="2026-08-25" types="rest bio glas" />
+    <pickup date="2026-09-01" types="rest bio valorlux" />
+    <pickup date="2026-09-08" types="rest bio papier" />
+    <pickup date="2026-09-15" types="rest bio valorlux" />
+    <pickup date="2026-09-22" types="rest bio glas" />
+    <pickup date="2026-09-29" types="rest bio valorlux" />
+    <pickup date="2026-10-06" types="rest bio papier" />
+    <pickup date="2026-10-13" types="rest bio valorlux" />
+    <pickup date="2026-10-20" types="rest bio glas" />
+    <pickup date="2026-10-27" types="rest bio valorlux" />
+    <pickup date="2026-11-03" types="rest bio papier" />
+    <pickup date="2026-11-10" types="rest bio valorlux" />
+    <pickup date="2026-11-17" types="rest glas" />
+    <pickup date="2026-11-24" types="rest bio valorlux" />
+    <pickup date="2026-12-01" types="rest papier" />
+    <pickup date="2026-12-08" types="rest bio valorlux" />
+    <pickup date="2026-12-15" types="rest glas" />
+    <pickup date="2026-12-22" types="rest bio valorlux" />
+    <pickup date="2026-12-29" types="rest papier" />
+    <pickup date="2027-01-05" types="rest bio valorlux" />
+    <pickup date="2027-01-12" types="rest glas" />
+    <pickup date="2027-01-19" types="rest bio valorlux" />
+    <pickup date="2027-01-26" types="rest papier" />
+    <pickup date="2027-02-02" types="rest bio valorlux" />
+    <pickup date="2027-02-09" types="rest glas" />
+    <pickup date="2027-02-16" types="rest bio valorlux" />
+    <pickup date="2027-02-23" types="rest bio papier" />
+    <pickup date="2027-03-02" types="rest bio valorlux" />
+    <pickup date="2027-03-09" types="rest bio glas" />
+    <pickup date="2027-03-16" types="rest bio valorlux" />
+    <pickup date="2027-03-23" types="rest bio papier" />
+    <pickup date="2027-03-30" types="rest bio valorlux" />
+    <pickup date="2027-04-06" types="rest bio glas" />
+    <pickup date="2027-04-13" types="rest bio valorlux" />
+    <pickup date="2027-04-20" types="rest bio papier" />
+    <pickup date="2027-04-27" types="rest bio valorlux" />
+    <pickup date="2027-05-04" types="rest bio glas" />
+    <pickup date="2027-05-11" types="rest bio valorlux" />
+    <pickup date="2027-05-18" types="rest bio papier" />
+    <pickup date="2027-05-25" types="rest bio valorlux" />
+    <pickup date="2027-06-01" types="rest bio glas" />
+    <pickup date="2027-06-08" types="rest bio valorlux" />
+    <pickup date="2027-06-15" types="rest bio papier" />
+    <pickup date="2027-06-22" types="rest bio valorlux" />
+    <pickup date="2027-06-29" types="rest bio glas" />
+    <pickup date="2027-07-06" types="rest bio valorlux" />
+    <pickup date="2027-07-13" types="rest bio papier" />
+    <pickup date="2027-07-20" types="rest bio valorlux" />
+    <pickup date="2027-07-27" types="rest bio glas" />
+    <pickup date="2027-08-03" types="rest bio valorlux" />
+    <pickup date="2027-08-10" types="rest bio papier" />
+    <pickup date="2027-08-17" types="rest bio valorlux" />
+    <pickup date="2027-08-24" types="rest bio glas" />
+    <pickup date="2027-08-31" types="rest bio valorlux" />
+    <pickup date="2027-09-07" types="rest bio papier" />
+    <pickup date="2027-09-14" types="rest bio valorlux" />
+    <pickup date="2027-09-21" types="rest bio glas" />
+    <pickup date="2027-09-28" types="rest bio valorlux" />
+    <pickup date="2027-10-05" types="rest bio papier" />
+    <pickup date="2027-10-12" types="rest bio valorlux" />
+    <pickup date="2027-10-19" types="rest bio glas" />
+    <pickup date="2027-10-26" types="rest bio valorlux" />
+    <pickup date="2027-11-02" types="rest bio papier" />
+    <pickup date="2027-11-09" types="rest bio valorlux" />
+    <pickup date="2027-11-16" types="rest glas" />
+    <pickup date="2027-11-23" types="rest bio valorlux" />
+    <pickup date="2027-11-30" types="rest papier" />
+    <pickup date="2027-12-07" types="rest bio valorlux" />
+    <pickup date="2027-12-14" types="rest glas" />
+    <pickup date="2027-12-21" types="rest bio valorlux" />
+    <pickup date="2027-12-28" types="rest papier" />
+  </route>
+  <route id="mi" label="Mittwoch" file="esp/dudelange-mi.xml">
+    <pickup date="2026-01-07" types="rest bio valorlux" />
+    <pickup date="2026-01-14" types="rest glas" />
+    <pickup date="2026-01-21" types="rest bio valorlux" />
+    <pickup date="2026-01-28" types="rest papier" />
+    <pickup date="2026-02-04" types="rest bio valorlux" />
+    <pickup date="2026-02-11" types="rest glas" />
+    <pickup date="2026-02-18" types="rest bio valorlux" />
+    <pickup date="2026-02-25" types="rest bio papier" />
+    <pickup date="2026-03-04" types="rest bio valorlux" />
+    <pickup date="2026-03-11" types="rest bio glas" />
+    <pickup date="2026-03-18" types="rest bio valorlux" />
+    <pickup date="2026-03-25" types="rest bio papier" />
+    <pickup date="2026-04-01" types="rest bio valorlux" />
+    <pickup date="2026-04-08" types="rest bio glas" />
+    <pickup date="2026-04-15" types="rest bio valorlux" />
+    <pickup date="2026-04-22" types="rest bio papier" />
+    <pickup date="2026-04-29" types="rest bio valorlux" />
+    <pickup date="2026-05-06" types="rest bio glas" />
+    <pickup date="2026-05-13" types="rest bio valorlux" />
+    <pickup date="2026-05-20" types="rest bio papier" />
+    <pickup date="2026-05-27" types="rest bio valorlux" />
+    <pickup date="2026-06-03" types="rest bio glas" />
+    <pickup date="2026-06-10" types="rest bio valorlux" />
+    <pickup date="2026-06-17" types="rest bio papier" />
+    <pickup date="2026-06-24" types="rest bio valorlux" />
+    <pickup date="2026-07-01" types="rest bio glas" />
+    <pickup date="2026-07-08" types="rest bio valorlux" />
+    <pickup date="2026-07-15" types="rest bio papier" />
+    <pickup date="2026-07-22" types="rest bio valorlux" />
+    <pickup date="2026-07-29" types="rest bio glas" />
+    <pickup date="2026-08-05" types="rest bio valorlux" />
+    <pickup date="2026-08-12" types="rest bio papier" />
+    <pickup date="2026-08-19" types="rest bio valorlux" />
+    <pickup date="2026-08-26" types="rest bio glas" />
+    <pickup date="2026-09-02" types="rest bio valorlux" />
+    <pickup date="2026-09-09" types="rest bio papier" />
+    <pickup date="2026-09-16" types="rest bio valorlux" />
+    <pickup date="2026-09-23" types="rest bio glas" />
+    <pickup date="2026-09-30" types="rest bio valorlux" />
+    <pickup date="2026-10-07" types="rest bio papier" />
+    <pickup date="2026-10-14" types="rest bio valorlux" />
+    <pickup date="2026-10-21" types="rest bio glas" />
+    <pickup date="2026-10-28" types="rest bio valorlux" />
+    <pickup date="2026-11-04" types="rest bio papier" />
+    <pickup date="2026-11-11" types="rest bio valorlux" />
+    <pickup date="2026-11-18" types="rest glas" />
+    <pickup date="2026-11-25" types="rest bio valorlux" />
+    <pickup date="2026-12-02" types="rest papier" />
+    <pickup date="2026-12-09" types="rest bio valorlux" />
+    <pickup date="2026-12-16" types="rest glas" />
+    <pickup date="2026-12-23" types="rest bio valorlux" />
+    <pickup date="2026-12-30" types="rest papier" />
+    <pickup date="2027-01-06" types="rest bio valorlux" />
+    <pickup date="2027-01-13" types="rest glas" />
+    <pickup date="2027-01-20" types="rest bio valorlux" />
+    <pickup date="2027-01-27" types="rest papier" />
+    <pickup date="2027-02-03" types="rest bio valorlux" />
+    <pickup date="2027-02-10" types="rest glas" />
+    <pickup date="2027-02-17" types="rest bio valorlux" />
+    <pickup date="2027-02-24" types="rest bio papier" />
+    <pickup date="2027-03-03" types="rest bio valorlux" />
+    <pickup date="2027-03-10" types="rest bio glas" />
+    <pickup date="2027-03-17" types="rest bio valorlux" />
+    <pickup date="2027-03-24" types="rest bio papier" />
+    <pickup date="2027-03-31" types="rest bio valorlux" />
+    <pickup date="2027-04-07" types="rest bio glas" />
+    <pickup date="2027-04-14" types="rest bio valorlux" />
+    <pickup date="2027-04-21" types="rest bio papier" />
+    <pickup date="2027-04-28" types="rest bio valorlux" />
+    <pickup date="2027-05-05" types="rest bio glas" />
+    <pickup date="2027-05-12" types="rest bio valorlux" />
+    <pickup date="2027-05-19" types="rest bio papier" />
+    <pickup date="2027-05-26" types="rest bio valorlux" />
+    <pickup date="2027-06-02" types="rest bio glas" />
+    <pickup date="2027-06-09" types="rest bio valorlux" />
+    <pickup date="2027-06-16" types="rest bio papier" />
+    <pickup date="2027-06-24" types="rest bio valorlux" movedFrom="2027-06-23" />
+    <pickup date="2027-06-30" types="rest bio glas" />
+    <pickup date="2027-07-07" types="rest bio valorlux" />
+    <pickup date="2027-07-14" types="rest bio papier" />
+    <pickup date="2027-07-21" types="rest bio valorlux" />
+    <pickup date="2027-07-28" types="rest bio glas" />
+    <pickup date="2027-08-04" types="rest bio valorlux" />
+    <pickup date="2027-08-11" types="rest bio papier" />
+    <pickup date="2027-08-18" types="rest bio valorlux" />
+    <pickup date="2027-08-25" types="rest bio glas" />
+    <pickup date="2027-09-01" types="rest bio valorlux" />
+    <pickup date="2027-09-08" types="rest bio papier" />
+    <pickup date="2027-09-15" types="rest bio valorlux" />
+    <pickup date="2027-09-22" types="rest bio glas" />
+    <pickup date="2027-09-29" types="rest bio valorlux" />
+    <pickup date="2027-10-06" types="rest bio papier" />
+    <pickup date="2027-10-13" types="rest bio valorlux" />
+    <pickup date="2027-10-20" types="rest bio glas" />
+    <pickup date="2027-10-27" types="rest bio valorlux" />
+    <pickup date="2027-11-03" types="rest bio papier" />
+    <pickup date="2027-11-10" types="rest bio valorlux" />
+    <pickup date="2027-11-17" types="rest glas" />
+    <pickup date="2027-11-24" types="rest bio valorlux" />
+    <pickup date="2027-12-01" types="rest papier" />
+    <pickup date="2027-12-08" types="rest bio valorlux" />
+    <pickup date="2027-12-15" types="rest glas" />
+    <pickup date="2027-12-22" types="rest bio valorlux" />
+    <pickup date="2027-12-29" types="rest papier" />
+  </route>
+</city>

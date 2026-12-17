@@ -1,0 +1,156 @@
+"""Publish one stable, rolling iCalendar feed per collection area."""
+import csv
+import hashlib
+import io
+import json
+import sys
+import urllib.request
+from collections import defaultdict
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+import xml.etree.ElementTree as ET
+
+SOURCE = "https://data.public.lu/fr/datasets/r/c3805ec5-7836-49a4-9983-effaf81910d0"
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "Calendars"
+MANUAL = ROOT / "Manual"
+try:
+    TODAY = datetime.now(ZoneInfo("Europe/Luxembourg")).date()
+except ZoneInfoNotFoundError:
+    TODAY = date.today()
+START = TODAY - timedelta(days=14)
+END = TODAY + timedelta(days=89)
+ALL = "Toutes les rues"
+TYPES = {
+    "Déchets ménagers en mélange": "Restmüll",
+    "Conteneur pour déchets ménagers": "Restmüll",
+    "Biodéchets": "Grüne Tonne",
+    "Papier/Carton": "Papier",
+    "Verre": "Glas",
+    "Valorlux": "Valorlux",
+}
+NAMES = dict(rest="Restmüll", bio="Grüne Tonne", papier="Papier", glas="Glas", valorlux="Valorlux")
+
+
+def key(*parts):
+    return hashlib.sha256("\t".join(parts).encode()).hexdigest()[:16]
+
+
+def read_csv(data):
+    reader = csv.reader(io.StringIO(data.decode("utf-8-sig")), delimiter=";", strict=True)
+    if next(reader) != ["Date", "Type de collecte", "Commune", "Localité", "Rue"]:
+        raise ValueError("Unexpected CSV header")
+    for row in reader:
+        if not row:
+            continue
+        day, kind, city, place, street = map(str.strip, row)
+        day = datetime.strptime(day, "%d/%m/%Y").date()
+        if not city or not street:
+            raise ValueError(f"Missing address on line {reader.line_num}")
+        if kind in TYPES and START <= day <= END:
+            yield city, place, street, day, TYPES[kind]
+
+
+def schedules():
+    if len(sys.argv) > 1:
+        data = Path(sys.argv[1]).read_bytes()
+    else:
+        with urllib.request.urlopen(SOURCE, timeout=60) as response:
+            data = response.read()
+    rows = list(read_csv(data))
+    if len(rows) < 10000 or len({r[0] for r in rows}) < 80 or max(r[3] for r in rows) < END - timedelta(days=7):
+        raise ValueError("Official export incomplete or outdated")
+
+
+    by_city = defaultdict(lambda: defaultdict(set))
+    for city, place, street, day, kind in rows:
+        by_city[city][place, street].add((day, kind))
+
+    # The municipal plan is authoritative for all five types in its covered years.
+    plan = ET.parse(MANUAL / "Dudelange.xml").getroot()
+    years = set(map(int, plan.attrib["years"].split()))
+    if TODAY.year in years:
+        routes = {}
+        for route in plan.iter("route"):
+            routes[route.get("id")] = {
+                (date.fromisoformat(p.get("date")), NAMES[kind])
+                for p in route.iter("pickup") for kind in p.get("types").split()
+            }
+        addresses = {}
+        for street in plan.iter("street"):
+            events = routes[street.get("route")]
+            addresses["Dudelange", street.get("name")] = {e for e in events if START <= e[0] <= END}
+        if len(addresses) != 180 or len(routes) != 5:
+            raise ValueError("Check Dudelange street plan")
+        if END.year not in years:
+            print("::warning::Renew Dudelange plan for next year")
+        by_city["Dudelange"] = addresses
+    for path in sorted(MANUAL.glob("*.csv")):
+        for city, place, street, day, kind in read_csv(path.read_bytes()):
+            by_city[city][place, street].add((day, kind))
+    return by_city
+
+
+def publish_feed(folder, feed, events):
+    path = folder / (feed + ".ics")
+    if path.exists():
+        previous = set()
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.startswith("DTSTART;VALUE=DATE:"):
+                day = datetime.strptime(line.split(":")[1], "%Y%m%d").date()
+            if line.startswith("SUMMARY:") and START <= day <= END:
+                previous.add((day, line[8:]))
+        # Keep recent history and protect against a disappearing collection type.
+        active = {kind for day, kind in events if day >= TODAY}
+        events.update((day, kind) for day, kind in previous if day < TODAY or kind not in active)
+    if not events:
+        raise ValueError(f"Empty feed {path}")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Trashy//LU//DE"]
+    for day, kind in sorted(events):
+        stamp = day.strftime("%Y%m%d")
+        uid = key(feed, stamp, kind)
+        lines.extend(["BEGIN:VEVENT", f"UID:{uid}@trashy.lu", f"DTSTAMP:{TODAY:%Y%m%d}T000000Z",
+                      f"DTSTART;VALUE=DATE:{stamp}", f"SUMMARY:{kind}", "END:VEVENT"])
+    lines.append("END:VCALENDAR")
+    content = "\n".join(lines) + "\n"
+    if path.exists():
+        old = path.read_text(encoding="utf-8")
+        if [s for s in old.splitlines() if not s.startswith("DTSTAMP:")] == [
+                s for s in lines if not s.startswith("DTSTAMP:")]:
+            return
+    path.write_bytes(content.replace("\n", "\r\n").encode())
+
+
+def write_json(path, value):
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def main():
+    cities = []
+    for city, areas in sorted(schedules().items()):
+        folder = OUT / key(city)
+        folder.mkdir(parents=True, exist_ok=True)
+        streets = []
+        detailed = {place for place, street in areas if street != ALL}
+        for (place, street), entries in sorted(areas.items()):
+            if street == ALL and (place in detailed or (not place and len(areas) > 1)):
+                continue
+            events = entries | areas.get(("", ALL), set()) | areas.get((place, ALL), set())
+            feed = key(city, place, street)
+            publish_feed(folder, feed, events)
+            label = place if street == ALL else " · ".join(filter(None, [place, street]))
+            streets.append({"label": label, "id": feed})
+        item = {"name": city, "id": folder.name}
+        if len(streets) == 1 and not streets[0]["label"]:
+            item["feed"] = streets[0]["id"]
+        else:
+            write_json(folder / "streets.json", streets)
+            item["field"] = "Straße" if detailed else "Ortschaft"
+        cities.append(item)
+    write_json(OUT / "cities.json", cities)
+    print(f"{len(cities)} municipalities, {len(list(OUT.glob('*/*.ics')))} calendars")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,9 +1,11 @@
 name: Trashy calendars
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
   push:
     branches: [main]
-    paths: ['Manual/**', 'scripts/calendars.py']
+    paths: ['Manual/**', 'scripts/calendars.py', '.github/workflows/calendars.yml']
 permissions:
   contents: write
 concurrency:

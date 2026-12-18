@@ -1,0 +1,52 @@
+{
+  "rest": {
+    "name": "Restmüll",
+    "color": "#FFFFFF",
+    "aliases": [
+      "Déchets ménagers en mélange",
+      "Conteneur pour déchets ménagers"
+    ]
+  },
+  "bio": {
+    "name": "Grüne Tonne",
+    "color": "#00FF00",
+    "aliases": [
+      "Biodéchets"
+    ]
+  },
+  "glas": {
+    "name": "Glas",
+    "color": "#A05014",
+    "aliases": [
+      "Verre"
+    ]
+  },
+  "papier": {
+    "name": "Papier",
+    "color": "#0000FF",
+    "aliases": [
+      "Papier/Carton"
+    ]
+  },
+  "valorlux": {
+    "name": "Valorlux",
+    "color": "#20FEFA",
+    "aliases": []
+  },
+  "aluminium": {
+    "name": "Aluminium",
+    "color": "#C0C0C0",
+    "aliases": [
+      "Aluminum",
+      "Alu"
+    ]
+  },
+  "nespresso": {
+    "name": "Nespresso-Kapseln",
+    "color": "#B040FF",
+    "aliases": [
+      "Capsules Nespresso",
+      "Nespresso"
+    ]
+  }
+}

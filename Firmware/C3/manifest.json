@@ -1,6 +1,6 @@
 {
   "model": "C3",
-  "version": "2026-V2.3",
-  "firmware_url": "https://raw.githubusercontent.com/Cracheur/trash_calendar/main/Firmware/C3/2026-V2.3.bin",
-  "notes": "Automatische Installation ab dieser Version voreingestellt. Die ersten zehn LEDs blinken bei Updates rot. Abfallarten und Farben aus dem Kalender."
+  "version": "2026-V2.3.1",
+  "firmware_url": "https://raw.githubusercontent.com/Cracheur/trash_calendar/main/Firmware/C3/2026-V2.3.1.bin",
+  "notes": "OTA im Hintergrund, Fortschrittsanzeige und Prüfung der Version nach dem Neustart."
 }

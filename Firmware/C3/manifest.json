@@ -1,6 +1,6 @@
 {
   "model": "C3",
-  "version": "2026-V2.3.1",
-  "firmware_url": "https://raw.githubusercontent.com/Cracheur/trash_calendar/main/Firmware/C3/2026-V2.3.1.bin",
-  "notes": "OTA im Hintergrund, Fortschrittsanzeige und Prüfung der Version nach dem Neustart."
+  "version": "2026-V2.3.2",
+  "firmware_url": "https://raw.githubusercontent.com/Cracheur/trash_calendar/main/Firmware/C3/2026-V2.3.2.bin",
+  "notes": "LED-Helligkeit von 0 bis 100 % speichern. Modus Aus und 0 % unterdrücken auch das Update-Blinken."
 }

@@ -1,6 +1,6 @@
 {
   "model": "C3",
-  "version": "2026-V2.3.2",
-  "firmware_url": "https://raw.githubusercontent.com/Cracheur/trash_calendar/main/Firmware/C3/2026-V2.3.2.bin",
-  "notes": "LED-Helligkeit von 0 bis 100 % speichern. Modus Aus und 0 % unterdrücken auch das Update-Blinken."
+  "version": "2026-V2.4.0",
+  "firmware_url": "https://raw.githubusercontent.com/Cracheur/trash_calendar/main/Firmware/C3/2026-V2.4.0.bin",
+  "notes": "Grüne Tonne korrigiert. LED-Farben je Tonne testen, speichern und zurücksetzen."
 }

@@ -48,5 +48,15 @@
       "Capsules Nespresso",
       "Nespresso"
     ]
+  },
+  "adys_glas": {
+    "name": "ADYs - GLAS",
+    "color": "#A05014",
+    "aliases": []
+  },
+  "adys_rest": {
+    "name": "ADYs - Restmüll",
+    "color": "#FFFFFF",
+    "aliases": []
   }
 }

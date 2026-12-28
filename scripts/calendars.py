@@ -147,8 +147,12 @@ def publish_feed(folder, feed, events):
         spec = TYPES[kind]
         uid = key(feed, stamp, LEGACY.get(kind, kind))
         lines.extend(["BEGIN:VEVENT", f"UID:{uid}@trashy.lu", f"DTSTAMP:{TODAY:%Y%m%d}T000000Z",
-                      f"DTSTART;VALUE=DATE:{stamp}", f"SUMMARY:{spec['name']}",
-                      f"X-TRASHY:{spec['color'][1:]}:{kind}", "END:VEVENT"])
+                      f"DTSTART;VALUE=DATE:{stamp}", f"SUMMARY:{spec['name']}"])
+        # Legacy ADY's labels resolve to the same bin ID in Trashy; retain the
+        # separate cleaning event in the calendar without a duplicate LED bin.
+        if kind not in {"adys_glas", "adys_rest"}:
+            lines.append(f"X-TRASHY:{spec['color'][1:]}:{kind}")
+        lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     content = "\n".join(lines) + "\n"
     if path.exists():
@@ -176,6 +180,27 @@ def main():
             events = entries | areas.get(("", ALL), set()) | areas.get((place, ALL), set())
             feed = key(city, place, street)
             publish_feed(folder, feed, events)
+            # Keep the existing household cleaning schedule separate from the public town feed.
+            if city == "Bettembourg" and (place, street) == ("", ALL):
+                personal = set(events)
+                for entry in json.loads((MANUAL / "household_cleaning.json").read_text(encoding="utf-8")):
+                    day = date.fromisoformat(entry["date"])
+                    kind = entry["type"]
+                    if kind not in {"adys_glas", "adys_rest"}:
+                        raise ValueError("Invalid household cleaning type")
+                    if day >= START:
+                        personal.add((day, kind))
+                # Include the entire known public Valorlux schedule in the
+                # combined feed, while the municipality feed remains rolling.
+                with (MANUAL / "Bettembourg.csv").open(encoding="utf-8-sig", newline="") as stream:
+                    for row in csv.DictReader(stream, delimiter=";"):
+                        if (row["Commune"], row["Localité"], row["Rue"], row["Type de collecte"]) != (
+                                "Bettembourg", "", ALL, "Valorlux"):
+                            continue
+                        day = datetime.strptime(row["Date"], "%d/%m/%Y").date()
+                        if day >= START:
+                            personal.add((day, "valorlux"))
+                publish_feed(folder, "household", personal)
             label = place if street == ALL else " · ".join(filter(None, [place, street]))
             streets.append({"label": label, "id": feed})
         item = {"name": city, "id": folder.name}

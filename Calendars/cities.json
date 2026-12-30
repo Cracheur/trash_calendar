@@ -215,11 +215,6 @@
   "feed": "b2d61ea1a57c2f6f"
  },
  {
-  "name": "Leudelange",
-  "id": "9bb408702641275d",
-  "field": "Straße"
- },
- {
   "name": "Lintgen",
   "id": "090f0e0b579cc599",
   "feed": "7c4eb36526080214"
@@ -328,16 +323,6 @@
   "name": "Saeul",
   "id": "10644bbaa721a453",
   "feed": "cf453b6a5d82819f"
- },
- {
-  "name": "Sandweiler",
-  "id": "15bfeb9113a1f9c7",
-  "feed": "4502a38240edb642"
- },
- {
-  "name": "Sanem",
-  "id": "61932373ee7cca83",
-  "feed": "1c27db5891283486"
  },
  {
   "name": "Schengen",
